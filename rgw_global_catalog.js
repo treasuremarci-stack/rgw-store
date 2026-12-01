@@ -69,3 +69,57 @@
   });
   window.AKSCatalogDataReady = window.__aksCatalogDataLoader;
 })();
+
+// The homepage search is the shared storefront search. Inject the same
+// markup and assets into every page that uses the common header so it stays
+// searchable across the full catalog without duplicating page-specific code.
+(() => {
+  "use strict";
+
+  const SEARCH_VERSION = "20261201-live-prices";
+  const searchMarkup = `
+    <div class="site-search" id="siteSearch">
+      <div class="site-search-field">
+        <svg class="site-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="siteSearchInput" class="site-search-input" type="search" name="product-search" placeholder="Поиск товаров" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="siteSearchResults" aria-expanded="false">
+        <button id="siteSearchClear" class="site-search-clear" type="button" aria-label="Очистить поиск" hidden>×</button>
+      </div>
+      <div id="siteSearchResults" class="site-search-results" role="listbox" aria-label="Результаты поиска" hidden></div>
+    </div>`;
+
+  function ensureSearchMarkup() {
+    if (document.getElementById("siteSearch")) return true;
+    const headerInner = document.querySelector(".header-inner");
+    const headerLeft = headerInner?.querySelector(".header-left");
+    if (!headerInner || !headerLeft) return false;
+    headerLeft.insertAdjacentHTML("afterend", searchMarkup);
+    return true;
+  }
+
+  function ensureSearchStyles() {
+    if (document.querySelector('link[href*="rgw_home_search.css"]')) return;
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "rgw_home_search.css?v=" + SEARCH_VERSION;
+    link.dataset.aksSearchStyle = "true";
+    document.head.appendChild(link);
+  }
+
+  function ensureSearchScript() {
+    if (!document.getElementById("siteSearch") || document.querySelector('script[src*="rgw_home_search.js"]')) return;
+    if (window.__aksSearchLoader) return;
+    const script = document.createElement("script");
+    script.src = "rgw_home_search.js?v=" + SEARCH_VERSION;
+    script.dataset.aksSearchScript = "true";
+    window.__aksSearchLoader = new Promise((resolve, reject) => {
+      script.onload = resolve;
+      script.onerror = reject;
+    });
+    document.body.appendChild(script);
+  }
+
+  if (ensureSearchMarkup()) {
+    ensureSearchStyles();
+    ensureSearchScript();
+  }
+})();

@@ -241,7 +241,7 @@
   <script>
     (()=>{const items=document.querySelectorAll(".reveal");if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.08});items.forEach(item=>observer.observe(item))}else{items.forEach(item=>item.classList.add("visible"))}})();
   </script>
-  <script src="rgw_global_catalog.js"></script>
-  <script src="rgw_home_search.js"></script>
+  <script src="rgw_global_catalog.js?v=20261201-live-catalog"></script>
+  <script src="rgw_home_search.js?v=20261201-live-prices"></script>
 </body>
 </html>

@@ -26,3 +26,13 @@ node tools/validate_catalog_import.mjs . reports/catalog-import-report.json
 - сохранность ID при переданном baseline-файле.
 
 Скрипт не изменяет products.json, price.csv, HTML и изображения. Предупреждения о неполному совпадении цены или отсутствующем verifiedSpecs не блокируют обычный запуск; режим --strict блокирует только ошибки.
+
+## Аудит живых цен и наличия
+
+`audit_live_catalog.mjs` сверяет все товары из products.json с публичными storefront-представлениями Supabase и отдельно показывает, что старый price.csv не используется для текущего отображения.
+
+~~~bash
+AKS_SUPABASE_PUBLISHABLE_KEY='ваш_publishable_key' node tools/audit_live_catalog.mjs .
+~~~
+
+Скрипт не изменяет каталог или базу. Для него нужен только publishable key; service_role key не используется.

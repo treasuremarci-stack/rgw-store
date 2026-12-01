@@ -39,3 +39,13 @@
     overscroll-behavior-x:none;
   }
 }
+
+.live-product-meta{display:flex;flex:1 1 auto;min-width:0;flex-direction:column;gap:3px;margin-right:auto}
+.live-product-price{color:var(--ink,#18203a);font-size:15px;line-height:1.15;font-weight:850;letter-spacing:-.02em}
+.live-product-price.is-pending{color:#858d9d;font-size:11px;font-weight:700;letter-spacing:0}
+.live-product-stock{color:#858d9d;font-size:10px;line-height:1.2}
+@media(max-width:760px){
+  .live-product-price{font-size:12px}
+  .live-product-price.is-pending{font-size:10px}
+  .live-product-stock{font-size:9px}
+}

@@ -42,3 +42,30 @@
       }catch(error){console.warn('Не удалось загрузить изображения каталога',error);}
     }
     hydrateCatalogImages();})();
+
+// All catalog pages share the same live price/availability layer. Loading it
+// here keeps the existing static page markup, filters and menu unchanged.
+(() => {
+  "use strict";
+  if (window.AKSCatalogData?.ready) {
+    window.AKSCatalogDataReady = window.AKSCatalogData.ready;
+    return;
+  }
+  if (window.__aksCatalogDataLoader) {
+    window.AKSCatalogDataReady = window.__aksCatalogDataLoader;
+    return;
+  }
+  window.__aksCatalogDataLoader = new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = "rgw_catalog_data.js?v=20261201-live-catalog";
+    script.async = true;
+    script.onload = () => {
+      const ready = window.AKSCatalogData?.ready;
+      if (ready) ready.then(resolve, reject);
+      else resolve();
+    };
+    script.onerror = () => reject(new Error("rgw_catalog_data.js"));
+    document.head.appendChild(script);
+  });
+  window.AKSCatalogDataReady = window.__aksCatalogDataLoader;
+})();

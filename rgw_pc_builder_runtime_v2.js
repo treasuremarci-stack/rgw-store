@@ -37,6 +37,15 @@ const modalGrid=document.getElementById('builderModalGrid');
 const modalBack=document.getElementById('builderModalBack');
 const modalClose=document.getElementById('builderModalClose');
 let lastFocus=null;
+const liveDetails=product=>window.AKSCatalogData?.get(product)||{priceText:'Цена уточняется',priceTjs:null,availability:'Наличие уточняется'};
+function liveInfo(product,className='builder-live-data'){
+  const details=liveDetails(product);
+  const node=make('div',className);
+  const price=make('strong','builder-live-price',details.priceText);
+  price.classList.toggle('is-pending',details.priceTjs===null);
+  node.append(price,make('span','builder-live-stock',details.availability));
+  return node;
+}
 const facts=product=>[...(product.catalogFacts||[]),...(product.verifiedSpecs||[])];
 const fact=(product,label)=>facts(product).find(item=>String(item.label||'').toLowerCase()===label.toLowerCase())?.value||'';
 const normalize=value=>String(value||'').toUpperCase().replace(/Ё/g,'Е').replace(/[^A-ZА-Я0-9]+/g,'');
@@ -127,6 +136,7 @@ function renderRows(){
     main.append(media);
     const copy=make('div','builder-row-copy');
     copy.append(make('strong','',product?.name||step.title),make('span',product?'is-selected':'',product?factChips(product).join(' • '):step.note));
+    if(product)copy.append(liveInfo(product,'builder-live-data builder-row-live'));
     main.append(copy);row.append(main);
     const actions=make('div','builder-row-actions');
     const choose=make('button','builder-row-button',product?'Изменить':'Добавить');
@@ -165,6 +175,7 @@ function selectorCard(product,step){
   const content=make('div','builder-selector-content');
   content.append(make('span','builder-selector-brand',product.brand||step.title),make('strong','builder-selector-name',product.name));
   const factsNode=make('div','builder-selector-facts');for(const value of factChips(product,false))factsNode.append(make('span','',value));if(factsNode.childElementCount)content.append(factsNode);
+  content.append(liveInfo(product));
   const button=make('button','builder-selector-button',selected?'Выбрано':check.state==='bad'?'Недоступно':'Добавить');button.type='button';button.disabled=check.state==='bad';button.setAttribute('aria-label',(selected?'Выбрано: ':check.state==='bad'?'Недоступно: ':'Добавить: ')+product.name);
   button.addEventListener('click',()=>{state.selected.set(step.key,product);closeChooser();render();focusRowButton(step.key)});content.append(button);card.append(content);
   const footer=make('div','builder-selector-footer');
@@ -207,6 +218,14 @@ modal.addEventListener('click',event=>{if(event.target===modal||event.target.mat
 modalSearch.addEventListener('input',event=>{state.search.set(state.active,event.target.value);renderChooser()});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!modal.hidden)closeChooser();trapFocus(event)});
 render();
-fetch('products.json').then(response=>{if(!response.ok)throw new Error('products');return response.json()}).then(products=>{steps.forEach(step=>state.data.set(step.key,products.filter(product=>product.category===step.key)));render()}).catch(()=>{root.replaceChildren(make('div','builder-empty','Не удалось загрузить каталог. Обновите страницу.'));status.className='builder-status warning';status.textContent='Каталог временно недоступен.'});
+const liveCatalogReady=window.AKSCatalogData?.ready||Promise.resolve();
+Promise.all([
+  fetch('products.json').then(response=>{if(!response.ok)throw new Error('products');return response.json()}),
+  Promise.resolve(liveCatalogReady).catch(()=>null)
+]).then(([products])=>{
+  steps.forEach(step=>state.data.set(step.key,products.filter(product=>product.category===step.key)));
+  render();
+  if(!modal.hidden)renderChooser();
+}).catch(()=>{root.replaceChildren(make('div','builder-empty','Не удалось загрузить каталог. Обновите страницу.'));status.className='builder-status warning';status.textContent='Каталог временно недоступен.'});
 })();
 

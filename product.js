@@ -379,6 +379,10 @@
     return emojiPlaceholder(product, copy);
   }
 
+  function liveCatalogDetails(product) {
+    return window.AKSCatalogData?.get(product.id) || null;
+  }
+
   function render(product) {
     document.title = product.name + " — АКС";
     const setText = (selector, value) => {
@@ -405,11 +409,15 @@
     const modelParts = [identifiers.modelNumber, identifiers.machineType, identifiers.partNumber, identifiers.family].filter(Boolean);
     setText("#productSku", "Код товара: " + product.sku +
       (modelParts.length ? " · Модель/платформа: " + modelParts.join(" · ") : ""));
-    const numericStock = Number(product.stock);
-    const availability = Number.isFinite(numericStock)
-      ? (numericStock > 0 ? "В наличии (" + numericStock + ")" : "Нет в наличии")
-      : (product.availability || "Уточняется");
-    setText("#productAvailability", availability);
+    const liveDetails = liveCatalogDetails(product);
+    const purchaseNote = $(".purchase-note");
+    setText(".price-placeholder", liveDetails?.priceText || "Цена уточняется");
+    if (purchaseNote) {
+      purchaseNote.textContent = liveDetails?.priceTjs === null || !liveDetails
+        ? "Цена уточняется, если актуальные данные 1С ещё не переданы."
+        : "Актуальная цена из каталога АКС.";
+    }
+    setText("#productAvailability", liveDetails?.availability || "Наличие уточняется");
 
     const images = getProductImages(product);
     const visual = $("#productVisual");
@@ -487,6 +495,10 @@
         setError("Товар не найден.");
         return;
       }
+      const catalogReady = window.AKSCatalogDataReady || window.AKSCatalogData?.ready;
+      if (catalogReady) await Promise.resolve(catalogReady).catch((catalogError) => {
+        console.warn("Live catalog data unavailable:", catalogError);
+      });
       render(product);
       try {
         initInteractions();

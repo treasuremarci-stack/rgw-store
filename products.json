@@ -21708,7 +21708,63 @@
     "image": "images/products/ram-14/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Производитель",
+        "value": "Kingston",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "FURY Beast KF560C36BBE2-16",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Артикул производителя",
+        "value": "KF560C36BBE2-16",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "16 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Частота",
+        "value": "6000 МГц",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "DIMM (UDIMM), 288-pin",
+        "group": "Память"
+      },
+      {
+        "label": "Комплект",
+        "value": "1 модуль (1×16 ГБ)",
+        "group": "Память"
+      },
+      {
+        "label": "Тайминги",
+        "value": "CL36-44-44",
+        "group": "Память"
+      },
+      {
+        "label": "Напряжение",
+        "value": "1.35 В (профиль DDR5-6000)",
+        "group": "Питание"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "288-pin DIMM",
+        "group": "Память"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001123"
     },
@@ -21731,7 +21787,63 @@
     "image": "images/products/ram-15/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Производитель",
+        "value": "Lexar",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "DDR4-3200 UDIMM LD4AU008G-B3200GSST",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Артикул производителя",
+        "value": "LD4AU008G-B3200GSST",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "8 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Частота",
+        "value": "3200 МГц",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "DIMM (UDIMM), 288-pin",
+        "group": "Память"
+      },
+      {
+        "label": "Комплект",
+        "value": "1 модуль (1×8 ГБ)",
+        "group": "Память"
+      },
+      {
+        "label": "Тайминги",
+        "value": "CL22",
+        "group": "Память"
+      },
+      {
+        "label": "Напряжение",
+        "value": "1.2 В",
+        "group": "Питание"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "288-pin UDIMM",
+        "group": "Память"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000388"
     },
@@ -21754,7 +21866,63 @@
     "image": "images/products/ram-16/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Производитель",
+        "value": "Lexar",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "DDR4-3200 UDIMM LD4AU032G-B3200GSST",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Артикул производителя",
+        "value": "LD4AU032G-B3200GSST",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "32 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Частота",
+        "value": "3200 МГц",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "DIMM (UDIMM), 288-pin",
+        "group": "Память"
+      },
+      {
+        "label": "Комплект",
+        "value": "1 модуль (1×32 ГБ)",
+        "group": "Память"
+      },
+      {
+        "label": "Тайминги",
+        "value": "CL22",
+        "group": "Память"
+      },
+      {
+        "label": "Напряжение",
+        "value": "1.2 В",
+        "group": "Питание"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "288-pin UDIMM",
+        "group": "Память"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000390"
     },
@@ -21777,7 +21945,63 @@
     "image": "images/products/ram-17/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Производитель",
+        "value": "Lexar",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "DDR4-3200 SODIMM LD4AS032G-B3200GSST",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Артикул производителя",
+        "value": "LD4AS032G-B3200GSST",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "32 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Частота",
+        "value": "3200 МГц",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "SO-DIMM, 260-pin",
+        "group": "Память"
+      },
+      {
+        "label": "Комплект",
+        "value": "1 модуль (1×32 ГБ)",
+        "group": "Память"
+      },
+      {
+        "label": "Тайминги",
+        "value": "CL22-22-22-52",
+        "group": "Память"
+      },
+      {
+        "label": "Напряжение",
+        "value": "1.2 В",
+        "group": "Питание"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "260-pin SODIMM",
+        "group": "Память"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000381"
     },
@@ -21799,7 +22023,63 @@
     "image": "images/products/ram-18/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Производитель",
+        "value": "Lexar",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "DDR5-5600 UDIMM LD5U32G56C46ST-BGS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Артикул производителя",
+        "value": "LD5U32G56C46ST-BGS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "32 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Частота",
+        "value": "5600 МГц",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "DIMM (UDIMM), 288-pin",
+        "group": "Память"
+      },
+      {
+        "label": "Комплект",
+        "value": "1 модуль (1×32 ГБ)",
+        "group": "Память"
+      },
+      {
+        "label": "Тайминги",
+        "value": "CL46-45-45-90",
+        "group": "Память"
+      },
+      {
+        "label": "Напряжение",
+        "value": "1.1 В",
+        "group": "Питание"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "288-pin UDIMM",
+        "group": "Память"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000382"
     },

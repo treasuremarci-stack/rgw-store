@@ -906,6 +906,7 @@
       button.setAttribute("aria-pressed", String(!added));
       button.textContent = added ? "Добавить" : "Добавлено";
     });
+    initGalleryInteractions();
   }
 
   async function init() {

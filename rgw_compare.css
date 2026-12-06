@@ -228,7 +228,7 @@ body.aks-compare-page .header{border-bottom-color:#e1e5ec;box-shadow:0 1px 0 rgb
 .aks-compare-group-row{grid-column:1/-1;display:flex;align-items:center;gap:10px;min-height:43px;padding:13px 17px 10px;border-top:1px solid #dfe3ea;background:#f5f6f9;color:#4e596c;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
 .aks-compare-group-row::after{content:"";height:1px;flex:1;background:#dfe3ea}
 .aks-compare-product-head{gap:10px}
-.aks-compare-product-image{height:170px;border:1px solid #edf0f4;border-radius:12px;background:#fff}
+.aks-compare-product-image{min-width:0;min-height:0;height:170px;border:1px solid #edf0f4;border-radius:12px;background:#fff}
 .aks-compare-product-name{min-height:39px;color:#1b2029;font-size:13px;line-height:1.38}
 .aks-compare-product-price{font-size:18px;line-height:1.1}
 .aks-compare-product-stock{display:inline-flex;align-items:center;min-height:25px;width:max-content;max-width:100%;padding:0 9px;border-radius:999px;background:#eef8f1;color:#32804c;font-size:10px;line-height:1.1}

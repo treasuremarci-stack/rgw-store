@@ -43,6 +43,8 @@
 
   function makeResult(product, index) {
     const details = detailsFor(product);
+    const resultRow = document.createElement("div");
+    resultRow.className = "site-search-result-row";
     const link = document.createElement("a");
     link.className = "site-search-result";
     link.href = "product.html?id=" + encodeURIComponent(product.id);
@@ -85,7 +87,15 @@
     if (details.priceTjs === null) price.classList.add("is-pending");
 
     link.append(media, copy, price);
-    return link;
+
+    const favorite = document.createElement("button");
+    favorite.className = "aks-favorite-toggle aks-search-favorite";
+    favorite.type = "button";
+    favorite.dataset.productId = product.id;
+    favorite.setAttribute("aria-label", "Добавить в избранное");
+    favorite.title = "Добавить в избранное";
+    resultRow.append(link, favorite);
+    return resultRow;
   }
 
   function updateActiveResult() {

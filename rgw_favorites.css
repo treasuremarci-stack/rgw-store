@@ -1,0 +1,214 @@
+/* АКС favorites layer. It is isolated so the feature can be disabled by
+   removing rgw_favorites.js/.css and the favorites page. */
+.favorites-page-body{margin:0;background:#f5f6fa;color:#15171d;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}
+.favorites-page-body *{box-sizing:border-box}
+.favorites-page-body a{color:inherit}
+.favorites-page-body .container{width:min(1260px,calc(100% - 40px));margin:0 auto}
+.favorites-page-body .topbar{background:#0b1020;color:#aeb5c9;font-size:12px;border-bottom:1px solid #202942}
+.favorites-page-body .topbar-inner{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+.favorites-page-body .topbar strong{color:#fff}
+.favorites-page-body .header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid #e5e8f0}
+.favorites-page-body .header-inner{display:flex;align-items:center;gap:22px;min-height:76px}
+.favorites-page-body .header-left{display:flex;align-items:center;gap:13px;flex:0 0 auto}
+.favorites-page-body .brand{font-size:29px;font-weight:950;letter-spacing:-.07em;text-decoration:none}
+.favorites-page-body .nav{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex:1;color:#5d6577;font-size:13px;font-weight:750}
+.favorites-page-body .nav a{transition:color .2s;text-decoration:none}
+.favorites-page-body .nav a:hover{color:#635bff}
+.favorites-page-body .btn-dark{display:inline-flex;align-items:center;justify-content:center;min-height:43px;border:0;border-radius:11px;background:#0b1020;color:#fff;padding:0 16px;font-size:13px;font-weight:850;text-decoration:none;transition:transform .2s,background-color .2s}
+.favorites-page-body .btn-dark:hover{background:#635bff;transform:translateY(-2px)}
+.favorites-page-body .catalog-trigger{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:11px;background:#0b1020;color:#fff;padding:12px 16px;font:inherit;font-size:13px;font-weight:850;cursor:pointer}
+.favorites-page-body .catalog-trigger[aria-expanded=true]{background:#635bff}
+.favorites-page-body .catalog-trigger-icon{font-size:17px}
+.favorites-page-body .footer{border-top:1px solid #e5e8f0;padding:28px 0 40px;background:#fff;color:#71798b;font-size:12px}
+.favorites-page-body .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.favorites-page-body .footer-brand{color:#15171d;font-size:22px;font-weight:950;letter-spacing:-.07em}
+
+.aks-favorites-link{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  min-height:38px;
+  color:inherit;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:800;
+  white-space:nowrap;
+  transition:color .18s ease,transform .18s ease;
+}
+.aks-favorites-link:hover{color:#e33d59;transform:translateY(-1px)}
+.aks-favorites-icon{display:grid;place-items:center;width:25px;height:25px}
+.aks-favorites-icon .aks-heart-icon{width:22px;height:22px}
+.aks-favorites-label{color:inherit}
+.aks-favorites-count{
+  display:inline-grid;
+  place-items:center;
+  min-width:19px;
+  height:19px;
+  padding:0 5px;
+  border-radius:999px;
+  background:#e33d59;
+  color:#fff;
+  font-size:10px;
+  line-height:1;
+}
+.aks-favorites-count[hidden]{display:none}
+.aks-heart-icon{
+  display:block;
+  width:19px;
+  height:19px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  transition:fill .18s ease,stroke .18s ease,transform .2s ease;
+}
+.aks-favorite-toggle{
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:38px;
+  height:38px;
+  padding:0;
+  border:1px solid rgba(224,227,236,.96);
+  border-radius:12px;
+  background:rgba(255,255,255,.95);
+  color:#687187;
+  box-shadow:0 8px 20px rgba(22,30,55,.1);
+  cursor:pointer;
+  transition:color .18s ease,background-color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.aks-favorite-toggle:hover,.aks-favorite-toggle:focus-visible{
+  border-color:#f1a8b6;
+  background:#fff5f7;
+  color:#e33d59;
+  transform:translateY(-1px);
+  box-shadow:0 10px 24px rgba(227,61,89,.18);
+  outline:none;
+}
+.aks-favorite-toggle.is-favorite{
+  border-color:#f0a1b0;
+  background:#fff0f3;
+  color:#e33d59;
+  box-shadow:0 8px 20px rgba(227,61,89,.16);
+}
+.aks-favorite-toggle.is-favorite .aks-heart-icon{fill:currentColor;stroke:currentColor;transform:scale(1.06)}
+.aks-favorite-toggle:active{transform:scale(.9)}
+.aks-favorite-toggle.is-favorite:active{animation:aks-favorite-pop .22s ease}
+@keyframes aks-favorite-pop{0%{transform:scale(.9)}55%{transform:scale(1.12)}100%{transform:scale(1)}}
+.aks-card-actions{
+  position:absolute;
+  top:12px;
+  right:12px;
+  z-index:6;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  pointer-events:none;
+}
+.aks-card-actions > *{pointer-events:auto}
+.product-card{position:relative}
+/* The comparison control occupies the first top-right slot. Keep the heart
+   below it whenever that optional layer is present. */
+.product-card.has-compare-control .aks-card-actions{top:58px}
+
+.favorites-page{padding:34px 0 86px;background:#f5f6fa;color:#15171d}
+.favorites-container{width:min(1260px,calc(100% - 40px));margin:0 auto}
+.favorites-breadcrumbs{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:28px;color:#667085;font-size:13px}
+.favorites-breadcrumbs a{color:#635bff;text-decoration:none}
+.favorites-breadcrumbs a:hover{text-decoration:underline}
+.favorites-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+.favorites-heading-copy{min-width:0}
+.favorites-eyebrow{margin:0 0 8px;color:#635bff;font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+.favorites-heading h1{margin:0;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.055em}
+.favorites-summary{margin:11px 0 0;color:#667085;font-size:13px}
+.favorites-clear{min-height:40px;border:1px solid #e1aeb8;border-radius:10px;background:#fff;color:#b33c4e;padding:0 14px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .18s ease}
+.favorites-clear:hover:not(:disabled){border-color:#e98b9c;background:#fff4f6;transform:translateY(-1px)}
+.favorites-clear:disabled{cursor:not-allowed;opacity:.48}
+.favorites-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px;padding:13px 15px;border:1px solid #e3e5eb;border-radius:15px;background:#fff;box-shadow:0 8px 24px rgba(24,32,58,.04)}
+.favorites-toolbar-label{color:#667085;font-size:12px;font-weight:750}
+.favorites-sort{min-height:36px;border:1px solid #dfe3ed;border-radius:10px;background:#fff;color:#15171d;padding:0 32px 0 11px;font:inherit;font-size:12px;font-weight:750}
+.favorites-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.favorites-grid[hidden]{display:none}
+.favorite-card{display:flex;flex-direction:column;min-width:0;border:1px solid #e3e5eb;border-radius:17px;background:#fff;overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.favorite-card:hover{transform:translateY(-5px);border-color:#d5d0ff;box-shadow:0 14px 30px rgba(24,32,58,.1)}
+.favorite-card .product-image{position:relative;height:205px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#f5f7fb,#edf0f7);overflow:hidden}
+.favorite-card .product-image img{width:100%;height:100%;object-fit:contain;padding:15px;transition:transform .25s ease}
+.favorite-card:hover .product-image img{transform:scale(1.06)}
+.favorite-card .product-body{display:flex;flex:1;flex-direction:column;padding:15px}
+.favorite-card .product-title{min-height:63px;max-height:63px;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:15px;font-weight:600;line-height:1.4}
+.favorite-card .product-title-link{display:block;color:inherit;text-decoration:none}
+.favorite-card .product-title-link:hover{color:#635bff}
+.favorite-card .product-id{margin-top:5px;color:#a0a6b3;font-size:11px}
+.favorite-card .specs{display:flex;flex-wrap:wrap;gap:5px;margin:13px 0 15px}
+.favorite-card .spec{max-width:100%;padding:5px 7px;border-radius:6px;background:#f4f5f8;color:#596276;font-size:11px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.favorite-card .product-foot{display:flex;align-items:end;justify-content:space-between;gap:8px;margin-top:auto}
+.favorite-card .product-price{font-size:16px;font-weight:900;letter-spacing:-.02em}
+.favorite-card .product-stock{margin-top:3px;color:#858d9d;font-size:11px}
+.favorite-card-actions{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.favorite-remove{min-height:34px;border:1px solid #e1e4ec;border-radius:9px;background:#fff;color:#667085;padding:0 9px;font:inherit;font-size:10px;font-weight:800;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .18s ease}
+.favorite-remove:hover{border-color:#efb4b4;background:#fff7f7;color:#b33c4c;transform:translateY(-1px)}
+.favorite-placeholder{font-size:58px;text-decoration:none}
+.favorites-empty{padding:52px 24px;border:1px dashed #cfd4e1;border-radius:20px;background:#fff;text-align:center}
+.favorites-empty[hidden]{display:none}
+.favorites-empty-icon{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 17px;border-radius:16px;background:#fff0f3;color:#e33d59}
+.favorites-empty-icon .aks-heart-icon{width:28px;height:28px}
+.favorites-empty h2{margin:0 0 8px;font-size:22px;letter-spacing:-.03em}
+.favorites-empty p{margin:0 auto 19px;color:#667085;font-size:13px;line-height:1.55}
+.favorites-empty-link{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;background:#635bff;color:#fff;padding:0 15px;font-size:12px;font-weight:800;text-decoration:none;transition:background-color .18s ease,transform .18s ease}
+.favorites-empty-link:hover{background:#5148eb;transform:translateY(-1px)}
+
+@media(max-width:1050px){
+  .favorites-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  .aks-favorites-label{display:none}
+  .aks-favorites-link{min-width:36px}
+}
+@media(max-width:760px){
+  .favorites-page-body .container{width:min(100% - 28px,1260px)}
+  .favorites-page-body .topbar-inner{display:block}
+  .favorites-page-body .topbar-inner div+div{margin-top:4px}
+  .favorites-page-body .header-inner{min-height:64px;gap:8px}
+  .favorites-page-body .header-left{gap:7px}
+  .favorites-page-body .brand{font-size:26px}
+  .favorites-page-body .catalog-trigger{padding:10px 12px}
+  .favorites-page-body .catalog-trigger-icon{display:none}
+  .favorites-page-body .nav,.favorites-page-body .header-inner>.btn-dark{display:none}
+  .favorites-page-body .footer-inner{display:block}
+  .favorites-page-body .footer-inner>*+*{margin-top:10px}
+  .aks-favorites-link{min-height:34px}
+  .aks-favorites-count{position:absolute;top:-4px;right:-5px;min-width:17px;height:17px;padding:0 4px;font-size:9px}
+  .favorites-page{padding:25px 0 55px}
+  .favorites-container{width:calc(100% - 28px)}
+  .favorites-heading{display:block;margin-bottom:19px}
+  .favorites-heading h1{font-size:37px}
+  .favorites-clear{margin-top:15px}
+  .favorites-toolbar{align-items:stretch;flex-direction:column;gap:10px;padding:12px}
+  .favorites-sort{width:100%}
+  .favorites-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .favorite-card .product-image{height:145px}
+  .favorite-card .product-body{padding:11px}
+  .favorite-card .product-title{min-height:45px;max-height:45px;font-size:11px}
+  .favorite-card .product-id{font-size:9px}
+  .favorite-card .spec{padding:4px 5px;font-size:9px}
+  .favorite-card .product-price{font-size:13px}
+  .favorite-card .product-stock{font-size:9px}
+  .favorite-card .product-foot{align-items:stretch;flex-direction:column;gap:8px}
+  .favorite-card-actions{justify-content:stretch}
+  .favorite-remove{width:100%}
+  .aks-card-actions{top:8px;right:8px}
+  .product-card.has-compare-control .aks-card-actions{top:50px}
+  .aks-card-favorite{width:35px;height:35px;border-radius:11px}
+}
+@media(max-width:380px){
+  .favorites-grid{gap:7px}
+  .favorite-card .product-title{font-size:10px}
+  .favorite-card .product-body{padding:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  .aks-favorites-link,.aks-favorite-toggle,.favorite-card,.favorite-remove,.favorites-empty-link{transition:none}
+  .aks-favorite-toggle.is-favorite:active{animation:none}
+}

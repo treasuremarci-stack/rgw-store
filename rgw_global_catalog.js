@@ -76,7 +76,7 @@
 (() => {
   "use strict";
 
-  const SEARCH_VERSION = "20261201-live-prices";
+  const SEARCH_VERSION = "20261206-favorites";
   const searchMarkup = `
     <div class="site-search" id="siteSearch">
       <div class="site-search-field">
@@ -122,6 +122,27 @@
     ensureSearchStyles();
     ensureSearchScript();
   }
+})();
+
+// Favorites are loaded from one isolated runtime so every storefront page
+// shares the same localStorage state without duplicating page-specific code.
+(() => {
+  "use strict";
+
+  const FAVORITES_VERSION = "20261206-favorites";
+  if (!document.querySelector('link[href*="rgw_favorites.css"]')) {
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "rgw_favorites.css?v=" + FAVORITES_VERSION;
+    link.dataset.aksFavoritesStyle = "true";
+    document.head.appendChild(link);
+  }
+  if (document.querySelector('script[src*="rgw_favorites.js"]') || window.__aksFavoritesLoader) return;
+  const script = document.createElement("script");
+  script.src = "rgw_favorites.js?v=" + FAVORITES_VERSION;
+  script.dataset.aksFavoritesScript = "true";
+  window.__aksFavoritesLoader = script;
+  document.body.appendChild(script);
 })();
 
 // Isolated comparison layer. The kill switch keeps the feature removable

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Избранное — АКС</title>
+  <meta name="description" content="Сохранённые товары интернет-магазина АКС">
+  <link rel="stylesheet" href="rgw_global_catalog.css">
+  <link rel="stylesheet" href="rgw_favorites.css?v=20261206-favorites">
+  <link rel="stylesheet" href="rgw_home_search.css?v=20261206-favorites">
+</head>
+<body class="favorites-page-body">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div><strong>АКС</strong> — компьютерная техника и сетевое оборудование</div>
+      <div>Подбор техники • Консультация • Доставка</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-shell">
+      <div class="header-inner">
+        <div class="header-left">
+          <a class="brand" href="index.html"><span class="brand-name">АКС</span></a>
+          <button class="catalog-trigger" id="catalogTrigger" type="button" aria-expanded="false" aria-controls="catalogMenu"><span class="catalog-trigger-icon">☰</span><span>Каталог</span></button>
+        </div>
+        <nav class="nav"><a href="index.html">Главная</a><a href="rgw_page_laptops.html">Ноутбуки</a><a href="rgw_page_components.html">Комплектующие</a></nav>
+        <a class="btn-dark" href="index.html#contacts">Связаться</a>
+      </div>
+      <div class="catalog-backdrop" id="catalogBackdrop"></div>
+      <section class="catalog-menu" id="catalogMenu" aria-label="Каталог АКС">
+        <div class="catalog-menu-head"><h2>Каталог АКС</h2><button class="catalog-close" id="catalogClose" type="button" aria-label="Закрыть каталог">×</button></div>
+        <div class="mega-layout"><div class="mega-categories" id="megaCategories"></div><div class="mega-subcategories" id="megaSubcategories"></div></div>
+        <div class="mobile-catalog" id="mobileCatalog"></div>
+      </section>
+    </div>
+  </header>
+
+  <main class="favorites-page">
+    <div class="favorites-container">
+      <nav class="favorites-breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span aria-hidden="true">→</span><strong>Избранное</strong>
+      </nav>
+
+      <section aria-labelledby="favoritesTitle">
+        <div class="favorites-heading">
+          <div class="favorites-heading-copy">
+            <p class="favorites-eyebrow">Сохранённые товары</p>
+            <h1 id="favoritesTitle">Избранное</h1>
+            <p id="favoritesSummary" class="favorites-summary">Загрузка сохранённых товаров…</p>
+          </div>
+          <button id="clearFavorites" class="favorites-clear" type="button" disabled>Очистить избранное</button>
+        </div>
+
+        <div id="favoritesToolbar" class="favorites-toolbar" hidden>
+          <span class="favorites-toolbar-label">Сортировка сохранённых товаров</span>
+          <select id="favoritesSort" class="favorites-sort" aria-label="Сортировка избранного">
+            <option value="date-desc">Сначала добавленные</option>
+            <option value="date-asc">Сначала старые</option>
+            <option value="price-asc">Сначала недорогие</option>
+            <option value="price-desc">Сначала дорогие</option>
+          </select>
+        </div>
+
+        <div id="favoritesGrid" class="favorites-grid" hidden></div>
+        <section id="favoritesEmpty" class="favorites-empty" aria-live="polite">
+          <div class="favorites-empty-icon" aria-hidden="true"><svg class="aks-heart-icon" viewBox="0 0 24 24" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"></path></svg></div>
+          <h2>У вас пока нет избранных товаров</h2>
+          <p>Сохраняйте понравившиеся товары сердечком, чтобы быстро вернуться к ним позже.</p>
+          <a class="favorites-empty-link" href="index.html#catalog">Перейти в каталог</a>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
+
+  <script src="rgw_catalog_data.js?v=20261206-favorites"></script>
+  <script src="rgw_favorites.js?v=20261206-favorites"></script>
+  <script src="rgw_global_catalog.js?v=20261206-favorites"></script>
+</body>
+</html>

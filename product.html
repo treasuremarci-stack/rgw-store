@@ -37,7 +37,10 @@
     .breadcrumbs a:hover{text-decoration:underline}
     .product-heading{margin-bottom:28px}
     .product-eyebrow{margin:0 0 9px;color:var(--product-accent);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .product-heading-row{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+    .product-heading-main{min-width:0}
     .product-heading h1{max-width:1050px;margin:0;font-size:clamp(32px,4.6vw,58px);line-height:1.02;letter-spacing:-.055em}
+    .aks-product-favorite{flex:0 0 auto;width:48px;height:48px;margin-top:2px;border-radius:14px}
     .product-sku{margin:12px 0 0;color:var(--product-muted);font-size:13px}
     .product-state{max-width:760px;padding:25px;border:1px solid var(--product-border);border-radius:18px;background:var(--product-soft);color:#30343d}
     .product-state.error{border-color:#efb7b7;background:#fff7f7;color:#9c2525}
@@ -281,7 +284,9 @@
     @media(max-width:560px){
       .container{width:min(100% - 28px,1200px)}
       .product-page{padding-bottom:55px}
+      .product-heading-row{gap:12px}
       .product-heading h1{font-size:35px}
+      .aks-product-favorite{width:42px;height:42px;border-radius:12px}
       .product-shell{padding:15px;border-radius:18px}
       .product-gallery{grid-template-columns:52px minmax(0,1fr);gap:10px;min-height:340px}
       .product-visual{min-height:340px;padding:14px}
@@ -334,9 +339,14 @@
 
       <div id="productContent" hidden>
         <header class="product-heading">
-          <p id="productBrand" class="product-eyebrow"></p>
-          <h1 id="productName"></h1>
-          <p id="productSku" class="product-sku"></p>
+          <div class="product-heading-row">
+            <div class="product-heading-main">
+              <p id="productBrand" class="product-eyebrow"></p>
+              <h1 id="productName"></h1>
+              <p id="productSku" class="product-sku"></p>
+            </div>
+            <button id="productFavoriteToggle" class="aks-favorite-toggle aks-product-favorite" type="button" aria-label="Добавить в избранное" title="Добавить в избранное"><svg class="aks-heart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"></path></svg></button>
+          </div>
         </header>
 
         <div class="product-shell">
@@ -438,7 +448,7 @@
 
   <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
   <script src="rgw_catalog_data.js?v=20261201-live-catalog"></script>
-  <script src="rgw_global_catalog.js?v=20261206-compare"></script>
+  <script src="rgw_global_catalog.js?v=20261206-favorites"></script>
   <script src="product.js?v=20261206-gallery"></script>
 </body>
 </html>

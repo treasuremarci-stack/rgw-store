@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сравнение товаров — АКС</title>
+  <meta name="description" content="Сравнение товаров в интернет-магазине АКС">
+  <link rel="stylesheet" href="rgw_global_catalog.css">
+  <link rel="stylesheet" href="rgw_compare.css?v=20261206-compare">
+</head>
+<body class="aks-compare-page">
+  <header class="header">
+    <div class="container header-shell">
+      <div class="header-inner">
+        <div class="header-left">
+          <a class="brand" href="index.html"><span class="brand-name">АКС</span></a>
+          <button class="catalog-trigger" id="catalogTrigger" type="button" aria-expanded="false" aria-controls="catalogMenu"><span class="catalog-trigger-icon">☰</span><span>Каталог</span></button>
+        </div>
+        <nav class="nav"><a href="index.html">Главная</a><a href="rgw_page_laptops.html">Ноутбуки</a><a href="rgw_page_keyboards.html">Клавиатуры</a><a href="rgw_page_mice.html">Мыши</a><a href="rgw_page_headphones.html">Наушники</a></nav>
+        <a class="btn-dark" href="index.html#contacts">Связаться</a>
+      </div>
+      <div class="catalog-backdrop" id="catalogBackdrop"></div>
+      <section class="catalog-menu" id="catalogMenu" aria-label="Каталог АКС">
+        <div class="catalog-menu-head"><h2>Каталог АКС</h2><button class="catalog-close" id="catalogClose" type="button" aria-label="Закрыть каталог">×</button></div>
+        <div class="mega-layout"><div class="mega-categories" id="megaCategories"></div><div class="mega-subcategories" id="megaSubcategories"></div></div>
+        <div class="mobile-catalog" id="mobileCatalog"></div>
+      </section>
+    </div>
+  </header>
+
+  <main class="aks-compare-page-main">
+    <div class="container">
+      <nav class="aks-compare-breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Сравнение товаров</span>
+      </nav>
+
+      <header class="aks-compare-heading">
+        <div class="aks-compare-heading-copy">
+          <p class="aks-compare-eyebrow">АКС · СРАВНЕНИЕ</p>
+          <h1>Сравнение товаров</h1>
+          <p id="compareCategory" class="aks-compare-category">Выберите товары в каталоге</p>
+        </div>
+      </header>
+
+      <div class="aks-compare-toolbar">
+        <div class="aks-compare-toolbar-left">
+          <label class="aks-compare-diff-label" for="compareOnlyDiff"><input id="compareOnlyDiff" type="checkbox" disabled><span>Только различия</span></label>
+          <span class="aks-compare-status">Выбрано: <strong id="compareSelectedCount">0</strong></span>
+        </div>
+        <div class="aks-compare-toolbar-right">
+          <button id="compareClearButton" type="button" disabled>Очистить сравнение</button>
+          <a class="aks-compare-back" href="index.html">← Вернуться в каталог</a>
+        </div>
+      </div>
+
+      <div id="compareTableArea"></div>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
+
+  <script src="rgw_catalog_data.js?v=20261201-live-catalog"></script>
+  <script src="rgw_global_catalog.js?v=20261206-compare"></script>
+</body>
+</html>

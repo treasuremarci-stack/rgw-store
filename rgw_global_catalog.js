@@ -123,3 +123,24 @@
     ensureSearchScript();
   }
 })();
+
+// Isolated comparison layer. The kill switch keeps the feature removable
+// without touching catalog cards, filters, prices or product data.
+(() => {
+  "use strict";
+  if (window.AKS_COMPARE_DISABLED === true || window.AKSCompare) return;
+  const COMPARE_VERSION = "20261206-compare";
+  if (!document.querySelector('link[href*="rgw_compare.css"]')) {
+    const style = document.createElement("link");
+    style.rel = "stylesheet";
+    style.href = "rgw_compare.css?v=" + COMPARE_VERSION;
+    style.dataset.aksCompareStyle = "true";
+    document.head.appendChild(style);
+  }
+  if (document.querySelector('script[src*="rgw_compare.js"]') || window.__aksCompareLoader) return;
+  const script = document.createElement("script");
+  script.src = "rgw_compare.js?v=" + COMPARE_VERSION;
+  script.dataset.aksCompareScript = "true";
+  window.__aksCompareLoader = script;
+  document.body.appendChild(script);
+})();

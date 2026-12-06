@@ -1,5 +1,25 @@
 (() => {
   const state = { products: [], byId: new Map() };
+
+  const galleryState = {
+    images: [],
+    productName: "",
+    currentIndex: 0,
+    lightboxOpen: false,
+    lightboxZoom: 1,
+    panX: 0,
+    panY: 0,
+    activePointers: new Map(),
+    drag: null,
+    pinch: null,
+    lastTap: null,
+    closeTimer: null,
+    previousFocus: null,
+    scrollY: 0,
+    previousBodyOverflow: "",
+    previousBodyPaddingRight: ""
+  };
+  const zoomSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path><path d="M10.8 7.7v6.2M7.7 10.8h6.2"></path></svg>';
   const $ = (selector) => document.querySelector(selector);
   const laptopSvg = '<svg viewBox="0 0 120 82" role="img" aria-label="Иконка ноутбука" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="8" width="80" height="53" rx="5" fill="#eef1f7" stroke="#657086" stroke-width="3"/><path d="M14 67h92l8 7H6l8-7Z" fill="#d7dce6" stroke="#657086" stroke-width="3" stroke-linejoin="round"/><path d="M33 22h54v28H33z" fill="#fff" opacity=".8"/><path d="M47 36h26" stroke="#635bff" stroke-width="3" stroke-linecap="round"/></svg>';
   const monoSvg = '<svg viewBox="0 0 120 86" role="img" aria-label="Иконка моноблока" xmlns="http://www.w3.org/2000/svg"><rect x="18" y="7" width="84" height="55" rx="5" fill="#eef1f7" stroke="#657086" stroke-width="3"/><path d="M42 70h36l4 8H38l4-8Z" fill="#d7dce6" stroke="#657086" stroke-width="3" stroke-linejoin="round"/><path d="M31 22h58v28H31z" fill="#fff" opacity=".82"/><circle cx="60" cy="15" r="2" fill="#657086"/><path d="M48 36h24" stroke="#635bff" stroke-width="3" stroke-linecap="round"/></svg>';
@@ -360,7 +380,10 @@
   }
 
   function getProductImages(product) {
-    const candidates = Array.isArray(product.images) ? product.images : (product.image ? [product.image] : []);
+    const candidates = [
+      ...(product.image ? [product.image] : []),
+      ...(Array.isArray(product.images) ? product.images : [])
+    ];
     return [...new Set(candidates.filter((value) => typeof value === "string" && value.trim()))];
   }
 
@@ -381,6 +404,441 @@
 
   function liveCatalogDetails(product) {
     return window.AKSCatalogData?.get(product.id) || null;
+  }
+
+
+  function clamp(value, minimum, maximum) {
+    return Math.min(Math.max(value, minimum), maximum);
+  }
+
+  function galleryElements() {
+    return {
+      visual: $("#productVisual"),
+      mainImage: document.querySelector("#productVisual img[data-gallery-main]"),
+      thumbnails: $("#productThumbnails"),
+      lightbox: $("#productLightbox"),
+      lightboxStage: $("#productLightboxStage"),
+      lightboxImage: $("#productLightboxImage"),
+      lightboxThumbs: $("#productLightboxThumbnails"),
+      magnifier: $("#productMagnifier"),
+      magnifierImage: document.querySelector("#productMagnifier img")
+    };
+  }
+
+  function setMainGalleryImage(index) {
+    if (!galleryState.images.length) return;
+    const normalizedIndex = (index + galleryState.images.length) % galleryState.images.length;
+    galleryState.currentIndex = normalizedIndex;
+    const elements = galleryElements();
+    if (elements.mainImage) {
+      elements.mainImage.src = galleryState.images[normalizedIndex];
+      elements.mainImage.alt = galleryState.productName + " — фото " + (normalizedIndex + 1);
+      elements.mainImage.dataset.galleryIndex = String(normalizedIndex);
+    }
+    document.querySelectorAll(".product-thumb").forEach((thumb, thumbIndex) => {
+      const active = thumbIndex === normalizedIndex;
+      thumb.classList.toggle("active", active);
+      thumb.setAttribute("aria-current", active ? "true" : "false");
+    });
+    if (elements.magnifierImage) elements.magnifierImage.src = galleryState.images[normalizedIndex];
+    hideMagnifier();
+  }
+
+  function updateLightboxTransform() {
+    const elements = galleryElements();
+    if (!elements.lightboxImage || !elements.lightboxStage) return;
+    const baseWidth = elements.lightboxImage.offsetWidth;
+    const baseHeight = elements.lightboxImage.offsetHeight;
+    const maxX = Math.max(0, (baseWidth * galleryState.lightboxZoom - elements.lightboxStage.clientWidth) / 2);
+    const maxY = Math.max(0, (baseHeight * galleryState.lightboxZoom - elements.lightboxStage.clientHeight) / 2);
+    galleryState.panX = clamp(galleryState.panX, -maxX, maxX);
+    galleryState.panY = clamp(galleryState.panY, -maxY, maxY);
+    elements.lightboxImage.style.transform =
+      "translate3d(" + galleryState.panX + "px," + galleryState.panY + "px,0) scale(" + galleryState.lightboxZoom + ")";
+    elements.lightboxStage.classList.toggle("is-zoomed", galleryState.lightboxZoom > 1.02);
+    const resetButton = document.querySelector('.product-lightbox-control[data-action="reset"]');
+    if (resetButton) resetButton.textContent = Math.round(galleryState.lightboxZoom * 100) + "%";
+  }
+
+  function resetLightboxTransform() {
+    galleryState.lightboxZoom = 1;
+    galleryState.panX = 0;
+    galleryState.panY = 0;
+    galleryState.drag = null;
+    galleryState.pinch = null;
+    updateLightboxTransform();
+  }
+
+  function setLightboxZoom(nextZoom) {
+    galleryState.lightboxZoom = clamp(Number(nextZoom) || 1, 1, 3);
+    if (galleryState.lightboxZoom <= 1.02) {
+      galleryState.panX = 0;
+      galleryState.panY = 0;
+    }
+    updateLightboxTransform();
+  }
+
+  function updateLightboxThumbnails() {
+    const elements = galleryElements();
+    if (!elements.lightboxThumbs) return;
+    elements.lightboxThumbs.innerHTML = galleryState.images.map((src, index) =>
+      '<button class="product-lightbox-thumb' + (index === galleryState.currentIndex ? ' active' : '') +
+      '" type="button" data-lightbox-index="' + index + '" aria-label="Открыть фото ' + (index + 1) +
+      '" aria-current="' + (index === galleryState.currentIndex ? 'true' : 'false') + '">' +
+      '<img src="' + escapeHtml(src) + '" alt="" loading="lazy" decoding="async"></button>'
+    ).join("");
+    elements.lightboxThumbs.hidden = galleryState.images.length < 2;
+  }
+
+  function updateLightboxView() {
+    const elements = galleryElements();
+    if (!elements.lightboxImage) return;
+    const src = galleryState.images[galleryState.currentIndex];
+    elements.lightboxImage.src = src || "";
+    elements.lightboxImage.alt = galleryState.productName + " — фото " + (galleryState.currentIndex + 1);
+    const counter = $("#productLightboxCounter");
+    if (counter) counter.textContent = (galleryState.currentIndex + 1) + " / " + galleryState.images.length;
+    const title = $("#productLightboxTitle");
+    if (title) title.textContent = galleryState.productName;
+    updateLightboxThumbnails();
+    resetLightboxTransform();
+  }
+
+  function lockPageScroll() {
+    const body = document.body;
+    galleryState.scrollY = window.scrollY;
+    galleryState.previousBodyOverflow = body.style.overflow;
+    galleryState.previousBodyPaddingRight = body.style.paddingRight;
+    const scrollbarWidth = Math.max(0, window.innerWidth - document.documentElement.clientWidth);
+    body.classList.add("product-lightbox-open");
+    body.style.overflow = "hidden";
+    if (scrollbarWidth) body.style.paddingRight = scrollbarWidth + "px";
+  }
+
+  function unlockPageScroll() {
+    const body = document.body;
+    body.classList.remove("product-lightbox-open");
+    body.style.overflow = galleryState.previousBodyOverflow;
+    body.style.paddingRight = galleryState.previousBodyPaddingRight;
+    window.scrollTo(0, galleryState.scrollY);
+  }
+
+  function openLightbox(index) {
+    if (!galleryState.images.length) return;
+    const elements = galleryElements();
+    if (!elements.lightbox) return;
+    if (galleryState.closeTimer) {
+      clearTimeout(galleryState.closeTimer);
+      galleryState.closeTimer = null;
+    }
+    galleryState.previousFocus = document.activeElement;
+    galleryState.currentIndex = (index + galleryState.images.length) % galleryState.images.length;
+    galleryState.lightboxOpen = true;
+    updateLightboxView();
+    elements.lightbox.hidden = false;
+    elements.lightbox.setAttribute("aria-hidden", "false");
+    lockPageScroll();
+    window.requestAnimationFrame(() => elements.lightbox.classList.add("is-open"));
+    const closeButton = $("#productLightboxClose");
+    if (closeButton) closeButton.focus({preventScroll:true});
+  }
+
+  function closeLightbox() {
+    const elements = galleryElements();
+    if (!elements.lightbox || !galleryState.lightboxOpen) return;
+    galleryState.lightboxOpen = false;
+    galleryState.activePointers.clear();
+    galleryState.drag = null;
+    galleryState.pinch = null;
+    elements.lightbox.classList.remove("is-open");
+    elements.lightbox.setAttribute("aria-hidden", "true");
+    unlockPageScroll();
+    galleryState.closeTimer = window.setTimeout(() => {
+      if (!galleryState.lightboxOpen) elements.lightbox.hidden = true;
+    }, 210);
+    if (galleryState.previousFocus && typeof galleryState.previousFocus.focus === "function") {
+      galleryState.previousFocus.focus({preventScroll:true});
+    }
+  }
+
+  function moveLightbox(delta) {
+    if (!galleryState.images.length) return;
+    setMainGalleryImage(galleryState.currentIndex + delta);
+    updateLightboxView();
+  }
+
+  function showMagnifier(clientX, clientY) {
+    const elements = galleryElements();
+    if (!elements.visual || !elements.mainImage || !elements.magnifier || !elements.magnifierImage) return;
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    const imageRect = elements.mainImage.getBoundingClientRect();
+    if (!imageRect.width || !imageRect.height ||
+        clientX < imageRect.left || clientX > imageRect.right ||
+        clientY < imageRect.top || clientY > imageRect.bottom) {
+      hideMagnifier();
+      return;
+    }
+    const boxWidth = elements.magnifier.offsetWidth || 350;
+    const boxHeight = elements.magnifier.offsetHeight || 350;
+    const preferredLeft = imageRect.right + 18;
+    if (window.innerWidth - preferredLeft < boxWidth + 12) {
+      hideMagnifier();
+      return;
+    }
+    const left = clamp(preferredLeft, 12, window.innerWidth - boxWidth - 12);
+    const top = clamp(imageRect.top, 12, window.innerHeight - boxHeight - 12);
+    const percentX = (clientX - imageRect.left) / imageRect.width;
+    const percentY = (clientY - imageRect.top) / imageRect.height;
+    const scale = 2.4;
+    const scaledWidth = imageRect.width * scale;
+    const scaledHeight = imageRect.height * scale;
+    elements.magnifier.style.left = left + "px";
+    elements.magnifier.style.top = top + "px";
+    elements.magnifierImage.src = galleryState.images[galleryState.currentIndex];
+    elements.magnifierImage.style.width = scaledWidth + "px";
+    elements.magnifierImage.style.height = scaledHeight + "px";
+    elements.magnifierImage.style.left = (boxWidth / 2 - percentX * scaledWidth) + "px";
+    elements.magnifierImage.style.top = (boxHeight / 2 - percentY * scaledHeight) + "px";
+    elements.magnifier.classList.add("is-visible");
+  }
+
+  function hideMagnifier() {
+    const magnifier = $("#productMagnifier");
+    if (magnifier) magnifier.classList.remove("is-visible");
+  }
+
+  function startLightboxPointer(event) {
+    const elements = galleryElements();
+    if (!elements.lightboxStage || event.target.closest("button")) return;
+    event.preventDefault();
+    elements.lightboxStage.setPointerCapture?.(event.pointerId);
+    galleryState.activePointers.set(event.pointerId, {
+      id:event.pointerId,
+      type:event.pointerType,
+      x:event.clientX,
+      y:event.clientY,
+      startX:event.clientX,
+      startY:event.clientY,
+      startTime:Date.now()
+    });
+    if (galleryState.activePointers.size >= 2) {
+      const points = [...galleryState.activePointers.values()];
+      const distance = Math.hypot(points[0].x - points[1].x, points[0].y - points[1].y);
+      galleryState.pinch = {
+        startDistance:Math.max(1, distance),
+        startZoom:galleryState.lightboxZoom
+      };
+      galleryState.drag = null;
+    } else {
+      galleryState.drag = {
+        id:event.pointerId,
+        startX:event.clientX,
+        startY:event.clientY,
+        startTime:Date.now(),
+        startPanX:galleryState.panX,
+        startPanY:galleryState.panY,
+        moved:false
+      };
+    }
+  }
+
+  function moveLightboxPointer(event) {
+    const elements = galleryElements();
+    const point = galleryState.activePointers.get(event.pointerId);
+    if (!point || !elements.lightboxStage) return;
+    point.x = event.clientX;
+    point.y = event.clientY;
+    if (galleryState.activePointers.size >= 2 && galleryState.pinch) {
+      const points = [...galleryState.activePointers.values()];
+      const distance = Math.hypot(points[0].x - points[1].x, points[0].y - points[1].y);
+      setLightboxZoom(galleryState.pinch.startZoom * distance / galleryState.pinch.startDistance);
+      return;
+    }
+    if (!galleryState.drag || galleryState.drag.id !== event.pointerId || galleryState.lightboxZoom <= 1.02) return;
+    const dx = event.clientX - galleryState.drag.startX;
+    const dy = event.clientY - galleryState.drag.startY;
+    galleryState.drag.moved = galleryState.drag.moved || Math.abs(dx) > 4 || Math.abs(dy) > 4;
+    galleryState.panX = galleryState.drag.startPanX + dx;
+    galleryState.panY = galleryState.drag.startPanY + dy;
+    updateLightboxTransform();
+  }
+
+  function endLightboxPointer(event) {
+    const point = galleryState.activePointers.get(event.pointerId);
+    if (!point) return;
+    galleryState.activePointers.delete(event.pointerId);
+    const drag = galleryState.drag && galleryState.drag.id === event.pointerId ? galleryState.drag : null;
+    const dx = event.clientX - point.startX;
+    const dy = event.clientY - point.startY;
+    const duration = Date.now() - point.startTime;
+    const wasPinching = Boolean(galleryState.pinch);
+    if (galleryState.activePointers.size >= 1) {
+      const remaining = [...galleryState.activePointers.values()][0];
+      galleryState.pinch = null;
+      galleryState.drag = {
+        id:remaining.id,
+        startX:remaining.x,
+        startY:remaining.y,
+        startTime:Date.now(),
+        startPanX:galleryState.panX,
+        startPanY:galleryState.panY,
+        moved:false
+      };
+    } else {
+      galleryState.pinch = null;
+      galleryState.drag = null;
+      if (!wasPinching && point.type === "touch" && galleryState.lightboxZoom <= 1.02 &&
+          duration < 700 && Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy)) {
+        moveLightbox(dx < 0 ? 1 : -1);
+        galleryState.lastTap = null;
+        return;
+      }
+      if (!wasPinching && point.type === "touch" && duration < 280 &&
+          Math.hypot(dx, dy) < 18) {
+        const now = Date.now();
+        if (galleryState.lastTap && now - galleryState.lastTap.time < 340 &&
+            Math.hypot(event.clientX - galleryState.lastTap.x, event.clientY - galleryState.lastTap.y) < 28) {
+          setLightboxZoom(galleryState.lightboxZoom > 1.02 ? 1 : 2.2);
+          galleryState.lastTap = null;
+        } else {
+          galleryState.lastTap = {time:now,x:event.clientX,y:event.clientY};
+        }
+      }
+    }
+    elementsReleasePointer(event);
+  }
+
+  function elementsReleasePointer(event) {
+    const stage = $("#productLightboxStage");
+    if (stage && stage.hasPointerCapture?.(event.pointerId)) stage.releasePointerCapture(event.pointerId);
+  }
+
+  function initLightboxInteractions() {
+    const elements = galleryElements();
+    if (!elements.lightbox || !elements.lightboxStage) return;
+    const close = () => closeLightbox();
+    document.querySelectorAll("[data-lightbox-close]").forEach((node) => node.addEventListener("click", close));
+    $("#productLightboxClose")?.addEventListener("click", close);
+    elements.lightboxThumbs?.addEventListener("click", (event) => {
+      const thumb = event.target.closest("[data-lightbox-index]");
+      if (!thumb) return;
+      setMainGalleryImage(Number(thumb.dataset.lightboxIndex));
+      updateLightboxView();
+    });
+    elements.lightboxStage.addEventListener("pointerdown", startLightboxPointer);
+    elements.lightboxStage.addEventListener("pointermove", moveLightboxPointer);
+    elements.lightboxStage.addEventListener("pointerup", endLightboxPointer);
+    elements.lightboxStage.addEventListener("pointercancel", endLightboxPointer);
+    elements.lightboxStage.addEventListener("wheel", (event) => {
+      event.preventDefault();
+      setLightboxZoom(galleryState.lightboxZoom + (event.deltaY < 0 ? .25 : -.25));
+    }, {passive:false});
+    elements.lightboxStage.addEventListener("dblclick", (event) => {
+      if (event.target.closest("button")) return;
+      event.preventDefault();
+      setLightboxZoom(galleryState.lightboxZoom > 1.02 ? 1 : 2.2);
+    });
+    document.querySelectorAll(".product-lightbox-control").forEach((button) => {
+      button.addEventListener("click", () => {
+        const action = button.dataset.action;
+        if (action === "zoom-in") setLightboxZoom(galleryState.lightboxZoom + .25);
+        if (action === "zoom-out") setLightboxZoom(galleryState.lightboxZoom - .25);
+        if (action === "reset") setLightboxZoom(1);
+        if (action === "previous") moveLightbox(-1);
+        if (action === "next") moveLightbox(1);
+      });
+    });
+    document.querySelectorAll(".product-lightbox-arrow").forEach((button) => {
+      button.addEventListener("click", () => moveLightbox(button.classList.contains("next") ? 1 : -1));
+    });
+    elements.lightboxImage?.addEventListener("load", updateLightboxTransform);
+    window.addEventListener("resize", () => {
+      updateLightboxTransform();
+      hideMagnifier();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (!galleryState.lightboxOpen) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeLightbox();
+      } else if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        moveLightbox(-1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        moveLightbox(1);
+      } else if (event.key === "+" || event.key === "=") {
+        event.preventDefault();
+        setLightboxZoom(galleryState.lightboxZoom + .25);
+      } else if (event.key === "-" || event.key === "_") {
+        event.preventDefault();
+        setLightboxZoom(galleryState.lightboxZoom - .25);
+      }
+    });
+  }
+
+  function renderProductGallery(product, images) {
+    const visual = $("#productVisual");
+    const gallery = document.querySelector(".product-gallery");
+    const thumbnails = $("#productThumbnails");
+    galleryState.images = images;
+    galleryState.productName = product.name;
+    galleryState.currentIndex = 0;
+    if (gallery) gallery.classList.toggle("no-thumbnails", images.length === 0);
+    if (thumbnails) {
+      thumbnails.innerHTML = images.map((src, index) =>
+        '<button class="product-thumb' + (index === 0 ? ' active' : '') + '" type="button" data-image-src="' +
+        escapeHtml(src) + '" aria-current="' + (index === 0 ? 'true' : 'false') + '" aria-label="Показать фото ' + (index + 1) + '">' +
+        '<img src="' + escapeHtml(src) + '" alt="" loading="lazy" decoding="async"></button>'
+      ).join("");
+      thumbnails.hidden = images.length === 0;
+    }
+    if (visual && images.length) {
+      visual.classList.add("has-gallery");
+      visual.setAttribute("role", "button");
+      visual.setAttribute("tabindex", "0");
+      visual.setAttribute("aria-label", "Открыть галерею фотографий товара");
+      visual.innerHTML = '<img data-gallery-main data-gallery-index="0" src="' + escapeHtml(images[0]) + '" alt="' +
+        escapeHtml(product.name + " — фото 1") + '" loading="eager" decoding="async"><button class="product-zoom-trigger" type="button" aria-label="Увеличить фотографию">' +
+        zoomSvg + '</button>';
+    } else if (visual) {
+      visual.classList.remove("has-gallery");
+      visual.removeAttribute("role");
+      visual.removeAttribute("tabindex");
+      visual.removeAttribute("aria-label");
+      const copy = categoryCopy(product);
+      const placeholderSvg = placeholderFor(product, copy);
+      visual.innerHTML = '<div class="product-placeholder"><div class="product-placeholder-icon" aria-hidden="true">' +
+        placeholderSvg + '</div><div class="product-placeholder-caption">Изображение товара</div></div>';
+    }
+  }
+
+  function initGalleryInteractions() {
+    const elements = galleryElements();
+    if (!elements.visual) return;
+    if (galleryState.images.length) {
+      elements.visual.addEventListener("click", (event) => {
+        if (event.target.closest(".product-zoom-trigger") || event.target.closest("img[data-gallery-main]")) {
+          openLightbox(galleryState.currentIndex);
+        }
+      });
+      elements.visual.addEventListener("keydown", (event) => {
+        if ((event.key === "Enter" || event.key === " ") && !event.target.closest("button")) {
+          event.preventDefault();
+          openLightbox(galleryState.currentIndex);
+        }
+      });
+      elements.visual.addEventListener("pointerenter", (event) => showMagnifier(event.clientX, event.clientY));
+      elements.visual.addEventListener("pointermove", (event) => showMagnifier(event.clientX, event.clientY));
+      elements.visual.addEventListener("pointerleave", hideMagnifier);
+      elements.thumbnails?.addEventListener("click", (event) => {
+        const thumb = event.target.closest("[data-image-src]");
+        if (!thumb) return;
+        const index = [...elements.thumbnails.querySelectorAll("[data-image-src]")].indexOf(thumb);
+        if (index >= 0) setMainGalleryImage(index);
+      });
+    }
+    initLightboxInteractions();
   }
 
   function render(product) {
@@ -420,27 +878,7 @@
     setText("#productAvailability", liveDetails?.availability || "Наличие уточняется");
 
     const images = getProductImages(product);
-    const visual = $("#productVisual");
-    const gallery = document.querySelector(".product-gallery");
-    const thumbnails = $("#productThumbnails");
-    if (gallery) gallery.classList.toggle("no-thumbnails", images.length === 0);
-    if (thumbnails) {
-      thumbnails.innerHTML = images.map((src, index) =>
-        '<button class="product-thumb' + (index === 0 ? ' active' : '') + '" type="button" data-image-src="' +
-        escapeHtml(src) + '" aria-label="Показать фото ' + (index + 1) + '">' +
-        '<img src="' + escapeHtml(src) + '" alt="" loading="lazy" decoding="async">' +
-        '</button>'
-      ).join("");
-      thumbnails.hidden = images.length === 0;
-    }
-    if (visual && images.length) {
-      visual.innerHTML = '<img data-gallery-main src="' + escapeHtml(images[0]) + '" alt="' +
-        escapeHtml(product.name) + '" loading="eager" decoding="async">';
-    } else if (visual) {
-      const placeholderSvg = placeholderFor(product, copy);
-      visual.innerHTML = '<div class="product-placeholder"><div class="product-placeholder-icon" aria-hidden="true">' +
-        placeholderSvg + '</div><div class="product-placeholder-caption">Изображение товара</div></div>';
-    }
+    renderProductGallery(product, images);
 
     renderMainSpecs(product);
     renderFullSpecs(product);
@@ -467,15 +905,6 @@
       const added = button.getAttribute("aria-pressed") === "true";
       button.setAttribute("aria-pressed", String(!added));
       button.textContent = added ? "Добавить" : "Добавлено";
-    });
-    document.querySelectorAll(".product-thumb[data-image-src]").forEach((thumb) => {
-      thumb.addEventListener("click", () => {
-        const mainImage = document.querySelector("#productVisual img[data-gallery-main]");
-        const imageSrc = thumb.getAttribute("data-image-src");
-        if (mainImage && imageSrc) mainImage.src = imageSrc;
-        document.querySelectorAll(".product-thumb").forEach((item) => item.classList.remove("active"));
-        thumb.classList.add("active");
-      });
     });
   }
 

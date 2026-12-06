@@ -46,6 +46,68 @@
     .product-gallery{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:stretch;min-height:500px}
     .product-visual{display:flex;align-items:center;justify-content:center;min-height:500px;padding:28px;border:0;border-radius:18px;background:#fff;overflow:hidden}
     .product-visual img{display:block;width:100%;height:100%;max-width:100%;max-height:430px;object-fit:contain}
+
+    .product-visual.has-gallery{position:relative;cursor:zoom-in}
+    .product-visual.has-gallery:focus-visible{outline:3px solid rgba(99,91,255,.32);outline-offset:3px}
+    .product-zoom-trigger{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(229,231,235,.95);border-radius:12px;background:rgba(255,255,255,.94);color:#252a35;box-shadow:0 8px 22px rgba(24,32,58,.12);cursor:zoom-in;transition:transform .18s ease,background-color .18s ease,color .18s ease,box-shadow .18s ease}
+    .product-zoom-trigger:hover{transform:translateY(-2px);background:#635bff;color:#fff;box-shadow:0 10px 24px rgba(99,91,255,.24)}
+    .product-zoom-trigger:focus-visible{outline:3px solid rgba(99,91,255,.32);outline-offset:2px}
+    .product-zoom-trigger svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    #productMagnifier{position:fixed;z-index:180;width:350px;height:350px;border:1px solid rgba(213,216,226,.98);border-radius:18px;background:#fff;box-shadow:0 18px 42px rgba(24,32,58,.22);overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,visibility .18s ease}
+    #productMagnifier.is-visible{opacity:1;visibility:visible}
+    #productMagnifier::before{content:"";position:absolute;inset:0;z-index:1;border:1px solid rgba(255,255,255,.74);border-radius:inherit;pointer-events:none}
+    #productMagnifier img{position:absolute;display:block;max-width:none;max-height:none;user-select:none;pointer-events:none}
+    .product-lightbox[hidden]{display:none!important}
+    .product-lightbox{position:fixed;inset:0;z-index:220;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(7,10,20,.88);opacity:0;transition:opacity .2s ease}
+    .product-lightbox.is-open{opacity:1}
+    .product-lightbox-backdrop{position:absolute;inset:0}
+    .product-lightbox-dialog{position:relative;z-index:1;display:grid;grid-template-rows:auto minmax(0,1fr) auto;width:min(1180px,100%);height:min(850px,100%);min-height:430px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:#111522;color:#fff;box-shadow:0 28px 80px rgba(0,0,0,.4);overflow:hidden}
+    .product-lightbox-header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(17,21,34,.94)}
+    .product-lightbox-heading{display:flex;align-items:center;gap:12px;min-width:0}
+    .product-lightbox-counter{flex:0 0 auto;color:#fff;font-size:13px;font-weight:850;white-space:nowrap}
+    .product-lightbox-title{max-width:min(56vw,650px);overflow:hidden;color:#cdd3e1;font-size:12px;text-overflow:ellipsis;white-space:nowrap}
+    .product-lightbox-controls{display:flex;align-items:center;gap:7px;flex:0 0 auto}
+    .product-lightbox-control,.product-lightbox-close{display:grid;place-items:center;width:36px;height:36px;border:1px solid rgba(255,255,255,.18);border-radius:10px;background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:19px;line-height:1;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
+    .product-lightbox-control:hover,.product-lightbox-close:hover{transform:translateY(-1px);border-color:rgba(255,255,255,.42);background:rgba(99,91,255,.78)}
+    .product-lightbox-control:focus-visible,.product-lightbox-close:focus-visible,.product-lightbox-arrow:focus-visible{outline:3px solid rgba(173,168,255,.75);outline-offset:2px}
+    .product-lightbox-control[data-action="reset"]{width:auto;padding:0 10px;font-size:11px;font-weight:800}
+    .product-lightbox-close{margin-left:4px;font-size:26px}
+    .product-lightbox-stage{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;padding:24px 76px;overflow:hidden;touch-action:none;user-select:none;cursor:grab}
+    .product-lightbox-stage.is-dragging{cursor:grabbing}
+    .product-lightbox-stage.is-zoomed{cursor:grab}
+    .product-lightbox-image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;transform:translate3d(0,0,0) scale(1);transform-origin:center;will-change:transform;pointer-events:none;user-select:none}
+    .product-lightbox-arrow{position:absolute;top:50%;z-index:2;display:grid;place-items:center;width:48px;height:58px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(12,16,28,.68);color:#fff;font-size:34px;line-height:1;cursor:pointer;transform:translateY(-50%);transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
+    .product-lightbox-arrow:hover{border-color:rgba(255,255,255,.4);background:rgba(99,91,255,.82)}
+    .product-lightbox-arrow.prev{left:16px}
+    .product-lightbox-arrow.next{right:16px}
+    .product-lightbox-footer{display:flex;justify-content:center;min-height:86px;padding:12px 18px 16px;border-top:1px solid rgba(255,255,255,.1);background:rgba(17,21,34,.94)}
+    .product-lightbox-thumbnails{display:flex;gap:9px;max-width:100%;padding:1px 2px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+    .product-lightbox-thumbnails[hidden]{display:none}
+    .product-lightbox-thumb{flex:0 0 72px;display:grid;place-items:center;width:72px;height:54px;padding:2px;border:1px solid rgba(255,255,255,.2);border-radius:9px;background:rgba(255,255,255,.08);cursor:pointer;overflow:hidden;transition:border-color .18s ease,background-color .18s ease,transform .18s ease}
+    .product-lightbox-thumb:hover{transform:translateY(-1px);border-color:rgba(255,255,255,.52)}
+    .product-lightbox-thumb.active{border-color:#a8a2ff;background:rgba(99,91,255,.36);box-shadow:0 0 0 2px rgba(168,162,255,.22)}
+    .product-lightbox-thumb img{display:block;width:100%;height:100%;object-fit:contain}
+    body.product-lightbox-open{overflow:hidden;overscroll-behavior:none}
+    @media(max-width:1180px),(hover:none),(pointer:coarse){
+      #productMagnifier{display:none!important}
+    }
+    @media(max-width:560px){
+      .product-zoom-trigger{right:10px;bottom:10px;width:38px;height:38px;border-radius:11px}
+      .product-lightbox{padding:0}
+      .product-lightbox-dialog{width:100%;height:100%;min-height:0;border:0;border-radius:0}
+      .product-lightbox-header{min-height:58px;padding:10px 12px}
+      .product-lightbox-title{display:none}
+      .product-lightbox-controls{gap:5px}
+      .product-lightbox-control,.product-lightbox-close{width:34px;height:34px}
+      .product-lightbox-control[data-action="reset"]{width:52px;padding:0;font-size:10px}
+      .product-lightbox-stage{padding:18px 48px 26px}
+      .product-lightbox-arrow{width:36px;height:48px;border-radius:11px;font-size:27px;background:rgba(12,16,28,.52)}
+      .product-lightbox-arrow.prev{left:8px}
+      .product-lightbox-arrow.next{right:8px}
+      .product-lightbox-footer{min-height:82px;padding:10px 12px 14px}
+      .product-lightbox-thumb{flex-basis:64px;width:64px;height:48px}
+    }
+
     .product-placeholder{text-align:center;color:#9ca3b2}
     .product-placeholder-icon{display:grid;place-items:center;width:260px;height:198px;margin:0 auto 17px;border:1px solid #e1e5ed;border-radius:24px;background:#fbfcff;box-shadow:0 13px 32px rgba(24,32,58,.07)}
     .product-placeholder-icon svg{display:block;width:190px;height:auto}
@@ -346,6 +408,34 @@
       </div>
     </div>
   </main>
+
+  <div id="productMagnifier" aria-hidden="true"><img alt="" draggable="false"></div>
+  <div id="productLightbox" class="product-lightbox" hidden aria-hidden="true">
+    <div class="product-lightbox-backdrop" data-lightbox-close></div>
+    <div class="product-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Галерея фотографий товара">
+      <div class="product-lightbox-header">
+        <div class="product-lightbox-heading">
+          <span id="productLightboxCounter" class="product-lightbox-counter">1 / 1</span>
+          <span id="productLightboxTitle" class="product-lightbox-title"></span>
+        </div>
+        <div class="product-lightbox-controls">
+          <button class="product-lightbox-control" type="button" data-action="zoom-out" aria-label="Уменьшить фото">−</button>
+          <button class="product-lightbox-control" type="button" data-action="reset" aria-label="Сбросить увеличение">100%</button>
+          <button class="product-lightbox-control" type="button" data-action="zoom-in" aria-label="Увеличить фото">+</button>
+          <button id="productLightboxClose" class="product-lightbox-close" type="button" aria-label="Закрыть галерею">×</button>
+        </div>
+      </div>
+      <div id="productLightboxStage" class="product-lightbox-stage" aria-label="Фотография товара">
+        <button class="product-lightbox-arrow prev" type="button" data-action="previous" aria-label="Предыдущее фото">‹</button>
+        <img id="productLightboxImage" class="product-lightbox-image" alt="" draggable="false">
+        <button class="product-lightbox-arrow next" type="button" data-action="next" aria-label="Следующее фото">›</button>
+      </div>
+      <div class="product-lightbox-footer">
+        <div id="productLightboxThumbnails" class="product-lightbox-thumbnails" aria-label="Миниатюры фотографий"></div>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
   <script src="rgw_catalog_data.js?v=20261201-live-catalog"></script>
   <script src="rgw_global_catalog.js?v=20261201-live-catalog"></script>

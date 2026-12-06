@@ -220,7 +220,7 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!modal.hidd
 render();
 const liveCatalogReady=window.AKSCatalogData?.ready||Promise.resolve();
 Promise.all([
-  fetch('products.json').then(response=>{if(!response.ok)throw new Error('products');return response.json()}),
+  fetch('products.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('products');return response.json()}),
   Promise.resolve(liveCatalogReady).catch(()=>null)
 ]).then(([products])=>{
   steps.forEach(step=>state.data.set(step.key,products.filter(product=>product.category===step.key)));

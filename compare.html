@@ -6,7 +6,7 @@
   <title>Сравнение товаров — АКС</title>
   <meta name="description" content="Сравнение товаров в интернет-магазине АКС">
   <link rel="stylesheet" href="rgw_global_catalog.css">
-  <link rel="stylesheet" href="rgw_compare.css?v=20261206-compare">
+  <link rel="stylesheet" href="rgw_compare.css?v=20261206-compare-redesign">
 </head>
 <body class="aks-compare-page">
   <header class="header">
@@ -36,16 +36,20 @@
 
       <header class="aks-compare-heading">
         <div class="aks-compare-heading-copy">
-          <p class="aks-compare-eyebrow">АКС · СРАВНЕНИЕ</p>
+          <p class="aks-compare-eyebrow"><span class="aks-compare-eyebrow-mark" aria-hidden="true">⇄</span> АКС · СРАВНЕНИЕ</p>
           <h1>Сравнение товаров</h1>
           <p id="compareCategory" class="aks-compare-category">Выберите товары в каталоге</p>
+        </div>
+        <div class="aks-compare-selection-summary" aria-live="polite">
+          <strong id="compareSelectedCount">0</strong>
+          <span>товара<br>выбрано</span>
         </div>
       </header>
 
       <div class="aks-compare-toolbar">
         <div class="aks-compare-toolbar-left">
+          <span class="aks-compare-toolbar-title">Параметры сравнения</span>
           <label class="aks-compare-diff-label" for="compareOnlyDiff"><input id="compareOnlyDiff" type="checkbox" disabled><span>Только различия</span></label>
-          <span class="aks-compare-status">Выбрано: <strong id="compareSelectedCount">0</strong></span>
         </div>
         <div class="aks-compare-toolbar-right">
           <button id="compareClearButton" type="button" disabled>Очистить сравнение</button>

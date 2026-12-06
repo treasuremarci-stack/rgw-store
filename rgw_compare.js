@@ -6,6 +6,7 @@
   const STORAGE_KEY = "aks_compare_selection_v1";
   const MAX_PRODUCTS = 4;
   const COMPARE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="7" height="14" rx="1.5"></rect><rect x="13" y="5" width="7" height="14" rx="1.5"></rect><path d="M7.5 9h0M16.5 9h0"></path></svg>';
+  const HEART_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"></path></svg>';
   const EMPTY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="7" height="14" rx="1.5"></rect><rect x="13" y="5" width="7" height="14" rx="1.5"></rect><path d="M7.5 9h0M16.5 9h0"></path></svg>';
 
   let products = [];
@@ -324,6 +325,52 @@
     "Охлаждение":["Модель","Тип охлаждения","Размер радиатора","Совместимость","Подсветка","Бренд"]
   };
 
+  const CATEGORY_GROUPS = {
+    "Ноутбуки": {
+      "Модель":"Основное", "Бренд":"Основное", "ОС":"Основное",
+      "Процессор":"Производительность", "Графика":"Производительность",
+      "Оперативная память":"Память и накопитель", "Накопитель":"Память и накопитель",
+      "Экран":"Экран и мультимедиа", "Частота обновления":"Экран и мультимедиа",
+      "Интерфейсы":"Подключения", "Сеть":"Подключения",
+      "Питание":"Корпус и питание", "Габариты и вес":"Корпус и питание"
+    },
+    "Видеокарты": {
+      "Модель":"Основное", "Бренд":"Основное", "Графика":"Графический процессор",
+      "Видеопамять":"Память", "Объём":"Память", "Тип памяти":"Память", "Шина памяти":"Память",
+      "Интерфейс":"Подключения", "Видеовыходы":"Подключения"
+    },
+    "Мониторы": {
+      "Модель":"Основное", "Бренд":"Основное", "Диагональ":"Экран",
+      "Разрешение":"Экран", "Тип матрицы":"Экран", "Частота обновления":"Экран",
+      "Время отклика":"Экран", "Интерфейс":"Подключения"
+    },
+    "Оперативная память": {
+      "Модель":"Основное", "Бренд":"Основное", "Тип памяти":"Память",
+      "Объём":"Память", "Частота":"Память", "Форм-фактор":"Конструкция",
+      "Задержка":"Параметры модуля", "Тайминги":"Параметры модуля", "Напряжение":"Параметры модуля",
+      "Комплект":"Параметры модуля", "Интерфейс":"Конструкция"
+    },
+    "Материнские платы": {
+      "Модель":"Основное", "Бренд":"Основное", "Чипсет":"Платформа", "Сокет":"Платформа",
+      "Тип памяти":"Память", "Форм-фактор":"Конструкция", "Слоты памяти":"Память",
+      "Беспроводная сеть":"Подключения"
+    },
+    "Процессоры": {
+      "Модель":"Основное", "Бренд":"Основное", "Ядра/потоки":"Производительность",
+      "Частота":"Производительность", "Кэш":"Производительность", "Сокет":"Платформа",
+      "Графика":"Графика", "Память":"Память"
+    }
+  };
+
+  function groupForLabel(label, category) {
+    const categoryGroups = CATEGORY_GROUPS[category];
+    if (categoryGroups?.[label]) return categoryGroups[label];
+    if (/экран|разрешение|диагональ|матриц|частот обнов/i.test(label)) return "Экран и мультимедиа";
+    if (/памят|объем|объём|накоп|ssd|hdd|интерфейс/i.test(label)) return "Память и подключение";
+    if (/процессор|график|ядр|поток|частот|кэш|сокет/i.test(label)) return "Производительность";
+    return "Основные характеристики";
+  }
+
   function specEntries(product) {
     const entries = new Map();
     const add = (label, value) => {
@@ -354,7 +401,7 @@
     return labels.map((label) => {
       const values = maps.map((map) => map.get(label) || "Не указано");
       const different = new Set(values.map(canonicalValue)).size > 1;
-      return {label, values, different};
+      return {label, values, different, group: groupForLabel(label, category)};
     });
   }
 
@@ -371,8 +418,21 @@
       '<a class="aks-compare-product-name" href="product.html?id=' + encodeURIComponent(product.id) + '">' + escapeHtml(product.name) + '</a>' +
       '<div class="aks-compare-product-price">' + escapeHtml(details.priceText || "Цена уточняется") + '</div>' +
       '<div class="aks-compare-product-stock">' + escapeHtml(details.availability || "Наличие уточняется") + '</div>' +
-      '<div class="aks-compare-product-actions"><a href="product.html?id=' + encodeURIComponent(product.id) + '">Открыть карточку</a><button type="button" data-compare-remove="' + escapeHtml(product.id) + '">Удалить</button></div>' +
+      '<div class="aks-compare-product-actions"><a href="product.html?id=' + encodeURIComponent(product.id) + '">Открыть карточку</a><button class="aks-compare-favorite" type="button" data-compare-favorite="' + escapeHtml(product.id) + '" aria-label="Добавить в избранное" title="Добавить в избранное">' + HEART_ICON + '</button><button class="aks-compare-remove" type="button" data-compare-remove="' + escapeHtml(product.id) + '" aria-label="Убрать из сравнения" title="Убрать из сравнения"></button></div>' +
       '</div>';
+  }
+
+  function syncFavoriteButtons() {
+    const favorites = window.AKSFavorites;
+    document.querySelectorAll("[data-compare-favorite]").forEach((button) => {
+      const id = button.dataset.compareFavorite || "";
+      const active = Boolean(favorites?.has?.(id));
+      const label = active ? "Удалить из избранного" : "Добавить в избранное";
+      button.classList.toggle("is-favorite", active);
+      button.setAttribute("aria-pressed", String(active));
+      button.setAttribute("aria-label", label);
+      button.setAttribute("title", label);
+    });
   }
 
   function renderEmpty(area) {
@@ -388,8 +448,14 @@
     const onlyDiff = Boolean(document.getElementById("compareOnlyDiff")?.checked);
     const visibleRows = onlyDiff ? rows.filter((row) => row.different) : rows;
     const header = '<div class="aks-compare-cell aks-compare-header-cell aks-compare-label-cell">Характеристика</div>' + items.map((product) => '<div class="aks-compare-cell aks-compare-header-cell">' + productHeaderMarkup(product) + '</div>').join("");
-    const body = visibleRows.length ? visibleRows.map((row) => '<div class="aks-compare-row' + (row.different ? ' is-different' : '') + '"><div class="aks-compare-cell aks-compare-label-cell">' + escapeHtml(row.label) + '</div>' + row.values.map((value) => '<div class="aks-compare-cell"><div class="aks-compare-value' + (value === "Не указано" ? ' is-missing' : '') + '">' + escapeHtml(value) + '</div></div>').join("") + '</div>').join("") : '<div class="aks-compare-no-differences">Все показанные характеристики совпадают.</div>';
+    let lastGroup = "";
+    const body = visibleRows.length ? visibleRows.map((row) => {
+      const group = row.group !== lastGroup ? '<div class="aks-compare-group-row">' + escapeHtml(row.group) + '</div>' : '';
+      lastGroup = row.group;
+      return group + '<div class="aks-compare-row' + (row.different ? ' is-different' : '') + '"><div class="aks-compare-cell aks-compare-label-cell">' + escapeHtml(row.label) + '</div>' + row.values.map((value) => '<div class="aks-compare-cell"><div class="aks-compare-value' + (value === "Не указано" ? ' is-missing' : '') + '">' + escapeHtml(value) + '</div></div>').join("") + '</div>';
+    }).join("") : '<div class="aks-compare-no-differences">Все показанные характеристики совпадают.</div>';
     area.innerHTML = '<div class="aks-compare-scroll"><div class="aks-compare-table" style="--compare-columns:' + items.length + '"><div class="aks-compare-row aks-compare-header-row">' + header + '</div>' + body + '</div></div><p class="aks-compare-diff-note">Различающиеся строки подсвечены. «Не указано» означает, что характеристика отсутствует в текущих данных каталога.</p>';
+    syncFavoriteButtons();
   }
 
   function renderComparePage() {
@@ -415,9 +481,21 @@
     if (diffInput) diffInput.addEventListener("change", renderComparePage);
     if (clearButton) clearButton.addEventListener("click", clearSelection);
     document.getElementById("compareTableArea")?.addEventListener("click", (event) => {
+      const favoriteButton = event.target.closest("[data-compare-favorite]");
+      if (favoriteButton) {
+        const id = favoriteButton.dataset.compareFavorite || "";
+        if (window.AKSFavorites?.toggle) {
+          window.AKSFavorites.toggle(id);
+          syncFavoriteButtons();
+        } else {
+          showToast("Избранное ещё загружается. Попробуйте ещё раз.");
+        }
+        return;
+      }
       const removeButton = event.target.closest("[data-compare-remove]");
       if (removeButton) toggleProduct(removeButton.dataset.compareRemove);
     });
+    document.addEventListener("aks:favorites-change", syncFavoriteButtons);
   }
 
   function refreshAll() {
@@ -436,6 +514,7 @@
     if (isComparePage) {
       bindComparePage();
       renderComparePage();
+      window.setTimeout(syncFavoriteButtons, 0);
     }
   }
 

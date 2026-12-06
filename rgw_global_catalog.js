@@ -150,7 +150,7 @@
 (() => {
   "use strict";
   if (window.AKS_COMPARE_DISABLED === true || window.AKSCompare) return;
-  const COMPARE_VERSION = "20261206-compare";
+  const COMPARE_VERSION = "20261206-compare-redesign";
   if (!document.querySelector('link[href*="rgw_compare.css"]')) {
     const style = document.createElement("link");
     style.rel = "stylesheet";

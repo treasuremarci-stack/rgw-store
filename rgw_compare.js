@@ -15,6 +15,9 @@
   let selectedCategory = "";
   let toastTimer = 0;
   let productsReady = false;
+  let compareTooltipTarget = null;
+  let compareTooltipHideTimer = 0;
+  let onlyDifferences = false;
 
   const isComparePage = /(?:^|\/)compare\.html$/i.test(window.location.pathname);
 
@@ -172,7 +175,77 @@
     button.setAttribute("aria-pressed", String(selected));
     button.setAttribute("aria-label", selected ? "Убрать из сравнения" : "Добавить к сравнению");
     button.dataset.tooltip = selected ? "Убрать из сравнения" : "Добавить к сравнению";
-    button.title = selected ? "Убрать из сравнения" : "Добавить к сравнению";
+  }
+
+  function ensureCompareTooltip() {
+    let tooltip = document.getElementById("aksCompareTooltip");
+    if (!tooltip) {
+      tooltip = document.createElement("div");
+      tooltip.id = "aksCompareTooltip";
+      tooltip.className = "aks-compare-tooltip";
+      tooltip.setAttribute("role", "tooltip");
+      tooltip.setAttribute("aria-hidden", "true");
+      document.body.appendChild(tooltip);
+    }
+    return tooltip;
+  }
+
+  function positionCompareTooltip() {
+    if (!compareTooltipTarget || !document.body.contains(compareTooltipTarget)) return;
+    const tooltip = ensureCompareTooltip();
+    const buttonRect = compareTooltipTarget.getBoundingClientRect();
+    const gap = 8;
+    const tooltipWidth = tooltip.offsetWidth;
+    const left = buttonRect.left - gap - tooltipWidth;
+    tooltip.classList.remove("is-right");
+    tooltip.style.left = Math.max(8, left) + "px";
+    tooltip.style.top = (buttonRect.top + buttonRect.height / 2) + "px";
+  }
+
+  function showCompareTooltip(button) {
+    if (!button) return;
+    window.clearTimeout(compareTooltipHideTimer);
+    compareTooltipTarget = button;
+    const tooltip = ensureCompareTooltip();
+    tooltip.textContent = button.dataset.tooltip || button.getAttribute("aria-label") || "";
+    tooltip.setAttribute("aria-hidden", "false");
+    tooltip.classList.add("is-visible");
+    positionCompareTooltip();
+  }
+
+  function hideCompareTooltip(button) {
+    if (button && compareTooltipTarget && button !== compareTooltipTarget) return;
+    const tooltip = document.getElementById("aksCompareTooltip");
+    if (!tooltip) return;
+    tooltip.classList.remove("is-visible");
+    tooltip.setAttribute("aria-hidden", "true");
+    window.clearTimeout(compareTooltipHideTimer);
+    compareTooltipHideTimer = window.setTimeout(() => {
+      compareTooltipTarget = null;
+    }, 190);
+  }
+
+  function bindCompareTooltips() {
+    document.addEventListener("pointerover", (event) => {
+      const button = event.target.closest?.(".aks-compare-toggle");
+      if (!button || (event.relatedTarget && button.contains(event.relatedTarget))) return;
+      showCompareTooltip(button);
+    });
+    document.addEventListener("pointerout", (event) => {
+      const button = event.target.closest?.(".aks-compare-toggle");
+      if (!button || (event.relatedTarget && button.contains(event.relatedTarget))) return;
+      hideCompareTooltip(button);
+    });
+    document.addEventListener("focusin", (event) => {
+      const button = event.target.closest?.(".aks-compare-toggle");
+      if (button) showCompareTooltip(button);
+    });
+    document.addEventListener("focusout", (event) => {
+      const button = event.target.closest?.(".aks-compare-toggle");
+      if (button) hideCompareTooltip(button);
+    });
+    window.addEventListener("resize", positionCompareTooltip);
+    window.addEventListener("scroll", positionCompareTooltip, true);
   }
 
   function enhanceCard(card) {
@@ -310,6 +383,19 @@
     return normalizeValue(value).toLocaleLowerCase("ru-RU").replace(/ё/g, "е").replace(/[\s,;:]+/g, " ").trim();
   }
 
+  function normalizeGroup(label) {
+    const lower = String(label || "").toLocaleLowerCase("ru-RU");
+    if (["модель", "бренд", "серия", "артикул"].includes(lower)) return "Основное";
+    if (/(процессор|ядра|потоки|частот|кэш|сокет|чипсет|график|видеопамят|памят)/.test(lower)) return "Производительность";
+    if (/(экран|диагонал|разрешен|матриц|отклик|цвет|яркост|контраст|обновлен)/.test(lower)) return "Экран";
+    if (/(накопител|объем|ёмкость|скорость чтения|скорость записи|форм-фактор)/.test(lower)) return "Память и накопитель";
+    if (/(интерфейс|порт|разъем|разъём|беспровод|сеть|подключен|видеовыход)/.test(lower)) return "Подключение";
+    if (/(питани|мощност|блок питания|аккумулятор)/.test(lower)) return "Питание";
+    if (/(габарит|размер|вес|цвет|материал)/.test(lower)) return "Корпус и размеры";
+    if (/(ос|операцион|комплект|назначен|совместим)/.test(lower)) return "Дополнительно";
+    return "Основные характеристики";
+  }
+
   const CATEGORY_PRIORITY = {
     "Ноутбуки":["Модель","Процессор","Графика","Оперативная память","Накопитель","Экран","Частота обновления","ОС","Интерфейсы","Питание","Габариты и вес","Бренд"],
     "Моноблоки":["Модель","Процессор","Графика","Оперативная память","Накопитель","Экран","ОС","Бренд"],
@@ -372,11 +458,13 @@
   }
 
   function specEntries(product) {
-    const entries = new Map();
+    const values = new Map();
+    const groups = new Map();
     const add = (label, value) => {
       const cleanValue = normalizeValue(value);
-      if (!cleanValue || entries.has(label)) return;
-      entries.set(label, cleanValue);
+      if (!cleanValue || values.has(label)) return;
+      values.set(label, cleanValue);
+      groups.set(label, normalizeGroup(label));
     };
     add("Бренд", product.brand);
     const identifiers = product.identifiers || {};
@@ -385,7 +473,7 @@
       if (!item || !item.label) return;
       add(normalizeLabel(item.label), item.value);
     });
-    return entries;
+    return {values, groups};
   }
 
   function compareRows(items, category) {
@@ -393,13 +481,13 @@
     const priority = CATEGORY_PRIORITY[category] || ["Модель","Бренд"];
     const labels = [];
     priority.forEach((label) => {
-      if (maps.some((map) => map.has(label)) && !labels.includes(label)) labels.push(label);
+      if (maps.some((map) => map.values.has(label)) && !labels.includes(label)) labels.push(label);
     });
-    maps.forEach((map) => map.forEach((value, label) => {
+    maps.forEach((map) => map.values.forEach((value, label) => {
       if (!labels.includes(label)) labels.push(label);
     }));
     return labels.map((label) => {
-      const values = maps.map((map) => map.get(label) || "Не указано");
+      const values = maps.map((map) => map.values.get(label) || "Не указано");
       const different = new Set(values.map(canonicalValue)).size > 1;
       return {label, values, different, group: groupForLabel(label, category)};
     });
@@ -443,10 +531,15 @@
     area.innerHTML = '<div class="aks-compare-single"><p class="aks-compare-status">Выбран один товар. Добавьте ещё один товар из категории «' + escapeHtml(categoryOf(product)) + '», чтобы открыть таблицу сравнения.</p><article class="aks-compare-single-product">' + productHeaderMarkup(product) + '</article></div>';
   }
 
+  function categoryLink(category) {
+    const links = document.querySelectorAll(".mobile-links a, .mega-links a");
+    const match = [...links].find((link) => link.textContent.trim().startsWith(category));
+    return match?.getAttribute("href") || "index.html#catalog";
+  }
+
   function renderTable(area, items, category) {
     const rows = compareRows(items, category);
-    const onlyDiff = Boolean(document.getElementById("compareOnlyDiff")?.checked);
-    const visibleRows = onlyDiff ? rows.filter((row) => row.different) : rows;
+    const visibleRows = onlyDifferences ? rows.filter((row) => row.different) : rows;
     const header = '<div class="aks-compare-cell aks-compare-header-cell aks-compare-label-cell">Характеристика</div>' + items.map((product) => '<div class="aks-compare-cell aks-compare-header-cell">' + productHeaderMarkup(product) + '</div>').join("");
     let lastGroup = "";
     const body = visibleRows.length ? visibleRows.map((row) => {
@@ -465,21 +558,37 @@
     const countNode = document.getElementById("compareSelectedCount");
     const categoryNode = document.getElementById("compareCategory");
     const clearButton = document.getElementById("compareClearButton");
-    const diffInput = document.getElementById("compareOnlyDiff");
+    const addMore = document.getElementById("compareAddMore");
     if (countNode) countNode.textContent = String(items.length);
     if (categoryNode) categoryNode.textContent = items.length ? "Категория: " + categoryOf(items[0]) : "Выберите товары в каталоге";
     if (clearButton) clearButton.disabled = items.length === 0;
-    if (diffInput) diffInput.disabled = items.length < 2;
+    if (addMore) {
+      addMore.href = items.length ? categoryLink(categoryOf(items[0])) : "index.html#catalog";
+      addMore.classList.toggle("is-disabled", items.length >= MAX_PRODUCTS);
+      addMore.setAttribute("aria-disabled", String(items.length >= MAX_PRODUCTS));
+    }
+    document.querySelectorAll("[data-compare-view]").forEach((button) => {
+      const isDiff = button.dataset.compareView === "diff";
+      const disabled = items.length < 2;
+      button.disabled = disabled;
+      button.classList.toggle("is-active", (isDiff && onlyDifferences) || (!isDiff && !onlyDifferences));
+      button.setAttribute("aria-pressed", String((isDiff && onlyDifferences) || (!isDiff && !onlyDifferences)));
+    });
     if (!items.length) return renderEmpty(area);
     if (items.length === 1) return renderSingle(area, items[0]);
     renderTable(area, items, categoryOf(items[0]));
   }
 
   function bindComparePage() {
-    const diffInput = document.getElementById("compareOnlyDiff");
     const clearButton = document.getElementById("compareClearButton");
-    if (diffInput) diffInput.addEventListener("change", renderComparePage);
     if (clearButton) clearButton.addEventListener("click", clearSelection);
+    document.querySelectorAll("[data-compare-view]").forEach((button) => {
+      button.addEventListener("click", () => {
+        if (button.disabled) return;
+        onlyDifferences = button.dataset.compareView === "diff";
+        renderComparePage();
+      });
+    });
     document.getElementById("compareTableArea")?.addEventListener("click", (event) => {
       const favoriteButton = event.target.closest("[data-compare-favorite]");
       if (favoriteButton) {
@@ -506,6 +615,7 @@
 
   async function init() {
     ensureDock();
+    bindCompareTooltips();
     products = await loadProducts();
     byId = new Map(products.filter((product) => product && product.id).map((product) => [product.id, product]));
     hydrateSelection();

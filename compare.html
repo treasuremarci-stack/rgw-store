@@ -6,7 +6,7 @@
   <title>Сравнение товаров — АКС</title>
   <meta name="description" content="Сравнение товаров в интернет-магазине АКС">
   <link rel="stylesheet" href="rgw_global_catalog.css">
-  <link rel="stylesheet" href="rgw_compare.css?v=20261206-compare-redesign">
+  <link rel="stylesheet" href="rgw_compare.css?v=20261206-compare-ui">
 </head>
 <body class="aks-compare-page">
   <header class="header">
@@ -49,9 +49,13 @@
       <div class="aks-compare-toolbar">
         <div class="aks-compare-toolbar-left">
           <span class="aks-compare-toolbar-title">Параметры сравнения</span>
-          <label class="aks-compare-diff-label" for="compareOnlyDiff"><input id="compareOnlyDiff" type="checkbox" disabled><span>Только различия</span></label>
+          <div id="compareViewSwitch" class="aks-compare-view-switch" role="group" aria-label="Режим характеристик">
+            <button type="button" class="is-active" data-compare-view="all" aria-pressed="true">Все характеристики</button>
+            <button type="button" data-compare-view="diff" aria-pressed="false">Только различия</button>
+          </div>
         </div>
         <div class="aks-compare-toolbar-right">
+          <a id="compareAddMore" class="aks-compare-add" href="index.html#catalog">+ Добавить товар</a>
           <button id="compareClearButton" type="button" disabled>Очистить сравнение</button>
           <a class="aks-compare-back" href="index.html">← Вернуться в каталог</a>
         </div>
@@ -64,6 +68,6 @@
   <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
 
   <script src="rgw_catalog_data.js?v=20261201-live-catalog"></script>
-  <script src="rgw_global_catalog.js?v=20261206-favorites"></script>
+  <script src="rgw_global_catalog.js?v=20261206-compare-ui"></script>
 </body>
 </html>

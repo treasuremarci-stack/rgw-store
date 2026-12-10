@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Товар — АКС</title>
   <meta name="description" content="Карточка товара АКС">
-  <link rel="stylesheet" href="rgw_global_catalog.css">
+  <link rel="stylesheet" href="rgw_global_catalog.css?v=20261210-stock-display">
   <link rel="stylesheet" href="rgw_brand.css">
   <style>
     :root{--product-border:#e5e7eb;--product-muted:#667085;--product-soft:#f7f8fb;--product-ink:#15171d;--product-accent:#635bff}
@@ -366,16 +366,16 @@
             <button id="allSpecsLink" class="all-specs-link" type="button">Все характеристики ↓</button>
 
             <div class="purchase-panel">
-              <div class="purchase-row">
+              <div class="purchase-row" hidden>
                 <div class="purchase-price">
                   <span class="purchase-label">Цена</span>
-                  <strong class="price-placeholder">Цена уточняется</strong>
+                  <strong class="price-placeholder aks-live-price-hidden" hidden></strong>
                 </div>
                 <button id="purchaseButton" class="product-action primary" type="button" disabled aria-disabled="true">Купить</button>
               </div>
-              <p class="purchase-note">Цена уточняется, если актуальные данные 1С ещё не переданы.</p>
+              <p class="purchase-note" hidden></p>
               <div class="availability-row" aria-label="Информация о получении">
-                <div class="availability-item"><strong>Наличие</strong><span id="productAvailability">Уточняется</span></div>
+                <div class="availability-item"><strong>Наличие</strong><span id="productAvailability" data-aks-stock-state="unavailable">Нет в наличии</span></div>
                 <div class="availability-item"><strong>Доставка</strong>Уточняется</div>
                 <div class="availability-item"><strong>Самовывоз</strong>Уточняется</div>
               </div>
@@ -447,8 +447,8 @@
   </div>
 
   <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
-  <script src="rgw_catalog_data.js?v=20261201-live-catalog"></script>
-  <script src="rgw_global_catalog.js?v=20261206-compare-ui"></script>
-  <script src="product.js?v=20261206-gallery"></script>
+  <script src="rgw_catalog_data.js?v=20261210-stock-display"></script>
+  <script src="rgw_global_catalog.js?v=20261210-stock-display"></script>
+  <script src="product.js?v=20261210-stock-display"></script>
 </body>
 </html>

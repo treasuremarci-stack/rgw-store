@@ -52,13 +52,18 @@
     }
   }
 
-  function availabilityFor(row) {
-    if (!row) return "Наличие уточняется";
-    const quantity = numberOrNull(row.stock_quantity);
-    if (quantity !== null) return quantity > 0 ? "В наличии" : "Нет в наличии";
-    if (row.in_stock === true) return "В наличии";
-    if (row.in_stock === false) return "Нет в наличии";
-    return "Наличие уточняется";
+  function stockFor(row) {
+    const quantity = numberOrNull(row?.stock_quantity);
+    if (quantity === null || quantity <= 0) {
+      return {inStock: false, quantity: null, displayQuantity: null, availability: "Нет в наличии"};
+    }
+    const displayQuantity = Math.max(1, Math.min(10, Math.floor(quantity)));
+    return {
+      inStock: true,
+      quantity,
+      displayQuantity,
+      availability: "В наличии: " + displayQuantity + " шт."
+    };
   }
 
   function detailsFor(productOrId) {
@@ -67,14 +72,17 @@
       : productOrId;
     const id = product?.id || String(productOrId || "");
     const row = state.liveById.get(id) || null;
-    const directTjs = numberOrNull(row?.price_tjs);
-    const usd = numberOrNull(row?.price_usd);
-    let priceTjs = directTjs;
-    let priceSource = directTjs === null ? "missing" : "price_tjs";
+    const stock = stockFor(row);
+    const rawTjs = numberOrNull(row?.price_tjs);
+    const directTjs = rawTjs !== null && rawTjs > 0 ? rawTjs : null;
+    const rawUsd = numberOrNull(row?.price_usd);
+    const usd = rawUsd !== null && rawUsd > 0 ? rawUsd : null;
+    let priceTjs = stock.inStock ? directTjs : null;
+    let priceSource = priceTjs === null ? "missing" : "price_tjs";
 
     // catalog_products.price_tjs is already converted by aks-1c-sync. Only
-    // convert price_usd when price_tjs is absent, so a value is never doubled.
-    if (priceTjs === null && usd !== null && state.exchangeRate !== null) {
+    // convert positive price_usd when no valid positive TJS price is present.
+    if (stock.inStock && priceTjs === null && usd !== null && state.exchangeRate !== null && state.exchangeRate > 0) {
       priceTjs = roundMoney(usd * state.exchangeRate);
       priceSource = "price_usd_converted";
     }
@@ -83,12 +91,44 @@
       product: product || null,
       live: row,
       priceTjs,
-      priceText: priceTjs === null ? "Цена уточняется" : formatSomoni(priceTjs),
+      priceText: priceTjs === null ? "" : formatSomoni(priceTjs),
+      hasPrice: priceTjs !== null && priceTjs > 0,
       priceSource,
-      availability: availabilityFor(row),
+      inStock: stock.inStock,
+      stockQuantity: stock.quantity,
+      displayQuantity: stock.displayQuantity,
+      availability: stock.availability,
       hasLiveRow: Boolean(row),
       updatedAt: row?.updated_at || null
     };
+  }
+
+  function setPriceNode(node, details) {
+    if (!node) return;
+    const hasPrice = Boolean(details?.hasPrice && details.priceTjs > 0 && details.inStock);
+    updateText(node, hasPrice ? details.priceText : "");
+    node.hidden = !hasPrice;
+    node.classList.toggle("aks-live-price-hidden", !hasPrice);
+    node.setAttribute("aria-hidden", String(!hasPrice));
+  }
+
+  function setStockNode(node, details) {
+    if (!node) return;
+    updateText(node, details?.availability || "Нет в наличии");
+    node.dataset.aksStockState = details?.inStock ? "available" : "unavailable";
+  }
+
+  function resolveDetails(value) {
+    if (value && typeof value === "object" && Object.prototype.hasOwnProperty.call(value, "priceTjs") && Object.prototype.hasOwnProperty.call(value, "availability")) return value;
+    return detailsFor(value);
+  }
+
+  function applyPriceNode(node, productOrDetails) {
+    setPriceNode(node, resolveDetails(productOrDetails));
+  }
+
+  function applyStockNode(node, productOrDetails) {
+    setStockNode(node, resolveDetails(productOrDetails));
   }
 
   function updateText(node, value) {
@@ -101,8 +141,8 @@
     const details = detailsFor(productId);
     const priceNode = card.querySelector(".product-price");
     const stockNode = card.querySelector(".product-stock");
-    if (priceNode) updateText(priceNode, details.priceText);
-    if (stockNode) updateText(stockNode, details.availability);
+    if (priceNode) setPriceNode(priceNode, details);
+    if (stockNode) setStockNode(stockNode, details);
     if (card.dataset.price !== undefined) {
       card.dataset.price = details.priceTjs === null ? "" : String(details.priceTjs);
     }
@@ -118,9 +158,8 @@
         meta.innerHTML = '<span class="live-product-price"></span><span class="live-product-stock"></span>';
         bottom.insertBefore(meta, bottom.firstChild);
       }
-      updateText(meta.querySelector(".live-product-price"), details.priceText);
-      updateText(meta.querySelector(".live-product-stock"), details.availability);
-      meta.querySelector(".live-product-price")?.classList.toggle("is-pending", details.priceTjs === null);
+      setPriceNode(meta.querySelector(".live-product-price"), details);
+      setStockNode(meta.querySelector(".live-product-stock"), details);
     }
   }
 
@@ -172,6 +211,8 @@
     get(productOrId) { return detailsFor(productOrId); },
     getAll() { return state.products.map(product => detailsFor(product)); },
     formatSomoni,
+    applyPriceNode,
+    applyStockNode,
     applyToCards,
     ready: null
   };

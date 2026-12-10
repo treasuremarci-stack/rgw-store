@@ -222,9 +222,11 @@
 
   function getProductDetails(product) {
     return window.AKSCatalogData?.get(product) || {
-      priceText: "Цена уточняется",
+      priceText: "",
       priceTjs: null,
-      availability: "Наличие уточняется"
+      hasPrice: false,
+      inStock: false,
+      availability: "Нет в наличии"
     };
   }
 
@@ -308,9 +310,11 @@
     const price = document.createElement("div");
     price.className = "product-price";
     price.textContent = details.priceText;
+    window.AKSCatalogData?.applyPriceNode(price, details);
     const stock = document.createElement("div");
     stock.className = "product-stock";
     stock.textContent = details.availability;
+    window.AKSCatalogData?.applyStockNode(stock, details);
     meta.append(price, stock);
     const actions = document.createElement("div");
     actions.className = "favorite-card-actions";

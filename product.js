@@ -869,13 +869,26 @@
       (modelParts.length ? " · Модель/платформа: " + modelParts.join(" · ") : ""));
     const liveDetails = liveCatalogDetails(product);
     const purchaseNote = $(".purchase-note");
-    setText(".price-placeholder", liveDetails?.priceText || "Цена уточняется");
-    if (purchaseNote) {
-      purchaseNote.textContent = liveDetails?.priceTjs === null || !liveDetails
-        ? "Цена уточняется, если актуальные данные 1С ещё не переданы."
-        : "Актуальная цена из каталога АКС.";
+    const priceNode = $(".price-placeholder");
+    const purchaseRow = $(".purchase-row");
+    if (liveDetails) window.AKSCatalogData?.applyPriceNode(priceNode, liveDetails);
+    else if (priceNode) {
+      priceNode.textContent = "";
+      priceNode.hidden = true;
+      priceNode.classList.add("aks-live-price-hidden");
     }
-    setText("#productAvailability", liveDetails?.availability || "Наличие уточняется");
+    const hasPrice = Boolean(liveDetails?.hasPrice);
+    if (purchaseRow) purchaseRow.hidden = !hasPrice;
+    if (purchaseNote) {
+      purchaseNote.hidden = !hasPrice;
+      if (hasPrice) purchaseNote.textContent = "Актуальная цена из каталога АКС.";
+    }
+    const availabilityNode = $("#productAvailability");
+    if (liveDetails) window.AKSCatalogData?.applyStockNode(availabilityNode, liveDetails);
+    else if (availabilityNode) {
+      availabilityNode.textContent = "Нет в наличии";
+      availabilityNode.dataset.aksStockState = "unavailable";
+    }
 
     const images = getProductImages(product);
     renderProductGallery(product, images);

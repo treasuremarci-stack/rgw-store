@@ -20,9 +20,11 @@
 
   function detailsFor(product) {
     return window.AKSCatalogData?.get(product) || {
-      priceText: "Цена уточняется",
+      priceText: "",
       priceTjs: null,
-      availability: "Наличие уточняется"
+      hasPrice: false,
+      inStock: false,
+      availability: "Нет в наличии"
     };
   }
 
@@ -47,6 +49,7 @@
     resultRow.className = "site-search-result-row";
     const link = document.createElement("a");
     link.className = "site-search-result";
+    if (!details.hasPrice) link.classList.add("without-price");
     link.href = "product.html?id=" + encodeURIComponent(product.id);
     link.setAttribute("role", "option");
     link.dataset.resultIndex = String(index);
@@ -78,15 +81,20 @@
     name.textContent = product.name || product.id;
     const category = document.createElement("span");
     category.className = "site-search-result-category";
-    category.textContent = [product.category || "Каталог АКС", details.availability].join(" · ");
-    copy.append(name, category);
+    category.textContent = product.category || "Каталог АКС";
+    const stock = document.createElement("span");
+    stock.className = "site-search-result-stock";
+    stock.textContent = details.availability;
+    window.AKSCatalogData?.applyStockNode(stock, details);
+    copy.append(name, category, stock);
 
     const price = document.createElement("span");
     price.className = "site-search-result-price";
     price.textContent = details.priceText;
-    if (details.priceTjs === null) price.classList.add("is-pending");
+    window.AKSCatalogData?.applyPriceNode(price, details);
 
-    link.append(media, copy, price);
+    link.append(media, copy);
+    if (details.hasPrice) link.append(price);
 
     const favorite = document.createElement("button");
     favorite.className = "aks-favorite-toggle aks-search-favorite";

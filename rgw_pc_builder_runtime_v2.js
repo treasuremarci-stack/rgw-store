@@ -52,7 +52,7 @@
     const wanted = new Set((Array.isArray(labels) ? labels : [labels]).map(label => String(label).toLowerCase()));
     return facts(product).find(item => wanted.has(String(item.label || '').toLowerCase()))?.value || '';
   };
-  const liveDetails = product => window.AKSCatalogData?.get(product) || { priceText: 'Цена уточняется', priceTjs: null, availability: 'Наличие уточняется' };
+  const liveDetails = product => window.AKSCatalogData?.get(product) || { priceText: '', priceTjs: null, hasPrice: false, inStock: false, availability: 'Нет в наличии' };
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -64,8 +64,9 @@
 
   function liveInfo(product, className = 'builder-live-data') {
     const details = liveDetails(product); const node = make('div', className);
-    const price = make('strong', 'builder-live-price', details.priceText); price.classList.toggle('is-pending', details.priceTjs === null);
-    node.append(price, make('span', 'builder-live-stock', details.availability)); return node;
+    const price = make('strong', 'builder-live-price', details.priceText); window.AKSCatalogData?.applyPriceNode(price, details);
+    const stock = make('span', 'builder-live-stock', details.availability); window.AKSCatalogData?.applyStockNode(stock, details);
+    node.append(price, stock); return node;
   }
 
   function componentIcon(step) {
@@ -161,14 +162,16 @@
 
   function selectorCard(product, step) {
     const check = resultOf(product, step.key); const selected = state.selected.get(step.key)?.id === product.id;
+    const stock = liveDetails(product);
+    const canSelect = stock.inStock === true;
     const card = make('article', 'builder-selector-card'); card.classList.add(`state-${check.state}`); card.classList.toggle('is-selected', selected); card.classList.toggle('is-disabled', check.state === 'bad');
     card.append(productMedia(product, 'builder-selector-media', step));
     const content = make('div', 'builder-selector-content');
     content.append(make('span', 'builder-selector-brand', product.brand || step.title), make('strong', 'builder-selector-name', product.name), statePill(check));
     const factsNode = make('div', 'builder-selector-facts'); factChips(product).forEach(value => factsNode.append(make('span', '', value))); if (factsNode.childElementCount) content.append(factsNode);
     content.append(liveInfo(product));
-    const button = make('button', 'builder-selector-button', selected ? 'Выбрано' : check.state === 'bad' ? 'Недоступно' : 'Добавить'); button.type = 'button'; button.disabled = check.state === 'bad';
-    button.setAttribute('aria-label', `${selected ? 'Выбрано' : check.state === 'bad' ? 'Недоступно' : 'Добавить'}: ${product.name}`);
+    const button = make('button', 'builder-selector-button', selected ? 'Выбрано' : !canSelect ? 'Нет в наличии' : check.state === 'bad' ? 'Недоступно' : 'Добавить'); button.type = 'button'; button.disabled = check.state === 'bad' || !canSelect;
+    button.setAttribute('aria-label', `${selected ? 'Выбрано' : !canSelect ? 'Нет в наличии' : check.state === 'bad' ? 'Недоступно' : 'Добавить'}: ${product.name}`);
     button.addEventListener('click', () => { state.selected.set(step.key, product); state.completed = false; closeChooser(); render(); }); content.append(button); card.append(content);
     const footer = make('div', 'builder-selector-footer'); check.reasons.slice(0, 3).forEach(reason => footer.append(make('span', `builder-selector-reason state-${reason.state}`, reason.message)));
     const link = make('a', 'builder-selector-link', 'Открыть карточку →'); link.href = `product.html?id=${encodeURIComponent(product.id)}`; footer.append(link); card.append(footer); return card;
@@ -179,7 +182,8 @@
     const all = state.data.get(step.key) || []; const query = String(state.search.get(step.key) || '').trim().toLocaleLowerCase();
     const filtered = all.filter(product => {
       const check = resultOf(product, step.key); const text = `${product.name} ${product.brand || ''} ${facts(product).map(item => item.value).join(' ')}`.toLocaleLowerCase();
-      const visibleByState = !state.onlyCompatible || check.state === 'ok' || check.state === 'limited'; return visibleByState && (!query || text.includes(query));
+      const visibleByState = !state.onlyCompatible || check.state === 'ok' || check.state === 'limited';
+      return liveDetails(product).inStock === true && visibleByState && (!query || text.includes(query));
     });
     modalTitle.textContent = step.title; modalNote.textContent = `${step.note}. Красное состояние блокирует добавление, серое требует ручной проверки.`; modalCount.textContent = `${filtered.length} из ${all.length} вариантов`;
     modalGrid.replaceChildren(); filtered.forEach(product => modalGrid.append(selectorCard(product, step)));

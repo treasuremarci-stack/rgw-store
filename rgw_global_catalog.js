@@ -57,7 +57,7 @@
   }
   window.__aksCatalogDataLoader = new Promise((resolve, reject) => {
     const script = document.createElement("script");
-    script.src = "rgw_catalog_data.js?v=20261201-live-catalog";
+    script.src = "rgw_catalog_data.js?v=20261210-stock-display";
     script.async = true;
     script.onload = () => {
       const ready = window.AKSCatalogData?.ready;
@@ -76,7 +76,7 @@
 (() => {
   "use strict";
 
-  const SEARCH_VERSION = "20261206-favorites";
+  const SEARCH_VERSION = "20261210-stock-display";
   const searchMarkup = `
     <div class="site-search" id="siteSearch">
       <div class="site-search-field">
@@ -129,7 +129,7 @@
 (() => {
   "use strict";
 
-  const FAVORITES_VERSION = "20261206-favorites";
+  const FAVORITES_VERSION = "20261210-stock-display";
   if (!document.querySelector('link[href*="rgw_favorites.css"]')) {
     const link = document.createElement("link");
     link.rel = "stylesheet";
@@ -150,7 +150,7 @@
 (() => {
   "use strict";
   if (window.AKS_COMPARE_DISABLED === true || window.AKSCompare) return;
-  const COMPARE_VERSION = "20261206-compare-ui";
+  const COMPARE_VERSION = "20261210-stock-display";
   if (!document.querySelector('link[href*="rgw_compare.css"]')) {
     const style = document.createElement("link");
     style.rel = "stylesheet";

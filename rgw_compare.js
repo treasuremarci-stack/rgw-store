@@ -99,7 +99,7 @@
 
   function liveDetails(product) {
     const details = window.AKSCatalogData?.get(product?.id);
-    return details || {priceText: "Цена уточняется", availability: "Наличие уточняется"};
+    return details || {priceText: "", priceTjs: null, hasPrice: false, inStock: false, availability: "Нет в наличии"};
   }
 
   async function loadProducts() {
@@ -504,8 +504,8 @@
     return '<div class="aks-compare-product-head">' +
       '<a class="aks-compare-product-image" href="product.html?id=' + encodeURIComponent(product.id) + '" aria-label="Открыть карточку товара">' + imageMarkup(product) + '</a>' +
       '<a class="aks-compare-product-name" href="product.html?id=' + encodeURIComponent(product.id) + '">' + escapeHtml(product.name) + '</a>' +
-      '<div class="aks-compare-product-price">' + escapeHtml(details.priceText || "Цена уточняется") + '</div>' +
-      '<div class="aks-compare-product-stock">' + escapeHtml(details.availability || "Наличие уточняется") + '</div>' +
+      (details.hasPrice ? '<div class="aks-compare-product-price">' + escapeHtml(details.priceText) + '</div>' : '') +
+      '<div class="aks-compare-product-stock" data-aks-stock-state="' + (details.inStock ? 'available' : 'unavailable') + '">' + escapeHtml(details.availability || "Нет в наличии") + '</div>' +
       '<div class="aks-compare-product-actions"><a href="product.html?id=' + encodeURIComponent(product.id) + '">Открыть карточку</a><button class="aks-compare-favorite" type="button" data-compare-favorite="' + escapeHtml(product.id) + '" aria-label="Добавить в избранное" title="Добавить в избранное">' + HEART_ICON + '</button><button class="aks-compare-remove" type="button" data-compare-remove="' + escapeHtml(product.id) + '" aria-label="Убрать из сравнения" title="Убрать из сравнения"></button></div>' +
       '</div>';
   }

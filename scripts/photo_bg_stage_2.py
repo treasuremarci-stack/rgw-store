@@ -143,7 +143,7 @@ async def capture_browser_stage(stage_name, sample_product, compare_ids):
                     response = await page.goto(BASE_URL + route, wait_until="domcontentloaded", timeout=30000)
                     await page.wait_for_timeout(900)
                     if marker:
-                        await page.locator(marker).wait_for(state="visible", timeout=15000)
+                        await page.locator(marker).first.wait_for(state="visible", timeout=15000)
                     if response is None or response.status >= 400:
                         failures.append(f"{stage_name}/{viewport_name}/{route}: HTTP {getattr(response, 'status', 'none')}")
                     await page.screenshot(path=str(SCREEN_DIR / stage_name / viewport_name / filename),
@@ -255,8 +255,12 @@ def run():
         refs_by_category[product_category(target_by_path[new_rel][0])].discard(rel)
         refs_by_category[product_category(target_by_path[new_rel][0])].add(new_rel)
 
+    compare_ids = [p["id"] for p in targeted if product_category(p) == "Видеокарты" and product_refs(p)][:2]
+    sample_product = next((p["id"] for p in targeted if len(product_refs(p)) >= 2), compare_ids[0] if compare_ids else "gpu-001")
+    before_checks, before_failures = asyncio.run(capture_browser_stage("before", sample_product, compare_ids))
     session = new_session("u2net")
-    for rel in sorted(target_by_path):
+    paths_to_process = sorted(target_by_path)
+    for idx, rel in enumerate(paths_to_process, 1):
         path = ROOT / rel
         if not path.is_file():
             errors.append((rel, "source file missing"))
@@ -301,6 +305,8 @@ def run():
                 warnings.append((rel, "foreground touches all four corners; visually review"))
         except Exception as exc:
             errors.append((rel, f"{type(exc).__name__}: {exc}"))
+        if idx % 25 == 0 or idx == len(paths_to_process):
+            print(f"Processed {idx}/{len(paths_to_process)} component photos", flush=True)
 
     if shared_copies:
         (ROOT / "products.json").write_text(json.dumps(products, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -310,7 +316,6 @@ def run():
     # Real browser screenshots on the unmodified and processed local storefront.
     compare_ids = [p["id"] for p in targeted if product_category(p) == "Видеокарты" and product_refs(p)][:2]
     sample_product = next((p["id"] for p in targeted if len(product_refs(p)) >= 2), compare_ids[0] if compare_ids else "gpu-001")
-    before_checks, before_failures = asyncio.run(capture_browser_stage("before", sample_product, compare_ids))
     after_checks, after_failures = asyncio.run(capture_browser_stage("after", sample_product, compare_ids))
     # Validate every remaining referenced in-scope image.
     validation_errors = []

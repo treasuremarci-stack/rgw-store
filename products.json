@@ -3395,7 +3395,6 @@
     "images": [
       "images/products/ssd-021/main.webp",
       "images/products/ssd-021/01.webp",
-      "images/products/ssd-021/02.webp",
       "images/products/ssd-021/03.webp"
     ]
   },
@@ -3407,7 +3406,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-022/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 256 GB"
@@ -3434,9 +3433,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-022/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "mb-001",
@@ -4335,8 +4332,7 @@
     "images": [
       "images/products/ram-008/main.webp",
       "images/products/ram-008/01.webp",
-      "images/products/ram-008/02.webp",
-      "images/products/ram-008/03.webp"
+      "images/products/ram-008/02.webp"
     ]
   },
   {
@@ -5370,9 +5366,7 @@
       "images/products/cases-016/03.webp",
       "images/products/cases-016/04.webp",
       "images/products/case-007/main.webp",
-      "images/products/case-007/detail.webp",
-      "images/products/case-007/rear.webp",
-      "images/products/case-007/top.webp"
+      "images/products/case-007/detail.webp"
     ],
     "verifiedSpecs": []
   },

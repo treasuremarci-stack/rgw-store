@@ -157,7 +157,7 @@
       let unavailableLabel = contactAction.parentElement?.querySelector(":scope > .aks-no-stock-action-label");
       if (!unavailableLabel) {
         unavailableLabel = document.createElement("span");
-        unavailableLabel.className = "aks-no-stock-action-label";
+        unavailableLabel.className = "btn btn-dark product-action aks-no-stock-action-label";
         unavailableLabel.textContent = "Нет в наличии";
         unavailableLabel.dataset.aksStockState = "unavailable";
         contactAction.insertAdjacentElement("afterend", unavailableLabel);

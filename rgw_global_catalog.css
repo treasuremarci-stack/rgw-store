@@ -46,7 +46,8 @@
 .live-product-stock{color:#858d9d;font-size:10px;line-height:1.2}
 .aks-live-price-hidden,[hidden].aks-live-price-hidden{display:none!important}
 .aks-stock-contact-hidden,.aks-duplicate-stock-hidden,.aks-no-stock-action-label[hidden]{display:none!important}
-.aks-no-stock-action-label{display:inline-flex;align-items:center;justify-content:flex-end;align-self:center;margin-left:auto;color:#7a818c;font-size:11px;font-weight:600;line-height:1.25;text-align:right;white-space:nowrap}
+.aks-no-stock-action-label{display:inline-flex;align-items:center;justify-content:center;align-self:auto;min-width:120px;margin-left:auto;border:1px solid #d2d6dc!important;border-radius:9px;background:#f6f7f9!important;color:#7a818c!important;text-align:center;text-decoration:none;white-space:nowrap;box-shadow:none!important;cursor:default;pointer-events:none;transition:none!important}
+.aks-no-stock-action-label.btn{font-weight:850}
 [data-aks-stock-state="available"]{color:#168044!important}
 [data-aks-stock-state="unavailable"]{color:#7a818c!important}
 .aks-compare-product-stock[data-aks-stock-state="unavailable"]{background:#f0f2f4!important}
@@ -55,4 +56,5 @@
   .live-product-price{font-size:12px}
   .live-product-price.is-pending{font-size:10px}
   .live-product-stock{font-size:9px}
+  .aks-no-stock-action-label{min-width:105px}
 }

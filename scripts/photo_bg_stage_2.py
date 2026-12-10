@@ -187,6 +187,10 @@ async def capture_browser_stage(stage_name, sample_product, compare_ids):
                 compare_route = "compare.html"
                 await page.goto(BASE_URL + compare_route, wait_until="domcontentloaded", timeout=30000)
                 await page.wait_for_timeout(1000)
+                try:
+                    await page.wait_for_function("document.querySelectorAll('.aks-compare-product-image img').length >= 2", timeout=15000)
+                except Exception:
+                    pass
                 count = await page.locator(".aks-compare-product-image img").count()
                 await page.screenshot(path=str(SCREEN_DIR / stage_name / viewport_name / "compare.jpg"),
                                       type="jpeg", quality=82, full_page=False)
@@ -353,6 +357,7 @@ def run():
 
 def make_report(products, targeted, target_by_path, original_refs, changed, standard, no_photo,
                 warnings, errors, extremes, browser_checks, browser_failures, shared_copies):
+    processed_count = len(changed) - len([path for path, note in warnings if "transparent source normalized" in note])
     cat_by_id = {p.get("id", ""): product_category(p) for p in targeted}
     product_by_id = {p.get("id", ""): p for p in targeted}
     changed_by_product = defaultdict(list)
@@ -369,7 +374,7 @@ def make_report(products, targeted, target_by_path, original_refs, changed, stan
         "## Итоги",
         "",
         f"- Проверено уникальных основных и дополнительных фотографий: {len(original_refs)}.",
-        f"- Удалён фон и сохранено без потерь в WebP RGBA: {len(changed) - len([path for path, note in warnings if "transparent source normalized" in note])}.",
+        f"- Удалён фон и сохранено без потерь в WebP RGBA: {processed_count}.",
         f"- Уже соответствовали прозрачности и формату: {len(standard)}.",
         f"- Общих фотографий с товарами других этапов, требующих отдельной копии: {len(shared_copies)}.",
         f"- Ошибок обработки или проверки: {len(errors)}.",

@@ -131,6 +131,7 @@ async def capture_browser_stage(stage_name, sample_product, compare_ids):
         async with async_playwright() as playwright:
             browser = await playwright.chromium.launch(headless=True)
             for viewport_name, viewport in VIEWPORTS.items():
+                (SCREEN_DIR / stage_name / viewport_name).mkdir(parents=True, exist_ok=True)
                 context = await browser.new_context(viewport=viewport, device_scale_factor=1)
                 await context.add_init_script(
                     script="localStorage.setItem(" + json.dumps(COMPARE_KEY) + "," +
@@ -286,12 +287,12 @@ def run():
                     raise ValueError(f"dimensions changed from {original_size} to {rgba.size}")
             _, foreground_alpha, corners = alpha_state(rgba)
             if foreground_alpha < 0.002:
-                raise ValueError(f"nearly empty cutout: alpha foreground {foreground_alpha:.5f}")
+                raise ValueError(f"no transparent background after cutout: transparent ratio {foreground_alpha:.5f}")
             save_webp(rgba, path)
             changed_files.append(rel)
             output_for_path[rel] = "background removed"
             if foreground_alpha > 0.985:
-                warnings.append((rel, f"almost full-frame foreground ratio={foreground_alpha:.4f}; visually review"))
+                warnings.append((rel, f"almost fully transparent foreground ratio={foreground_alpha:.4f}; visually review"))
             if sum(v <= 12 for v in corners) == 0:
                 warnings.append((rel, "foreground touches all four corners; visually review"))
         except Exception as exc:
@@ -368,7 +369,7 @@ def make_report(products, targeted, target_by_path, original_refs, changed, stan
         "## Итоги",
         "",
         f"- Проверено уникальных основных и дополнительных фотографий: {len(original_refs)}.",
-        f"- Удалён фон и сохранено без потерь в WebP RGBA: {len([p for p in changed if any(p in target_by_path.get(path, []) for path in target_by_path)])}.",
+        f"- Удалён фон и сохранено без потерь в WebP RGBA: {len(changed) - len([path for path, note in warnings if "transparent source normalized" in note])}.",
         f"- Уже соответствовали прозрачности и формату: {len(standard)}.",
         f"- Общих фотографий с товарами других этапов, требующих отдельной копии: {len(shared_copies)}.",
         f"- Ошибок обработки или проверки: {len(errors)}.",

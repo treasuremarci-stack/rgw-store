@@ -2519,7 +2519,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-001/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 512 GB"
@@ -2546,9 +2546,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-001/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "ssd-002",
@@ -2814,8 +2812,7 @@
       }
     ],
     "images": [
-      "images/products/ssd-007/main.webp",
-      "images/products/ssd-007/01.webp"
+      "images/products/ssd-007/main.webp"
     ]
   },
   {
@@ -2826,7 +2823,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-008/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 128 GB"
@@ -2853,9 +2850,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-008/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "ssd-009",
@@ -2949,7 +2944,6 @@
     "images": [
       "images/products/ssd-010/main.webp",
       "images/products/ssd-010/01.webp",
-      "images/products/ssd-010/02.webp",
       "images/products/ssd-010/03.webp"
     ]
   },
@@ -3006,7 +3000,6 @@
     "images": [
       "images/products/ssd-011/main.webp",
       "images/products/ssd-011/01.webp",
-      "images/products/ssd-011/02.webp",
       "images/products/ssd-011/03.webp"
     ]
   },
@@ -3225,7 +3218,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-017/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 1TB"
@@ -3252,9 +3245,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-017/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "ssd-018",
@@ -3342,7 +3333,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-020/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 2TB"
@@ -3369,9 +3360,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-020/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "ssd-021",
@@ -5055,10 +5044,7 @@
       "images/products/cases-010/03.webp",
       "images/products/cases-010/04.webp",
       "images/products/case-001/main.webp",
-      "images/products/case-001/angle.webp",
-      "images/products/case-001/detail.webp",
-      "images/products/case-001/rear.webp",
-      "images/products/case-001/top.webp"
+      "images/products/case-001/rear.webp"
     ],
     "verifiedSpecs": [],
     "code_1c": "НФ-00000597",
@@ -5128,7 +5114,6 @@
       "images/products/cases-011/03.webp",
       "images/products/cases-011/04.webp",
       "images/products/case-002/main.webp",
-      "images/products/case-002/angle.webp",
       "images/products/case-002/detail.webp",
       "images/products/case-002/rear.webp",
       "images/products/case-002/top.webp"
@@ -5180,11 +5165,7 @@
       "images/products/cases-012/02.webp",
       "images/products/cases-012/03.webp",
       "images/products/cases-012/04.webp",
-      "images/products/case-003/main.webp",
-      "images/products/case-003/angle.webp",
-      "images/products/case-003/detail.webp",
-      "images/products/case-003/rear.webp",
-      "images/products/case-003/top.webp"
+      "images/products/case-003/main.webp"
     ],
     "verifiedSpecs": [],
     "code_1c": "НФ-00000777",
@@ -5279,10 +5260,7 @@
       "images/products/cases-014/03.webp",
       "images/products/cases-014/04.webp",
       "images/products/case-005/main.webp",
-      "images/products/case-005/angle.webp",
-      "images/products/case-005/detail.webp",
-      "images/products/case-005/rear.webp",
-      "images/products/case-005/top.webp"
+      "images/products/case-005/rear.webp"
     ],
     "verifiedSpecs": [],
     "code_1c": "НФ-00000816",
@@ -5341,7 +5319,6 @@
       "images/products/cases-015/02.webp",
       "images/products/cases-015/03.webp",
       "images/products/case-006/main.webp",
-      "images/products/case-006/angle.webp",
       "images/products/case-006/detail.webp",
       "images/products/case-006/rear.webp",
       "images/products/case-006/top.webp"
@@ -5393,7 +5370,6 @@
       "images/products/cases-016/03.webp",
       "images/products/cases-016/04.webp",
       "images/products/case-007/main.webp",
-      "images/products/case-007/angle.webp",
       "images/products/case-007/detail.webp",
       "images/products/case-007/rear.webp",
       "images/products/case-007/top.webp"
@@ -5438,7 +5414,6 @@
     "images": [
       "images/products/cases-017/main.webp",
       "images/products/case-008/main.webp",
-      "images/products/case-008/angle.webp",
       "images/products/case-008/detail.webp",
       "images/products/case-008/rear.webp",
       "images/products/case-008/top.webp"
@@ -6251,7 +6226,7 @@
     "category": "Охлаждение",
     "categoryName": "Охлаждение",
     "categoryUrl": "rgw_page_cooling.html",
-    "image": "images/products/cooling-011/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "modelNumber": "LQ240"
@@ -6268,12 +6243,7 @@
         "group": "Охлаждение"
       }
     ],
-    "images": [
-      "images/products/cooling-011/main.webp",
-      "images/products/cooling-011/01.webp",
-      "images/products/cooling-011/02.webp",
-      "images/products/cooling-011/03.webp"
-    ]
+    "images": []
   },
   {
     "id": "cooling-012",

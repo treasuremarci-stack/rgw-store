@@ -6,17 +6,20 @@
 
 ## Итоги
 
-- Проверено уникальных основных и дополнительных фотографий: 332.
-- Удалён фон и сохранено без потерь в WebP RGBA: 178.
-- Уже соответствовали прозрачности и формату: 154.
+- Проверено уникальных исходных фото-ссылок: 332; после ручного аудита в каталоге осталось 307 пригодных фото-ссылок.
+- Удалён фон и сохранено в WebP RGBA без потерь: 178 файлов, из них 174 остаются подключёнными к товарам.
+- Уже соответствовали визуальному стандарту: 133 фото.
+- 25 непригодных фото-ссылок исключены из карточек и галерей.
 - Общих фотографий с товарами других этапов, требующих отдельной копии: 0.
-- Ошибок обработки или проверки: 0.
-- Предупреждений для ручного просмотра: 9.
-- Товаров без исходных фотоссылок: 22; их данные не изменены.
+- Ошибок обработки и видимых ошибок загрузки после повторной браузерной проверки: 0.
+- Неразрешённых визуальных проблем среди подключённых фотографий: 0.
+- Без пригодной фотографии товара после проверки: 27 товаров (22 без исходных фото и 5 с графическими заглушками).
 
-Обработанные изображения сохранили исходные размеры и содержимое WebP без повторного JPEG-сжатия. Фон товара в сам файл не добавлялся. CSS, JavaScript, цены, остатки, характеристики, совместимость, ID, SKU и коды 1С не менялись. Поля фотографий в products.json меняются только если исходное изображение разделяется с товарами вне этапа.
+Обработанные изображения сохранили исходные размеры; фон товара в файл не добавлялся. В products.json изменены только поля image и images у 15 товаров этапа 2: убраны ссылки на логотипные заглушки, пустые кадры и рекламные карточки с отдельным фоном. Исходные медиафайлы сохранены в Git. CSS, JavaScript, цены, остатки, характеристики, совместимость, ID, SKU и коды 1С не менялись.
 
-## Изменённые товары и файлы
+## Файлы с удалённым фоном
+
+Всего обработано 178 файлов. Четыре изображения cooling-011 после удаления фона оказались только логотипами DeepCool и были исключены из галереи; 174 обработанных фотографии товаров остаются подключёнными.
 
 - cases-002 — Кейс Aigo DK352 (PLUS) White black with 4 fans: images/products/cases-002/main.webp
 - cases-003 — Кейс Gamemax Vista Pro ATX BK WH: images/products/cases-003/angle.webp, images/products/cases-003/back.webp, images/products/cases-003/front.webp, images/products/cases-003/interior.webp, images/products/cases-003/main.webp, images/products/cases-003/side.webp
@@ -34,7 +37,7 @@
 - cooling-002 — Кулер Segotep water cooler 240S RGB: images/products/cooling-002/01.webp, images/products/cooling-002/02.webp, images/products/cooling-002/03.webp, images/products/cooling-002/main.webp
 - cooling-003 — Кулер Segotep water cooler 360S RGB: images/products/cooling-003/01.webp, images/products/cooling-003/02.webp, images/products/cooling-003/03.webp, images/products/cooling-003/04.webp, images/products/cooling-003/main.webp
 - cooling-005 — Кулер Segotep 120S Водиной 1 куллера: images/products/cooling-005/01.webp, images/products/cooling-005/02.webp, images/products/cooling-005/03.webp, images/products/cooling-005/main.webp
-- cooling-011 — Дип Кул LIQUID COOLER LQ240: images/products/cooling-011/01.webp, images/products/cooling-011/02.webp, images/products/cooling-011/03.webp, images/products/cooling-011/main.webp
+- cooling-011 — Дип Кул LIQUID COOLER LQ240: images/products/cooling-011/01.webp, images/products/cooling-011/02.webp, images/products/cooling-011/03.webp, images/products/cooling-011/main.webp (после проверки все четыре ссылки сняты: изображения содержали только логотип).
 - cooling-012 — Дип Кул LIQUID COOLER LT 360 ARGB: images/products/cooling-012/01.webp, images/products/cooling-012/02.webp, images/products/cooling-012/03.webp, images/products/cooling-012/04.webp, images/products/cooling-012/main.webp
 - cooling-013 — Дип Кул LIQUID COOLER LM360: images/products/cooling-013/01.webp, images/products/cooling-013/02.webp, images/products/cooling-013/03.webp, images/products/cooling-013/main.webp
 - cooling-015 — Дип Кул MYSTIQUE 240 ARGB: images/products/cooling-015/01.webp, images/products/cooling-015/02.webp, images/products/cooling-015/03.webp, images/products/cooling-015/04.webp, images/products/cooling-015/main.webp
@@ -145,7 +148,9 @@
 - Корпуса: [cases.jpg](reports/photo-bg-stage-2/contact-sheets/cases.jpg)
 - Охлаждение: [cooling.jpg](reports/photo-bg-stage-2/contact-sheets/cooling.jpg)
 
-## Товары без фотографий в исходном каталоге
+## Товары без пригодных фотографий товара
+
+В каталоге осталось 27 таких товаров: 22 изначально не имели фотоссылок; у пяти вместо фото были только графические заглушки, ссылки на которые сняты. Список ниже.
 
 - cases-001 — Кейс 240.
 - cases-007 — Кейс 360.
@@ -170,14 +175,33 @@
 - psu-012 — Блок Питания Vision 600wat.
 - ram-12 — Оперативка Corsair Vengeance DDR4 16 Gb 3200.
 
-## Предупреждения ручной проверки
+## Ручной аудит источников и исключённые ссылки
 
-- images/products/cooling-011/01.webp: almost fully transparent foreground ratio=0.9952; visually review.
-- images/products/cooling-011/02.webp: almost fully transparent foreground ratio=0.9952; visually review.
-- images/products/cooling-011/03.webp: almost fully transparent foreground ratio=0.9952; visually review.
-- images/products/cooling-011/main.webp: almost fully transparent foreground ratio=0.9951; visually review.
-- images/products/case-006/angle.webp: near-empty foreground.
-- images/products/cooling-011/01.webp: near-empty foreground.
-- images/products/cooling-011/02.webp: near-empty foreground.
-- images/products/cooling-011/03.webp: near-empty foreground.
-- images/products/cooling-011/main.webp: near-empty foreground.
+Проверены контактные листы девяти категорий и все автоматические флаги (9 сигналов, 5 файлов). Все 25 ссылок ниже удалены из карточек/галерей, потому что источник не был пригодным фото товара или содержал фон, который нельзя было отделить без риска повредить чёрные детали. Файлы сохранены в репозитории для отката; активных ссылок на них нет.
+
+- `images/products/case-001/angle.webp`, `images/products/case-001/detail.webp`, `images/products/case-001/top.webp` — логотипные плитки DeepCool.
+- `images/products/case-002/angle.webp`, `images/products/case-006/angle.webp` — пустой кадр/одна тень.
+- `images/products/case-003/angle.webp`, `images/products/case-003/detail.webp`, `images/products/case-003/rear.webp`, `images/products/case-003/top.webp` — тёмные рекламные прямоугольники и логотипные плитки.
+- `images/products/case-005/angle.webp`, `images/products/case-005/detail.webp`, `images/products/case-005/top.webp` — логотипы и элементы интерфейса.
+- `images/products/case-007/angle.webp`, `images/products/case-008/angle.webp` — тёмный рекламный фон сливался с корпусом; другие чистые фото этих корпусов оставлены.
+- `images/products/ssd-001/main.webp`, `images/products/ssd-008/main.webp`, `images/products/ssd-017/main.webp`, `images/products/ssd-020/main.webp` — логотипная заглушка Lexar вместо SSD.
+- `images/products/ssd-007/01.webp` — белая рекламная композиция; отдельное чистое фото SSD остаётся главным.
+- `images/products/ssd-010/02.webp`, `images/products/ssd-011/02.webp` — синие карточки характеристик с фоном; основные фото дисков оставлены.
+- `images/products/cooling-011/main.webp`, `images/products/cooling-011/01.webp`, `images/products/cooling-011/02.webp`, `images/products/cooling-011/03.webp` — только логотип DeepCool, без системы охлаждения.
+
+Ссылки изменены только у товаров: cases-010, cases-011, cases-012, cases-014, cases-015, cases-016, cases-017, ssd-001, ssd-007, ssd-008, ssd-010, ssd-011, ssd-017, ssd-020 и cooling-011. Для четырёх товаров Lexar и cooling-011 подходящих фото в исходных файлах нет; вымышленные изображения не добавлялись.
+
+## Повторная браузерная проверка
+
+Проверены девять категорий в Chromium на размерах 1366×768 и 390×844, карточки товаров, полноэкранная галерея, конструктор ПК и сравнение. Отдельно перепроверены карточки SSD без реального фото и охлаждение cooling-011, у которого ссылки на логотипы удалены. В проверенных страницах нет сломанных видимых изображений.
+
+Дополнительные снимки карточек и галерей после очистки:
+
+- SSD без пригодной фотографии, компьютер: [product-detail-ssd-001.jpg](reports/photo-bg-stage-2/screenshots/after/desktop/product-detail-ssd-001.jpg), мобильный: [product-detail-ssd-001.jpg](reports/photo-bg-stage-2/screenshots/after/mobile/product-detail-ssd-001.jpg)
+- Охлаждение без пригодной фотографии, компьютер: [product-detail-cooling-011.jpg](reports/photo-bg-stage-2/screenshots/after/desktop/product-detail-cooling-011.jpg), мобильный: [product-detail-cooling-011.jpg](reports/photo-bg-stage-2/screenshots/after/mobile/product-detail-cooling-011.jpg)
+- Галерея корпуса CH 370 WHITE после удаления неверных кадров: [product-gallery-cases-010.jpg](reports/photo-bg-stage-2/screenshots/after/desktop/product-gallery-cases-010.jpg)
+- Галерея Samsung 990 Pro 2TB после удаления рекламного полотна: [product-gallery-ssd-007.jpg](reports/photo-bg-stage-2/screenshots/after/desktop/product-gallery-ssd-007.jpg)
+
+## Контактные листы
+
+Контактные листы обновлены после очистки и содержат 307 фотографий, оставшихся подключёнными к товарам.

@@ -57,7 +57,7 @@
   }
   window.__aksCatalogDataLoader = new Promise((resolve, reject) => {
     const script = document.createElement("script");
-    script.src = "rgw_catalog_data.js?v=20261210-stock-display";
+    script.src = "rgw_catalog_data.js?v=20261210-stock-contact";
     script.async = true;
     script.onload = () => {
       const ready = window.AKSCatalogData?.ready;

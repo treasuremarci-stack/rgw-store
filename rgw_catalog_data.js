@@ -131,6 +131,15 @@
     setStockNode(node, resolveDetails(productOrDetails));
   }
 
+  function applyContactNode(node, productOrDetails) {
+    if (!node) return;
+    const details = resolveDetails(productOrDetails);
+    const unavailable = details?.inStock !== true;
+    node.hidden = unavailable;
+    node.classList.toggle("aks-stock-contact-hidden", unavailable);
+    node.setAttribute("aria-hidden", String(unavailable));
+  }
+
   function updateText(node, value) {
     if (node && node.textContent !== value) node.textContent = value;
   }
@@ -143,6 +152,28 @@
     const stockNode = card.querySelector(".product-stock");
     if (priceNode) setPriceNode(priceNode, details);
     if (stockNode) setStockNode(stockNode, details);
+    const contactAction = card.querySelector('a.product-action[href*="#contacts"]');
+    if (contactAction) {
+      let unavailableLabel = contactAction.parentElement?.querySelector(":scope > .aks-no-stock-action-label");
+      if (!unavailableLabel) {
+        unavailableLabel = document.createElement("span");
+        unavailableLabel.className = "aks-no-stock-action-label";
+        unavailableLabel.textContent = "Нет в наличии";
+        unavailableLabel.dataset.aksStockState = "unavailable";
+        contactAction.insertAdjacentElement("afterend", unavailableLabel);
+      }
+      const unavailable = details.inStock !== true;
+      contactAction.hidden = unavailable;
+      contactAction.classList.toggle("aks-stock-contact-hidden", unavailable);
+      contactAction.setAttribute("aria-hidden", String(unavailable));
+      unavailableLabel.hidden = !unavailable;
+      unavailableLabel.setAttribute("aria-hidden", String(!unavailable));
+      if (stockNode) {
+        stockNode.hidden = unavailable;
+        stockNode.classList.toggle("aks-duplicate-stock-hidden", unavailable);
+        stockNode.setAttribute("aria-hidden", String(unavailable));
+      }
+    }
     if (card.dataset.price !== undefined) {
       card.dataset.price = details.priceTjs === null ? "" : String(details.priceTjs);
     }
@@ -213,6 +244,7 @@
     formatSomoni,
     applyPriceNode,
     applyStockNode,
+    applyContactNode,
     applyToCards,
     ready: null
   };

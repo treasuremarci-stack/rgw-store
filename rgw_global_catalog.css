@@ -45,6 +45,8 @@
 .live-product-price.is-pending{color:#858d9d;font-size:11px;font-weight:700;letter-spacing:0}
 .live-product-stock{color:#858d9d;font-size:10px;line-height:1.2}
 .aks-live-price-hidden,[hidden].aks-live-price-hidden{display:none!important}
+.aks-stock-contact-hidden,.aks-duplicate-stock-hidden,.aks-no-stock-action-label[hidden]{display:none!important}
+.aks-no-stock-action-label{display:inline-flex;align-items:center;justify-content:flex-end;align-self:center;margin-left:auto;color:#7a818c;font-size:11px;font-weight:600;line-height:1.25;text-align:right;white-space:nowrap}
 [data-aks-stock-state="available"]{color:#168044!important}
 [data-aks-stock-state="unavailable"]{color:#7a818c!important}
 .aks-compare-product-stock[data-aks-stock-state="unavailable"]{background:#f0f2f4!important}

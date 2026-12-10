@@ -889,6 +889,12 @@
       availabilityNode.textContent = "Нет в наличии";
       availabilityNode.dataset.aksStockState = "unavailable";
     }
+    const contactLink = $(".contact-link");
+    if (window.AKSCatalogData) window.AKSCatalogData.applyContactNode(contactLink, liveDetails);
+    else if (contactLink) {
+      contactLink.hidden = true;
+      contactLink.classList.add("aks-stock-contact-hidden");
+    }
 
     const images = getProductImages(product);
     renderProductGallery(product, images);

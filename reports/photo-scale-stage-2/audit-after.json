@@ -1,0 +1,7350 @@
+{
+  "target_products": 159,
+  "products_with_photos": 131,
+  "products_without_photos": [
+    {
+      "id": "cpu-005",
+      "name": "Процессор I3-3260",
+      "category": "Процессоры"
+    },
+    {
+      "id": "ssd-001",
+      "name": "SSD 2,5 Lexar 512 GB",
+      "category": "SSD"
+    },
+    {
+      "id": "ssd-008",
+      "name": "SSD 2,5 Lexar 128 GB",
+      "category": "SSD"
+    },
+    {
+      "id": "ssd-017",
+      "name": "SSD 2,5 Lexar 1TB",
+      "category": "SSD"
+    },
+    {
+      "id": "ssd-020",
+      "name": "SSD 2,5 Lexar 2TB",
+      "category": "SSD"
+    },
+    {
+      "id": "ssd-022",
+      "name": "SSD 2,5 Lexar 256 GB",
+      "category": "SSD"
+    },
+    {
+      "id": "hdd-008",
+      "name": "HDD 1TB 2,5 Ноутбучный",
+      "category": "HDD"
+    },
+    {
+      "id": "cases-001",
+      "name": "Кейс 240",
+      "category": "Корпуса"
+    },
+    {
+      "id": "cases-007",
+      "name": "Кейс 360",
+      "category": "Корпуса"
+    },
+    {
+      "id": "cases-008",
+      "name": "Кейс Vision USB 3.0",
+      "category": "Корпуса"
+    },
+    {
+      "id": "psu-007",
+      "name": "Блок Питания Vision 550wat МИНИ",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "psu-009",
+      "name": "Блок Питания Vision 850 wat ОЕМ",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "psu-010",
+      "name": "Блок Питания 500 wat Dragon",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "psu-012",
+      "name": "Блок Питания Vision 600wat",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "cooling-004",
+      "name": "Кулер INTELL 1700",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-006",
+      "name": "Кулер 360 водянка",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-007",
+      "name": "Куллер Вал Валак",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-008",
+      "name": "Кулер С20 1700",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-009",
+      "name": "Кулер 240 водянка китай",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-010",
+      "name": "Кулер INTELL 775",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-011",
+      "name": "Дип Кул LIQUID COOLER LQ240",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "gpu-9",
+      "name": "Видеокарта ASUS RTX5060 8GB GDDR7 128BIT",
+      "category": "Видеокарты"
+    },
+    {
+      "id": "gpu-12",
+      "name": "Видеокарта MSI RTX 5060TI 8Gb SHADOW",
+      "category": "Видеокарты"
+    },
+    {
+      "id": "cooling-23",
+      "name": "Кулер реверсивный",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cases-18",
+      "name": "Кейс Gamemax Siega Pro ATX BK WH",
+      "category": "Корпуса"
+    },
+    {
+      "id": "cases-19",
+      "name": "Кейс мини китай",
+      "category": "Корпуса"
+    },
+    {
+      "id": "ram-12",
+      "name": "Оперативка Corsair Vengeance DDR4 16 Gb 3200",
+      "category": "Оперативная память"
+    },
+    {
+      "id": "cpu-19",
+      "name": "Процессор TRAY Ultra 5 225K",
+      "category": "Процессоры"
+    }
+  ],
+  "active_unique_photo_refs": 302,
+  "processed_refs": 0,
+  "already_standard_refs": 302,
+  "opaque_refs": [],
+  "empty_alpha_refs": [],
+  "unsupported_refs": [],
+  "missing_refs": [],
+  "opaque_after": [],
+  "post_scale_alpha_audit": [
+    {
+      "path": "images/products/gpu-001/main.webp",
+      "product_ids": [
+        "gpu-001"
+      ],
+      "size": [
+        970,
+        849
+      ],
+      "alpha": true,
+      "bbox": [
+        78,
+        68,
+        892,
+        781
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/gpu-002/main.webp",
+      "product_ids": [
+        "gpu-002"
+      ],
+      "size": [
+        621,
+        564
+      ],
+      "alpha": true,
+      "bbox": [
+        50,
+        45,
+        571,
+        518
+      ],
+      "fill": 0.83897,
+      "center": [
+        0.5,
+        0.499113475177305
+      ]
+    },
+    {
+      "path": "images/products/gpu-003/gpu-003-factory-box.webp",
+      "product_ids": [
+        "gpu-003"
+      ],
+      "size": [
+        1000,
+        1000
+      ],
+      "alpha": true,
+      "bbox": [
+        76,
+        104,
+        924,
+        897
+      ],
+      "fill": 0.848,
+      "center": [
+        0.5,
+        0.5005
+      ]
+    },
+    {
+      "path": "images/products/gpu-004/gpu-004-factory-box.webp",
+      "product_ids": [
+        "gpu-004"
+      ],
+      "size": [
+        1000,
+        1000
+      ],
+      "alpha": true,
+      "bbox": [
+        75,
+        93,
+        924,
+        907
+      ],
+      "fill": 0.849,
+      "center": [
+        0.4995,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/gpu-005/gpu-005-factory-box.webp",
+      "product_ids": [
+        "gpu-005"
+      ],
+      "size": [
+        1015,
+        791
+      ],
+      "alpha": true,
+      "bbox": [
+        81,
+        63,
+        933,
+        727
+      ],
+      "fill": 0.83944,
+      "center": [
+        0.4995073891625616,
+        0.4993678887484197
+      ]
+    },
+    {
+      "path": "images/products/gpu-006/gpu-006-factory-box.webp",
+      "product_ids": [
+        "gpu-006"
+      ],
+      "size": [
+        1000,
+        1000
+      ],
+      "alpha": true,
+      "bbox": [
+        75,
+        84,
+        925,
+        919
+      ],
+      "fill": 0.85,
+      "center": [
+        0.5,
+        0.5015
+      ]
+    },
+    {
+      "path": "images/products/gpu-007/main.webp",
+      "product_ids": [
+        "gpu-007"
+      ],
+      "size": [
+        687,
+        592
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        47,
+        632,
+        544
+      ],
+      "fill": 0.83988,
+      "center": [
+        0.5,
+        0.49915540540540543
+      ]
+    },
+    {
+      "path": "images/products/gpu-008/main.webp",
+      "product_ids": [
+        "gpu-008"
+      ],
+      "size": [
+        1056,
+        878
+      ],
+      "alpha": true,
+      "bbox": [
+        84,
+        70,
+        971,
+        807
+      ],
+      "fill": 0.83996,
+      "center": [
+        0.49952651515151514,
+        0.4994305239179954
+      ]
+    },
+    {
+      "path": "images/products/cpu-001/main.webp",
+      "product_ids": [
+        "cpu-001"
+      ],
+      "size": [
+        724,
+        861
+      ],
+      "alpha": true,
+      "bbox": [
+        58,
+        69,
+        666,
+        792
+      ],
+      "fill": 0.83978,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-002/main.webp",
+      "product_ids": [
+        "cpu-002"
+      ],
+      "size": [
+        596,
+        504
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        40,
+        548,
+        463
+      ],
+      "fill": 0.83929,
+      "center": [
+        0.5,
+        0.4990079365079365
+      ]
+    },
+    {
+      "path": "images/products/cpu-003/main.webp",
+      "product_ids": [
+        "cpu-003"
+      ],
+      "size": [
+        1047,
+        1055
+      ],
+      "alpha": true,
+      "bbox": [
+        84,
+        84,
+        963,
+        970
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.5,
+        0.4995260663507109
+      ]
+    },
+    {
+      "path": "images/products/cpu-004/main.webp",
+      "product_ids": [
+        "cpu-004"
+      ],
+      "size": [
+        487,
+        580
+      ],
+      "alpha": true,
+      "bbox": [
+        39,
+        46,
+        448,
+        533
+      ],
+      "fill": 0.83984,
+      "center": [
+        0.5,
+        0.4991379310344828
+      ]
+    },
+    {
+      "path": "images/products/cpu-006/main.webp",
+      "product_ids": [
+        "cpu-006"
+      ],
+      "size": [
+        608,
+        608
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        49,
+        559,
+        559
+      ],
+      "fill": 0.83882,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-007/main.webp",
+      "product_ids": [
+        "cpu-007"
+      ],
+      "size": [
+        629,
+        736
+      ],
+      "alpha": true,
+      "bbox": [
+        50,
+        59,
+        578,
+        677
+      ],
+      "fill": 0.83967,
+      "center": [
+        0.49920508744038156,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-008/main.webp",
+      "product_ids": [
+        "cpu-008"
+      ],
+      "size": [
+        896,
+        1073
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        86,
+        824,
+        987
+      ],
+      "fill": 0.8397,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-009/main.webp",
+      "product_ids": [
+        "cpu-009"
+      ],
+      "size": [
+        900,
+        900
+      ],
+      "alpha": true,
+      "bbox": [
+        137,
+        78,
+        761,
+        825
+      ],
+      "fill": 0.83,
+      "center": [
+        0.4988888888888889,
+        0.5016666666666667
+      ]
+    },
+    {
+      "path": "images/products/cpu-010/main.webp",
+      "product_ids": [
+        "cpu-010"
+      ],
+      "size": [
+        862,
+        1035
+      ],
+      "alpha": true,
+      "bbox": [
+        69,
+        83,
+        793,
+        952
+      ],
+      "fill": 0.83991,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-011/main.webp",
+      "product_ids": [
+        "cpu-011"
+      ],
+      "size": [
+        1035,
+        1037
+      ],
+      "alpha": true,
+      "bbox": [
+        83,
+        83,
+        952,
+        954
+      ],
+      "fill": 0.83992,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-012/main.webp",
+      "product_ids": [
+        "cpu-012"
+      ],
+      "size": [
+        699,
+        672
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        54,
+        643,
+        618
+      ],
+      "fill": 0.83977,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-013/main.webp",
+      "product_ids": [
+        "cpu-013"
+      ],
+      "size": [
+        740,
+        724
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        58,
+        680,
+        666
+      ],
+      "fill": 0.83978,
+      "center": [
+        0.49932432432432433,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-014/main.webp",
+      "product_ids": [
+        "cpu-014"
+      ],
+      "size": [
+        891,
+        1072
+      ],
+      "alpha": true,
+      "bbox": [
+        71,
+        86,
+        819,
+        986
+      ],
+      "fill": 0.83955,
+      "center": [
+        0.4994388327721661,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-015/main.webp",
+      "product_ids": [
+        "cpu-015"
+      ],
+      "size": [
+        903,
+        1072
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        86,
+        830,
+        986
+      ],
+      "fill": 0.83955,
+      "center": [
+        0.4994462901439646,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-016/main.webp",
+      "product_ids": [
+        "cpu-016"
+      ],
+      "size": [
+        562,
+        547
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        44,
+        517,
+        503
+      ],
+      "fill": 0.83986,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-017/main.webp",
+      "product_ids": [
+        "cpu-017"
+      ],
+      "size": [
+        573,
+        685
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        55,
+        527,
+        630
+      ],
+      "fill": 0.83944,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-002/main.webp",
+      "product_ids": [
+        "ssd-002"
+      ],
+      "size": [
+        748,
+        206
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        14,
+        695,
+        191
+      ],
+      "fill": 0.85963,
+      "center": [
+        0.49933155080213903,
+        0.4975728155339806
+      ]
+    },
+    {
+      "path": "images/products/ssd-003/main.webp",
+      "product_ids": [
+        "ssd-003"
+      ],
+      "size": [
+        748,
+        206
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        14,
+        695,
+        191
+      ],
+      "fill": 0.85963,
+      "center": [
+        0.49933155080213903,
+        0.4975728155339806
+      ]
+    },
+    {
+      "path": "images/products/ssd-004/main.webp",
+      "product_ids": [
+        "ssd-004"
+      ],
+      "size": [
+        816,
+        423
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        30,
+        758,
+        393
+      ],
+      "fill": 0.85907,
+      "center": [
+        0.4993872549019608,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-004/01.webp",
+      "product_ids": [
+        "ssd-004"
+      ],
+      "size": [
+        812,
+        227
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        16,
+        755,
+        211
+      ],
+      "fill": 0.85961,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-004/02.webp",
+      "product_ids": [
+        "ssd-004"
+      ],
+      "size": [
+        812,
+        377
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        26,
+        755,
+        350
+      ],
+      "fill": 0.85961,
+      "center": [
+        0.5,
+        0.4986737400530504
+      ]
+    },
+    {
+      "path": "images/products/ssd-004/03.webp",
+      "product_ids": [
+        "ssd-004"
+      ],
+      "size": [
+        746,
+        563
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        39,
+        693,
+        523
+      ],
+      "fill": 0.85968,
+      "center": [
+        0.49932975871313673,
+        0.4991119005328597
+      ]
+    },
+    {
+      "path": "images/products/ssd-005/main.webp",
+      "product_ids": [
+        "ssd-005"
+      ],
+      "size": [
+        1014,
+        285
+      ],
+      "alpha": true,
+      "bbox": [
+        71,
+        20,
+        943,
+        265
+      ],
+      "fill": 0.85996,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-006/main.webp",
+      "product_ids": [
+        "ssd-006"
+      ],
+      "size": [
+        747,
+        364
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        25,
+        694,
+        338
+      ],
+      "fill": 0.85989,
+      "center": [
+        0.499330655957162,
+        0.49862637362637363
+      ]
+    },
+    {
+      "path": "images/products/ssd-007/main.webp",
+      "product_ids": [
+        "ssd-007"
+      ],
+      "size": [
+        812,
+        397
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        28,
+        755,
+        369
+      ],
+      "fill": 0.85961,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-009/main.webp",
+      "product_ids": [
+        "ssd-009"
+      ],
+      "size": [
+        748,
+        206
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        14,
+        695,
+        191
+      ],
+      "fill": 0.85963,
+      "center": [
+        0.49933155080213903,
+        0.4975728155339806
+      ]
+    },
+    {
+      "path": "images/products/ssd-010/main.webp",
+      "product_ids": [
+        "ssd-010"
+      ],
+      "size": [
+        750,
+        750
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        286,
+        696,
+        464
+      ],
+      "fill": 0.85867,
+      "center": [
+        0.49866666666666665,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-010/01.webp",
+      "product_ids": [
+        "ssd-010"
+      ],
+      "size": [
+        738,
+        374
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        26,
+        686,
+        347
+      ],
+      "fill": 0.85908,
+      "center": [
+        0.5,
+        0.49866310160427807
+      ]
+    },
+    {
+      "path": "images/products/ssd-010/03.webp",
+      "product_ids": [
+        "ssd-010"
+      ],
+      "size": [
+        240,
+        588
+      ],
+      "alpha": true,
+      "bbox": [
+        17,
+        41,
+        223,
+        546
+      ],
+      "fill": 0.85884,
+      "center": [
+        0.5,
+        0.4991496598639456
+      ]
+    },
+    {
+      "path": "images/products/ssd-011/main.webp",
+      "product_ids": [
+        "ssd-011"
+      ],
+      "size": [
+        750,
+        750
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        286,
+        696,
+        464
+      ],
+      "fill": 0.85867,
+      "center": [
+        0.49866666666666665,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-011/01.webp",
+      "product_ids": [
+        "ssd-011"
+      ],
+      "size": [
+        738,
+        374
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        26,
+        686,
+        347
+      ],
+      "fill": 0.85908,
+      "center": [
+        0.5,
+        0.49866310160427807
+      ]
+    },
+    {
+      "path": "images/products/ssd-011/03.webp",
+      "product_ids": [
+        "ssd-011"
+      ],
+      "size": [
+        240,
+        588
+      ],
+      "alpha": true,
+      "bbox": [
+        17,
+        41,
+        223,
+        546
+      ],
+      "fill": 0.85884,
+      "center": [
+        0.5,
+        0.4991496598639456
+      ]
+    },
+    {
+      "path": "images/products/ssd-012/main.webp",
+      "product_ids": [
+        "ssd-012"
+      ],
+      "size": [
+        663,
+        177
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        12,
+        616,
+        164
+      ],
+      "fill": 0.85973,
+      "center": [
+        0.49924585218702866,
+        0.4971751412429379
+      ]
+    },
+    {
+      "path": "images/products/ssd-012/01.webp",
+      "product_ids": [
+        "ssd-012"
+      ],
+      "size": [
+        698,
+        310
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        22,
+        649,
+        288
+      ],
+      "fill": 0.8596,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-013/main.webp",
+      "product_ids": [
+        "ssd-013"
+      ],
+      "size": [
+        871,
+        244
+      ],
+      "alpha": true,
+      "bbox": [
+        61,
+        17,
+        810,
+        226
+      ],
+      "fill": 0.85993,
+      "center": [
+        0.5,
+        0.4979508196721312
+      ]
+    },
+    {
+      "path": "images/products/ssd-014/main.webp",
+      "product_ids": [
+        "ssd-014"
+      ],
+      "size": [
+        745,
+        207
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        14,
+        692,
+        192
+      ],
+      "fill": 0.8599,
+      "center": [
+        0.4993288590604027,
+        0.4975845410628019
+      ]
+    },
+    {
+      "path": "images/products/ssd-015/main.webp",
+      "product_ids": [
+        "ssd-015"
+      ],
+      "size": [
+        1066,
+        504
+      ],
+      "alpha": true,
+      "bbox": [
+        75,
+        35,
+        991,
+        468
+      ],
+      "fill": 0.85929,
+      "center": [
+        0.5,
+        0.4990079365079365
+      ]
+    },
+    {
+      "path": "images/products/ssd-016/main.webp",
+      "product_ids": [
+        "ssd-016"
+      ],
+      "size": [
+        914,
+        254
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        18,
+        850,
+        236
+      ],
+      "fill": 0.85996,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-016/01.webp",
+      "product_ids": [
+        "ssd-016"
+      ],
+      "size": [
+        261,
+        420
+      ],
+      "alpha": true,
+      "bbox": [
+        18,
+        29,
+        242,
+        390
+      ],
+      "fill": 0.85952,
+      "center": [
+        0.49808429118773945,
+        0.4988095238095238
+      ]
+    },
+    {
+      "path": "images/products/ssd-018/main.webp",
+      "product_ids": [
+        "ssd-018"
+      ],
+      "size": [
+        748,
+        206
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        14,
+        695,
+        191
+      ],
+      "fill": 0.85963,
+      "center": [
+        0.49933155080213903,
+        0.4975728155339806
+      ]
+    },
+    {
+      "path": "images/products/ssd-019/main.webp",
+      "product_ids": [
+        "ssd-019"
+      ],
+      "size": [
+        745,
+        523
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        37,
+        692,
+        486
+      ],
+      "fill": 0.85906,
+      "center": [
+        0.4993288590604027,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-021/main.webp",
+      "product_ids": [
+        "ssd-021"
+      ],
+      "size": [
+        750,
+        750
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        286,
+        696,
+        464
+      ],
+      "fill": 0.85867,
+      "center": [
+        0.49866666666666665,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-021/01.webp",
+      "product_ids": [
+        "ssd-021"
+      ],
+      "size": [
+        738,
+        374
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        26,
+        686,
+        347
+      ],
+      "fill": 0.85908,
+      "center": [
+        0.5,
+        0.49866310160427807
+      ]
+    },
+    {
+      "path": "images/products/ssd-021/03.webp",
+      "product_ids": [
+        "ssd-021"
+      ],
+      "size": [
+        240,
+        588
+      ],
+      "alpha": true,
+      "bbox": [
+        17,
+        41,
+        223,
+        546
+      ],
+      "fill": 0.85884,
+      "center": [
+        0.5,
+        0.4991496598639456
+      ]
+    },
+    {
+      "path": "images/products/mb-001/main.webp",
+      "product_ids": [
+        "mb-001"
+      ],
+      "size": [
+        650,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        58,
+        66,
+        591,
+        666
+      ],
+      "fill": 0.82,
+      "center": [
+        0.49923076923076926,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-001/01.webp",
+      "product_ids": [
+        "mb-001"
+      ],
+      "size": [
+        530,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        66,
+        482,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-001/02.webp",
+      "product_ids": [
+        "mb-001"
+      ],
+      "size": [
+        535,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        66,
+        486,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.49906542056074765,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-001/03.webp",
+      "product_ids": [
+        "mb-001"
+      ],
+      "size": [
+        585,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        66,
+        532,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-002/main.webp",
+      "product_ids": [
+        "mb-002"
+      ],
+      "size": [
+        570,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        66,
+        518,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.49912280701754386,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-003/main.webp",
+      "product_ids": [
+        "mb-003"
+      ],
+      "size": [
+        708,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        66,
+        644,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-003/01.webp",
+      "product_ids": [
+        "mb-003"
+      ],
+      "size": [
+        719,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        66,
+        654,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-004/main.webp",
+      "product_ids": [
+        "mb-004"
+      ],
+      "size": [
+        732,
+        710
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        64,
+        666,
+        646
+      ],
+      "fill": 0.81972,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-005/main.webp",
+      "product_ids": [
+        "mb-005"
+      ],
+      "size": [
+        602,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        66,
+        547,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.49916943521594687,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-006/main.webp",
+      "product_ids": [
+        "mb-006"
+      ],
+      "size": [
+        732,
+        726
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        65,
+        666,
+        660
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.49931129476584024
+      ]
+    },
+    {
+      "path": "images/products/mb-007/main.webp",
+      "product_ids": [
+        "mb-007"
+      ],
+      "size": [
+        654,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        66,
+        595,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-008/main.webp",
+      "product_ids": [
+        "mb-008"
+      ],
+      "size": [
+        611,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        66,
+        556,
+        666
+      ],
+      "fill": 0.81997,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-009/main.webp",
+      "product_ids": [
+        "mb-009"
+      ],
+      "size": [
+        664,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        66,
+        604,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-010/main.webp",
+      "product_ids": [
+        "mb-010"
+      ],
+      "size": [
+        720,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        66,
+        655,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-011/main.webp",
+      "product_ids": [
+        "mb-011"
+      ],
+      "size": [
+        631,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        66,
+        574,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-012/main.webp",
+      "product_ids": [
+        "mb-012"
+      ],
+      "size": [
+        524,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        47,
+        66,
+        476,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.49904580152671757,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-013/main.webp",
+      "product_ids": [
+        "mb-013"
+      ],
+      "size": [
+        624,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        66,
+        567,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.49919871794871795,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-014/main.webp",
+      "product_ids": [
+        "mb-014"
+      ],
+      "size": [
+        692,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        62,
+        66,
+        629,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.49927745664739887,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-014/01.webp",
+      "product_ids": [
+        "mb-014"
+      ],
+      "size": [
+        594,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        66,
+        540,
+        666
+      ],
+      "fill": 0.81987,
+      "center": [
+        0.49915824915824913,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-014/02.webp",
+      "product_ids": [
+        "mb-014"
+      ],
+      "size": [
+        611,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        66,
+        556,
+        666
+      ],
+      "fill": 0.81997,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-014/03.webp",
+      "product_ids": [
+        "mb-014"
+      ],
+      "size": [
+        732,
+        626
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        56,
+        666,
+        569
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.4992012779552716
+      ]
+    },
+    {
+      "path": "images/products/mb-015/main.webp",
+      "product_ids": [
+        "mb-015"
+      ],
+      "size": [
+        600,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        66,
+        546,
+        666
+      ],
+      "fill": 0.82,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-016/main.webp",
+      "product_ids": [
+        "mb-016"
+      ],
+      "size": [
+        598,
+        732
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        66,
+        544,
+        666
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-001/main.webp",
+      "product_ids": [
+        "ram-001"
+      ],
+      "size": [
+        456,
+        117
+      ],
+      "alpha": true,
+      "bbox": [
+        32,
+        8,
+        424,
+        108
+      ],
+      "fill": 0.85965,
+      "center": [
+        0.5,
+        0.49572649572649574
+      ]
+    },
+    {
+      "path": "images/products/ram-002/main.webp",
+      "product_ids": [
+        "ram-002"
+      ],
+      "size": [
+        598,
+        370
+      ],
+      "alpha": true,
+      "bbox": [
+        42,
+        26,
+        556,
+        344
+      ],
+      "fill": 0.85953,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-003/main.webp",
+      "product_ids": [
+        "ram-003"
+      ],
+      "size": [
+        333,
+        207
+      ],
+      "alpha": true,
+      "bbox": [
+        23,
+        14,
+        309,
+        192
+      ],
+      "fill": 0.8599,
+      "center": [
+        0.4984984984984985,
+        0.4975845410628019
+      ]
+    },
+    {
+      "path": "images/products/ram-004/main.webp",
+      "product_ids": [
+        "ram-004"
+      ],
+      "size": [
+        1734,
+        253
+      ],
+      "alpha": true,
+      "bbox": [
+        121,
+        18,
+        1612,
+        235
+      ],
+      "fill": 0.85986,
+      "center": [
+        0.4997116493656286,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-005/main.webp",
+      "product_ids": [
+        "ram-005"
+      ],
+      "size": [
+        425,
+        117
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        8,
+        395,
+        108
+      ],
+      "fill": 0.85882,
+      "center": [
+        0.5,
+        0.49572649572649574
+      ]
+    },
+    {
+      "path": "images/products/ram-005/01.webp",
+      "product_ids": [
+        "ram-005"
+      ],
+      "size": [
+        423,
+        231
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        16,
+        393,
+        214
+      ],
+      "fill": 0.85816,
+      "center": [
+        0.5,
+        0.49783549783549785
+      ]
+    },
+    {
+      "path": "images/products/ram-005/02.webp",
+      "product_ids": [
+        "ram-005"
+      ],
+      "size": [
+        423,
+        250
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        17,
+        393,
+        232
+      ],
+      "fill": 0.86,
+      "center": [
+        0.5,
+        0.498
+      ]
+    },
+    {
+      "path": "images/products/ram-005/03.webp",
+      "product_ids": [
+        "ram-005"
+      ],
+      "size": [
+        117,
+        334
+      ],
+      "alpha": true,
+      "bbox": [
+        8,
+        23,
+        108,
+        310
+      ],
+      "fill": 0.85928,
+      "center": [
+        0.49572649572649574,
+        0.49850299401197606
+      ]
+    },
+    {
+      "path": "images/products/ram-006/main.webp",
+      "product_ids": [
+        "ram-006"
+      ],
+      "size": [
+        810,
+        420
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        29,
+        753,
+        390
+      ],
+      "fill": 0.85952,
+      "center": [
+        0.5,
+        0.4988095238095238
+      ]
+    },
+    {
+      "path": "images/products/ram-007/main.webp",
+      "product_ids": [
+        "ram-007"
+      ],
+      "size": [
+        1916,
+        463
+      ],
+      "alpha": true,
+      "bbox": [
+        134,
+        32,
+        1781,
+        430
+      ],
+      "fill": 0.85961,
+      "center": [
+        0.4997390396659708,
+        0.49892008639308855
+      ]
+    },
+    {
+      "path": "images/products/ram-008/main.webp",
+      "product_ids": [
+        "ram-008"
+      ],
+      "size": [
+        750,
+        751
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        281,
+        698,
+        473
+      ],
+      "fill": 0.86133,
+      "center": [
+        0.5,
+        0.5019973368841545
+      ]
+    },
+    {
+      "path": "images/products/ram-008/01.webp",
+      "product_ids": [
+        "ram-008"
+      ],
+      "size": [
+        774,
+        438
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        31,
+        719,
+        407
+      ],
+      "fill": 0.85917,
+      "center": [
+        0.49935400516795864,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-008/02.webp",
+      "product_ids": [
+        "ram-008"
+      ],
+      "size": [
+        763,
+        506
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        35,
+        709,
+        470
+      ],
+      "fill": 0.85976,
+      "center": [
+        0.49934469200524245,
+        0.4990118577075099
+      ]
+    },
+    {
+      "path": "images/products/ram-009/main.webp",
+      "product_ids": [
+        "ram-009"
+      ],
+      "size": [
+        744,
+        441
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        31,
+        691,
+        410
+      ],
+      "fill": 0.85941,
+      "center": [
+        0.4993279569892473,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-010/main.webp",
+      "product_ids": [
+        "ram-010"
+      ],
+      "size": [
+        742,
+        174
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        12,
+        690,
+        161
+      ],
+      "fill": 0.85984,
+      "center": [
+        0.5,
+        0.49712643678160917
+      ]
+    },
+    {
+      "path": "images/products/ram-011/main.webp",
+      "product_ids": [
+        "ram-011"
+      ],
+      "size": [
+        425,
+        117
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        8,
+        395,
+        108
+      ],
+      "fill": 0.85882,
+      "center": [
+        0.5,
+        0.49572649572649574
+      ]
+    },
+    {
+      "path": "images/products/ram-011/01.webp",
+      "product_ids": [
+        "ram-011"
+      ],
+      "size": [
+        423,
+        231
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        16,
+        393,
+        214
+      ],
+      "fill": 0.85816,
+      "center": [
+        0.5,
+        0.49783549783549785
+      ]
+    },
+    {
+      "path": "images/products/ram-011/02.webp",
+      "product_ids": [
+        "ram-011"
+      ],
+      "size": [
+        423,
+        250
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        17,
+        393,
+        232
+      ],
+      "fill": 0.86,
+      "center": [
+        0.5,
+        0.498
+      ]
+    },
+    {
+      "path": "images/products/ram-011/03.webp",
+      "product_ids": [
+        "ram-011"
+      ],
+      "size": [
+        117,
+        334
+      ],
+      "alpha": true,
+      "bbox": [
+        8,
+        23,
+        108,
+        310
+      ],
+      "fill": 0.85928,
+      "center": [
+        0.49572649572649574,
+        0.49850299401197606
+      ]
+    },
+    {
+      "path": "images/products/hdd-001/main.webp",
+      "product_ids": [
+        "hdd-001"
+      ],
+      "size": [
+        687,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        78,
+        632,
+        898
+      ],
+      "fill": 0.83988,
+      "center": [
+        0.5,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/hdd-002/main.webp",
+      "product_ids": [
+        "hdd-002"
+      ],
+      "size": [
+        704,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        78,
+        647,
+        898
+      ],
+      "fill": 0.83949,
+      "center": [
+        0.4992897727272727,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/hdd-003/main.webp",
+      "product_ids": [
+        "hdd-003"
+      ],
+      "size": [
+        711,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        78,
+        654,
+        898
+      ],
+      "fill": 0.83966,
+      "center": [
+        0.5,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/hdd-004/main.webp",
+      "product_ids": [
+        "hdd-004"
+      ],
+      "size": [
+        672,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        78,
+        618,
+        898
+      ],
+      "fill": 0.8393,
+      "center": [
+        0.5,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/hdd-005/main.webp",
+      "product_ids": [
+        "hdd-005"
+      ],
+      "size": [
+        709,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        78,
+        652,
+        898
+      ],
+      "fill": 0.8393,
+      "center": [
+        0.5,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/hdd-006/main.webp",
+      "product_ids": [
+        "hdd-006"
+      ],
+      "size": [
+        675,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        78,
+        621,
+        898
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/hdd-007/main.webp",
+      "product_ids": [
+        "hdd-007"
+      ],
+      "size": [
+        684,
+        977
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        78,
+        629,
+        898
+      ],
+      "fill": 0.8393,
+      "center": [
+        0.5,
+        0.49948822927328557
+      ]
+    },
+    {
+      "path": "images/products/cases-002/main.webp",
+      "product_ids": [
+        "cases-002"
+      ],
+      "size": [
+        642,
+        869
+      ],
+      "alpha": true,
+      "bbox": [
+        58,
+        78,
+        584,
+        790
+      ],
+      "fill": 0.81933,
+      "center": [
+        0.5,
+        0.4994246260069045
+      ]
+    },
+    {
+      "path": "images/products/cases-003/main.webp",
+      "product_ids": [
+        "cases-003"
+      ],
+      "size": [
+        664,
+        854
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        77,
+        604,
+        777
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-003/front.webp",
+      "product_ids": [
+        "cases-003"
+      ],
+      "size": [
+        376,
+        859
+      ],
+      "alpha": true,
+      "bbox": [
+        34,
+        77,
+        342,
+        781
+      ],
+      "fill": 0.81956,
+      "center": [
+        0.5,
+        0.49941792782305006
+      ]
+    },
+    {
+      "path": "images/products/cases-003/angle.webp",
+      "product_ids": [
+        "cases-003"
+      ],
+      "size": [
+        670,
+        853
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        77,
+        609,
+        776
+      ],
+      "fill": 0.81946,
+      "center": [
+        0.4992537313432836,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-003/side.webp",
+      "product_ids": [
+        "cases-003"
+      ],
+      "size": [
+        615,
+        857
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        77,
+        559,
+        779
+      ],
+      "fill": 0.81951,
+      "center": [
+        0.4991869918699187,
+        0.49941656942823803
+      ]
+    },
+    {
+      "path": "images/products/cases-003/interior.webp",
+      "product_ids": [
+        "cases-003"
+      ],
+      "size": [
+        737,
+        853
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        77,
+        670,
+        776
+      ],
+      "fill": 0.81954,
+      "center": [
+        0.4993215739484396,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-003/back.webp",
+      "product_ids": [
+        "cases-003"
+      ],
+      "size": [
+        626,
+        854
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        77,
+        569,
+        777
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.4992012779552716,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-004/main.webp",
+      "product_ids": [
+        "cases-004"
+      ],
+      "size": [
+        800,
+        800
+      ],
+      "alpha": true,
+      "bbox": [
+        81,
+        71,
+        719,
+        729
+      ],
+      "fill": 0.8225,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-004/01.webp",
+      "product_ids": [
+        "cases-004"
+      ],
+      "size": [
+        764,
+        857
+      ],
+      "alpha": true,
+      "bbox": [
+        69,
+        77,
+        695,
+        779
+      ],
+      "fill": 0.81937,
+      "center": [
+        0.5,
+        0.49941656942823803
+      ]
+    },
+    {
+      "path": "images/products/cases-004/02.webp",
+      "product_ids": [
+        "cases-004"
+      ],
+      "size": [
+        716,
+        783
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        70,
+        651,
+        712
+      ],
+      "fill": 0.81992,
+      "center": [
+        0.4993016759776536,
+        0.49936143039591313
+      ]
+    },
+    {
+      "path": "images/products/cases-004/03.webp",
+      "product_ids": [
+        "cases-004"
+      ],
+      "size": [
+        660,
+        824
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        74,
+        600,
+        749
+      ],
+      "fill": 0.8197,
+      "center": [
+        0.49924242424242427,
+        0.4993932038834951
+      ]
+    },
+    {
+      "path": "images/products/cases-004/04.webp",
+      "product_ids": [
+        "cases-004"
+      ],
+      "size": [
+        735,
+        864
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        78,
+        668,
+        786
+      ],
+      "fill": 0.81944,
+      "center": [
+        0.4993197278911565,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-005/main.webp",
+      "product_ids": [
+        "cases-005"
+      ],
+      "size": [
+        975,
+        938
+      ],
+      "alpha": true,
+      "bbox": [
+        88,
+        84,
+        887,
+        853
+      ],
+      "fill": 0.81983,
+      "center": [
+        0.5,
+        0.4994669509594883
+      ]
+    },
+    {
+      "path": "images/products/cases-006/main.webp",
+      "product_ids": [
+        "cases-006"
+      ],
+      "size": [
+        536,
+        603
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        54,
+        487,
+        548
+      ],
+      "fill": 0.81924,
+      "center": [
+        0.49906716417910446,
+        0.49917081260364843
+      ]
+    },
+    {
+      "path": "images/products/cases-009/main.webp",
+      "product_ids": [
+        "cases-009"
+      ],
+      "size": [
+        855,
+        826
+      ],
+      "alpha": true,
+      "bbox": [
+        77,
+        74,
+        778,
+        751
+      ],
+      "fill": 0.81988,
+      "center": [
+        0.5,
+        0.4993946731234867
+      ]
+    },
+    {
+      "path": "images/products/cases-009/front.webp",
+      "product_ids": [
+        "cases-009"
+      ],
+      "size": [
+        858,
+        830
+      ],
+      "alpha": true,
+      "bbox": [
+        77,
+        75,
+        780,
+        755
+      ],
+      "fill": 0.81935,
+      "center": [
+        0.4994172494172494,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-009/angle.webp",
+      "product_ids": [
+        "cases-009"
+      ],
+      "size": [
+        793,
+        855
+      ],
+      "alpha": true,
+      "bbox": [
+        71,
+        77,
+        721,
+        778
+      ],
+      "fill": 0.81988,
+      "center": [
+        0.49936948297604034,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-009/interior.webp",
+      "product_ids": [
+        "cases-009"
+      ],
+      "size": [
+        852,
+        794
+      ],
+      "alpha": true,
+      "bbox": [
+        77,
+        71,
+        775,
+        722
+      ],
+      "fill": 0.8199,
+      "center": [
+        0.5,
+        0.4993702770780856
+      ]
+    },
+    {
+      "path": "images/products/cases-010/main.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        524,
+        648
+      ],
+      "alpha": true,
+      "bbox": [
+        47,
+        58,
+        476,
+        589
+      ],
+      "fill": 0.81944,
+      "center": [
+        0.49904580152671757,
+        0.4992283950617284
+      ]
+    },
+    {
+      "path": "images/products/cases-010/01.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        610,
+        620
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        56,
+        555,
+        564
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-010/02.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        499,
+        586
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        53,
+        454,
+        533
+      ],
+      "fill": 0.81964,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-010/03.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        563,
+        503
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        45,
+        512,
+        457
+      ],
+      "fill": 0.81909,
+      "center": [
+        0.5,
+        0.4990059642147117
+      ]
+    },
+    {
+      "path": "images/products/cases-010/04.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        515,
+        515
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        46,
+        468,
+        468
+      ],
+      "fill": 0.81942,
+      "center": [
+        0.49902912621359224,
+        0.49902912621359224
+      ]
+    },
+    {
+      "path": "images/products/case-001/main.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        768,
+        826
+      ],
+      "alpha": true,
+      "bbox": [
+        69,
+        74,
+        698,
+        751
+      ],
+      "fill": 0.81961,
+      "center": [
+        0.4993489583333333,
+        0.4993946731234867
+      ]
+    },
+    {
+      "path": "images/products/case-001/rear.webp",
+      "product_ids": [
+        "cases-010"
+      ],
+      "size": [
+        1114,
+        800
+      ],
+      "alpha": true,
+      "bbox": [
+        100,
+        72,
+        1013,
+        728
+      ],
+      "fill": 0.82,
+      "center": [
+        0.4995511669658887,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-011/main.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        516,
+        640
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        58,
+        469,
+        582
+      ],
+      "fill": 0.81977,
+      "center": [
+        0.499031007751938,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-011/01.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        616,
+        622
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        56,
+        560,
+        566
+      ],
+      "fill": 0.81994,
+      "center": [
+        0.4991883116883117,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-011/02.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        501,
+        585
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        53,
+        455,
+        532
+      ],
+      "fill": 0.8188,
+      "center": [
+        0.499001996007984,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-011/03.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        669,
+        548
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        49,
+        608,
+        498
+      ],
+      "fill": 0.81934,
+      "center": [
+        0.4992526158445441,
+        0.4990875912408759
+      ]
+    },
+    {
+      "path": "images/products/cases-011/04.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        492,
+        580
+      ],
+      "alpha": true,
+      "bbox": [
+        44,
+        52,
+        447,
+        527
+      ],
+      "fill": 0.81911,
+      "center": [
+        0.49898373983739835,
+        0.4991379310344828
+      ]
+    },
+    {
+      "path": "images/products/case-002/main.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        757,
+        837
+      ],
+      "alpha": true,
+      "bbox": [
+        68,
+        75,
+        688,
+        761
+      ],
+      "fill": 0.81959,
+      "center": [
+        0.49933949801849403,
+        0.4994026284348865
+      ]
+    },
+    {
+      "path": "images/products/case-002/detail.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        1097,
+        872
+      ],
+      "alpha": true,
+      "bbox": [
+        99,
+        78,
+        998,
+        793
+      ],
+      "fill": 0.81995,
+      "center": [
+        0.5,
+        0.4994266055045872
+      ]
+    },
+    {
+      "path": "images/products/case-002/rear.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        953,
+        850
+      ],
+      "alpha": true,
+      "bbox": [
+        86,
+        76,
+        867,
+        773
+      ],
+      "fill": 0.82,
+      "center": [
+        0.5,
+        0.49941176470588233
+      ]
+    },
+    {
+      "path": "images/products/case-002/top.webp",
+      "product_ids": [
+        "cases-011"
+      ],
+      "size": [
+        1111,
+        800
+      ],
+      "alpha": true,
+      "bbox": [
+        100,
+        72,
+        1011,
+        728
+      ],
+      "fill": 0.82,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-012/main.webp",
+      "product_ids": [
+        "cases-012"
+      ],
+      "size": [
+        533,
+        524
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        47,
+        485,
+        476
+      ],
+      "fill": 0.81989,
+      "center": [
+        0.5,
+        0.49904580152671757
+      ]
+    },
+    {
+      "path": "images/products/cases-012/01.webp",
+      "product_ids": [
+        "cases-012"
+      ],
+      "size": [
+        543,
+        553
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        50,
+        494,
+        503
+      ],
+      "fill": 0.81952,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-012/02.webp",
+      "product_ids": [
+        "cases-012"
+      ],
+      "size": [
+        520,
+        481
+      ],
+      "alpha": true,
+      "bbox": [
+        47,
+        43,
+        473,
+        437
+      ],
+      "fill": 0.81923,
+      "center": [
+        0.5,
+        0.498960498960499
+      ]
+    },
+    {
+      "path": "images/products/cases-012/03.webp",
+      "product_ids": [
+        "cases-012"
+      ],
+      "size": [
+        333,
+        368
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        33,
+        303,
+        334
+      ],
+      "fill": 0.81982,
+      "center": [
+        0.5,
+        0.4986413043478261
+      ]
+    },
+    {
+      "path": "images/products/cases-012/04.webp",
+      "product_ids": [
+        "cases-012"
+      ],
+      "size": [
+        503,
+        531
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        48,
+        457,
+        483
+      ],
+      "fill": 0.81921,
+      "center": [
+        0.4990059642147117,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-003/main.webp",
+      "product_ids": [
+        "cases-012"
+      ],
+      "size": [
+        840,
+        924
+      ],
+      "alpha": true,
+      "bbox": [
+        76,
+        83,
+        764,
+        840
+      ],
+      "fill": 0.81926,
+      "center": [
+        0.5,
+        0.49945887445887444
+      ]
+    },
+    {
+      "path": "images/products/cases-013/main.webp",
+      "product_ids": [
+        "cases-013"
+      ],
+      "size": [
+        507,
+        708
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        64,
+        461,
+        644
+      ],
+      "fill": 0.81921,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-004/main.webp",
+      "product_ids": [
+        "cases-013"
+      ],
+      "size": [
+        1098,
+        714
+      ],
+      "alpha": true,
+      "bbox": [
+        99,
+        64,
+        999,
+        649
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.4992997198879552
+      ]
+    },
+    {
+      "path": "images/products/case-004/angle.webp",
+      "product_ids": [
+        "cases-013"
+      ],
+      "size": [
+        874,
+        1342
+      ],
+      "alpha": true,
+      "bbox": [
+        79,
+        121,
+        795,
+        1221
+      ],
+      "fill": 0.81967,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-004/detail.webp",
+      "product_ids": [
+        "cases-013"
+      ],
+      "size": [
+        626,
+        688
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        62,
+        569,
+        626
+      ],
+      "fill": 0.81977,
+      "center": [
+        0.4992012779552716,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-004/rear.webp",
+      "product_ids": [
+        "cases-013"
+      ],
+      "size": [
+        626,
+        688
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        62,
+        569,
+        626
+      ],
+      "fill": 0.81977,
+      "center": [
+        0.4992012779552716,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-004/top.webp",
+      "product_ids": [
+        "cases-013"
+      ],
+      "size": [
+        626,
+        688
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        62,
+        569,
+        626
+      ],
+      "fill": 0.81977,
+      "center": [
+        0.4992012779552716,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-014/main.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        433,
+        605
+      ],
+      "alpha": true,
+      "bbox": [
+        39,
+        54,
+        394,
+        550
+      ],
+      "fill": 0.81986,
+      "center": [
+        0.5,
+        0.4991735537190083
+      ]
+    },
+    {
+      "path": "images/products/cases-014/01.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        465,
+        501
+      ],
+      "alpha": true,
+      "bbox": [
+        42,
+        45,
+        423,
+        455
+      ],
+      "fill": 0.81935,
+      "center": [
+        0.5,
+        0.499001996007984
+      ]
+    },
+    {
+      "path": "images/products/cases-014/02.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        425,
+        521
+      ],
+      "alpha": true,
+      "bbox": [
+        38,
+        47,
+        386,
+        474
+      ],
+      "fill": 0.81958,
+      "center": [
+        0.4988235294117647,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-014/03.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        538,
+        576
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        52,
+        489,
+        524
+      ],
+      "fill": 0.8197,
+      "center": [
+        0.49907063197026025,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-014/04.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        232,
+        514
+      ],
+      "alpha": true,
+      "bbox": [
+        21,
+        46,
+        211,
+        467
+      ],
+      "fill": 0.81907,
+      "center": [
+        0.5,
+        0.4990272373540856
+      ]
+    },
+    {
+      "path": "images/products/case-005/main.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        724,
+        941
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        85,
+        658,
+        856
+      ],
+      "fill": 0.81934,
+      "center": [
+        0.4993093922651934,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-005/rear.webp",
+      "product_ids": [
+        "cases-014"
+      ],
+      "size": [
+        835,
+        927
+      ],
+      "alpha": true,
+      "bbox": [
+        75,
+        83,
+        759,
+        843
+      ],
+      "fill": 0.81985,
+      "center": [
+        0.4994011976047904,
+        0.4994606256742179
+      ]
+    },
+    {
+      "path": "images/products/cases-015/main.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        729,
+        680
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        61,
+        663,
+        618
+      ],
+      "fill": 0.81912,
+      "center": [
+        0.5,
+        0.49926470588235294
+      ]
+    },
+    {
+      "path": "images/products/cases-015/01.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        927,
+        922
+      ],
+      "alpha": true,
+      "bbox": [
+        83,
+        83,
+        843,
+        839
+      ],
+      "fill": 0.81996,
+      "center": [
+        0.4994606256742179,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-015/02.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        948,
+        760
+      ],
+      "alpha": true,
+      "bbox": [
+        85,
+        68,
+        862,
+        691
+      ],
+      "fill": 0.81974,
+      "center": [
+        0.4994725738396624,
+        0.4993421052631579
+      ]
+    },
+    {
+      "path": "images/products/cases-015/03.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        671,
+        893
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        80,
+        610,
+        812
+      ],
+      "fill": 0.81971,
+      "center": [
+        0.4992548435171386,
+        0.49944008958566627
+      ]
+    },
+    {
+      "path": "images/products/case-006/main.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        1053,
+        848
+      ],
+      "alpha": true,
+      "bbox": [
+        95,
+        76,
+        958,
+        771
+      ],
+      "fill": 0.81958,
+      "center": [
+        0.5,
+        0.4994103773584906
+      ]
+    },
+    {
+      "path": "images/products/case-006/detail.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        694,
+        808
+      ],
+      "alpha": true,
+      "bbox": [
+        62,
+        73,
+        631,
+        735
+      ],
+      "fill": 0.81988,
+      "center": [
+        0.4992795389048991,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-006/rear.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        652,
+        644
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        58,
+        593,
+        586
+      ],
+      "fill": 0.81988,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-006/top.webp",
+      "product_ids": [
+        "cases-015"
+      ],
+      "size": [
+        1029,
+        838
+      ],
+      "alpha": true,
+      "bbox": [
+        93,
+        75,
+        936,
+        762
+      ],
+      "fill": 0.81981,
+      "center": [
+        0.5,
+        0.49940334128878283
+      ]
+    },
+    {
+      "path": "images/products/cases-016/main.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        508,
+        668
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        60,
+        462,
+        607
+      ],
+      "fill": 0.8189,
+      "center": [
+        0.5,
+        0.49925149700598803
+      ]
+    },
+    {
+      "path": "images/products/cases-016/01.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        507,
+        603
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        54,
+        461,
+        548
+      ],
+      "fill": 0.81924,
+      "center": [
+        0.5,
+        0.49917081260364843
+      ]
+    },
+    {
+      "path": "images/products/cases-016/02.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        579,
+        747
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        67,
+        526,
+        679
+      ],
+      "fill": 0.81928,
+      "center": [
+        0.4991364421416235,
+        0.499330655957162
+      ]
+    },
+    {
+      "path": "images/products/cases-016/03.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        486,
+        607
+      ],
+      "alpha": true,
+      "bbox": [
+        44,
+        55,
+        442,
+        552
+      ],
+      "fill": 0.81893,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-016/04.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        520,
+        452
+      ],
+      "alpha": true,
+      "bbox": [
+        47,
+        41,
+        473,
+        411
+      ],
+      "fill": 0.81923,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-007/main.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        664,
+        899
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        81,
+        604,
+        818
+      ],
+      "fill": 0.8198,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-007/detail.webp",
+      "product_ids": [
+        "cases-016"
+      ],
+      "size": [
+        965,
+        844
+      ],
+      "alpha": true,
+      "bbox": [
+        87,
+        76,
+        878,
+        768
+      ],
+      "fill": 0.81991,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cases-017/main.webp",
+      "product_ids": [
+        "cases-017"
+      ],
+      "size": [
+        564,
+        682
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        61,
+        513,
+        620
+      ],
+      "fill": 0.81965,
+      "center": [
+        0.5,
+        0.499266862170088
+      ]
+    },
+    {
+      "path": "images/products/case-008/main.webp",
+      "product_ids": [
+        "cases-017"
+      ],
+      "size": [
+        691,
+        954
+      ],
+      "alpha": true,
+      "bbox": [
+        62,
+        86,
+        628,
+        868
+      ],
+      "fill": 0.81971,
+      "center": [
+        0.4992764109985528,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-008/detail.webp",
+      "product_ids": [
+        "cases-017"
+      ],
+      "size": [
+        632,
+        788
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        71,
+        575,
+        717
+      ],
+      "fill": 0.8198,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-008/rear.webp",
+      "product_ids": [
+        "cases-017"
+      ],
+      "size": [
+        632,
+        788
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        71,
+        575,
+        717
+      ],
+      "fill": 0.8198,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/case-008/top.webp",
+      "product_ids": [
+        "cases-017"
+      ],
+      "size": [
+        632,
+        788
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        71,
+        575,
+        717
+      ],
+      "fill": 0.8198,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-001/main.webp",
+      "product_ids": [
+        "psu-001"
+      ],
+      "size": [
+        608,
+        609
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        49,
+        559,
+        560
+      ],
+      "fill": 0.83908,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-001/01.webp",
+      "product_ids": [
+        "psu-001"
+      ],
+      "size": [
+        597,
+        536
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        43,
+        549,
+        493
+      ],
+      "fill": 0.83955,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-002/main.webp",
+      "product_ids": [
+        "psu-002"
+      ],
+      "size": [
+        1135,
+        1133
+      ],
+      "alpha": true,
+      "bbox": [
+        91,
+        91,
+        1044,
+        1042
+      ],
+      "fill": 0.83965,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-002/01.webp",
+      "product_ids": [
+        "psu-002"
+      ],
+      "size": [
+        797,
+        783
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        63,
+        733,
+        720
+      ],
+      "fill": 0.8394,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-002/02.webp",
+      "product_ids": [
+        "psu-002"
+      ],
+      "size": [
+        824,
+        878
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        70,
+        758,
+        807
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.5,
+        0.4994305239179954
+      ]
+    },
+    {
+      "path": "images/products/psu-002/03.webp",
+      "product_ids": [
+        "psu-002"
+      ],
+      "size": [
+        725,
+        745
+      ],
+      "alpha": true,
+      "bbox": [
+        58,
+        60,
+        667,
+        685
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-002/04.webp",
+      "product_ids": [
+        "psu-002"
+      ],
+      "size": [
+        849,
+        814
+      ],
+      "alpha": true,
+      "bbox": [
+        68,
+        65,
+        781,
+        748
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.5,
+        0.49938574938574937
+      ]
+    },
+    {
+      "path": "images/products/psu-003/main.webp",
+      "product_ids": [
+        "psu-003"
+      ],
+      "size": [
+        924,
+        846
+      ],
+      "alpha": true,
+      "bbox": [
+        74,
+        68,
+        850,
+        778
+      ],
+      "fill": 0.83983,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-003/01.webp",
+      "product_ids": [
+        "psu-003"
+      ],
+      "size": [
+        747,
+        660
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        53,
+        687,
+        607
+      ],
+      "fill": 0.83939,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-003/02.webp",
+      "product_ids": [
+        "psu-003"
+      ],
+      "size": [
+        673,
+        605
+      ],
+      "alpha": true,
+      "bbox": [
+        54,
+        48,
+        619,
+        556
+      ],
+      "fill": 0.83967,
+      "center": [
+        0.5,
+        0.4991735537190083
+      ]
+    },
+    {
+      "path": "images/products/psu-003/03.webp",
+      "product_ids": [
+        "psu-003"
+      ],
+      "size": [
+        916,
+        899
+      ],
+      "alpha": true,
+      "bbox": [
+        73,
+        72,
+        842,
+        827
+      ],
+      "fill": 0.83982,
+      "center": [
+        0.49945414847161573,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-003/04.webp",
+      "product_ids": [
+        "psu-003"
+      ],
+      "size": [
+        643,
+        603
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        48,
+        591,
+        554
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.49922239502332816,
+        0.49917081260364843
+      ]
+    },
+    {
+      "path": "images/products/psu-004/main.webp",
+      "product_ids": [
+        "psu-004"
+      ],
+      "size": [
+        948,
+        842
+      ],
+      "alpha": true,
+      "bbox": [
+        76,
+        67,
+        872,
+        774
+      ],
+      "fill": 0.83967,
+      "center": [
+        0.5,
+        0.4994061757719715
+      ]
+    },
+    {
+      "path": "images/products/psu-004/01.webp",
+      "product_ids": [
+        "psu-004"
+      ],
+      "size": [
+        1453,
+        1290
+      ],
+      "alpha": true,
+      "bbox": [
+        116,
+        103,
+        1336,
+        1186
+      ],
+      "fill": 0.83964,
+      "center": [
+        0.49965588437715075,
+        0.4996124031007752
+      ]
+    },
+    {
+      "path": "images/products/psu-004/02.webp",
+      "product_ids": [
+        "psu-004"
+      ],
+      "size": [
+        1354,
+        1216
+      ],
+      "alpha": true,
+      "bbox": [
+        108,
+        97,
+        1245,
+        1118
+      ],
+      "fill": 0.83973,
+      "center": [
+        0.49963072378138845,
+        0.4995888157894737
+      ]
+    },
+    {
+      "path": "images/products/psu-004/03.webp",
+      "product_ids": [
+        "psu-004"
+      ],
+      "size": [
+        711,
+        714
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        57,
+        654,
+        656
+      ],
+      "fill": 0.83966,
+      "center": [
+        0.5,
+        0.4992997198879552
+      ]
+    },
+    {
+      "path": "images/products/psu-004/04.webp",
+      "product_ids": [
+        "psu-004"
+      ],
+      "size": [
+        664,
+        721
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        58,
+        610,
+        663
+      ],
+      "fill": 0.83911,
+      "center": [
+        0.4992469879518072,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-005/main.webp",
+      "product_ids": [
+        "psu-005"
+      ],
+      "size": [
+        948,
+        842
+      ],
+      "alpha": true,
+      "bbox": [
+        76,
+        67,
+        872,
+        774
+      ],
+      "fill": 0.83967,
+      "center": [
+        0.5,
+        0.4994061757719715
+      ]
+    },
+    {
+      "path": "images/products/psu-005/01.webp",
+      "product_ids": [
+        "psu-005"
+      ],
+      "size": [
+        1453,
+        1290
+      ],
+      "alpha": true,
+      "bbox": [
+        116,
+        103,
+        1336,
+        1186
+      ],
+      "fill": 0.83964,
+      "center": [
+        0.49965588437715075,
+        0.4996124031007752
+      ]
+    },
+    {
+      "path": "images/products/psu-005/02.webp",
+      "product_ids": [
+        "psu-005"
+      ],
+      "size": [
+        1354,
+        1216
+      ],
+      "alpha": true,
+      "bbox": [
+        108,
+        97,
+        1245,
+        1118
+      ],
+      "fill": 0.83973,
+      "center": [
+        0.49963072378138845,
+        0.4995888157894737
+      ]
+    },
+    {
+      "path": "images/products/psu-005/03.webp",
+      "product_ids": [
+        "psu-005"
+      ],
+      "size": [
+        711,
+        714
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        57,
+        654,
+        656
+      ],
+      "fill": 0.83966,
+      "center": [
+        0.5,
+        0.4992997198879552
+      ]
+    },
+    {
+      "path": "images/products/psu-005/04.webp",
+      "product_ids": [
+        "psu-005"
+      ],
+      "size": [
+        664,
+        721
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        58,
+        610,
+        663
+      ],
+      "fill": 0.83911,
+      "center": [
+        0.4992469879518072,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-006/main.webp",
+      "product_ids": [
+        "psu-006"
+      ],
+      "size": [
+        896,
+        629
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        50,
+        824,
+        578
+      ],
+      "fill": 0.83943,
+      "center": [
+        0.5,
+        0.49920508744038156
+      ]
+    },
+    {
+      "path": "images/products/psu-008/main.webp",
+      "product_ids": [
+        "psu-008"
+      ],
+      "size": [
+        641,
+        515
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        41,
+        589,
+        473
+      ],
+      "fill": 0.83931,
+      "center": [
+        0.49921996879875197,
+        0.49902912621359224
+      ]
+    },
+    {
+      "path": "images/products/psu-011/main.webp",
+      "product_ids": [
+        "psu-011"
+      ],
+      "size": [
+        736,
+        412
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        33,
+        677,
+        379
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-011/01.webp",
+      "product_ids": [
+        "psu-011"
+      ],
+      "size": [
+        742,
+        709
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        57,
+        682,
+        652
+      ],
+      "fill": 0.83962,
+      "center": [
+        0.49932614555256066,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-011/02.webp",
+      "product_ids": [
+        "psu-011"
+      ],
+      "size": [
+        948,
+        842
+      ],
+      "alpha": true,
+      "bbox": [
+        76,
+        67,
+        872,
+        774
+      ],
+      "fill": 0.83967,
+      "center": [
+        0.5,
+        0.4994061757719715
+      ]
+    },
+    {
+      "path": "images/products/psu-011/03.webp",
+      "product_ids": [
+        "psu-011"
+      ],
+      "size": [
+        711,
+        714
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        57,
+        654,
+        656
+      ],
+      "fill": 0.83966,
+      "center": [
+        0.5,
+        0.4992997198879552
+      ]
+    },
+    {
+      "path": "images/products/psu-011/04.webp",
+      "product_ids": [
+        "psu-011"
+      ],
+      "size": [
+        837,
+        745
+      ],
+      "alpha": true,
+      "bbox": [
+        67,
+        60,
+        770,
+        685
+      ],
+      "fill": 0.8399,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-013/main.webp",
+      "product_ids": [
+        "psu-013"
+      ],
+      "size": [
+        618,
+        628
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        50,
+        568,
+        577
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.49919093851132684,
+        0.49920382165605093
+      ]
+    },
+    {
+      "path": "images/products/psu-014/main.webp",
+      "product_ids": [
+        "psu-014"
+      ],
+      "size": [
+        704,
+        690
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        55,
+        647,
+        634
+      ],
+      "fill": 0.83949,
+      "center": [
+        0.4992897727272727,
+        0.49927536231884057
+      ]
+    },
+    {
+      "path": "images/products/psu-014/01.webp",
+      "product_ids": [
+        "psu-014"
+      ],
+      "size": [
+        711,
+        672
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        54,
+        654,
+        618
+      ],
+      "fill": 0.83966,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-014/02.webp",
+      "product_ids": [
+        "psu-014"
+      ],
+      "size": [
+        834,
+        593
+      ],
+      "alpha": true,
+      "bbox": [
+        67,
+        47,
+        767,
+        545
+      ],
+      "fill": 0.8398,
+      "center": [
+        0.5,
+        0.4991568296795953
+      ]
+    },
+    {
+      "path": "images/products/psu-014/03.webp",
+      "product_ids": [
+        "psu-014"
+      ],
+      "size": [
+        805,
+        670
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        54,
+        740,
+        616
+      ],
+      "fill": 0.83975,
+      "center": [
+        0.4993788819875776,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-014/04.webp",
+      "product_ids": [
+        "psu-014"
+      ],
+      "size": [
+        760,
+        403
+      ],
+      "alpha": true,
+      "bbox": [
+        61,
+        32,
+        699,
+        370
+      ],
+      "fill": 0.83947,
+      "center": [
+        0.5,
+        0.4987593052109181
+      ]
+    },
+    {
+      "path": "images/products/psu-014/05.webp",
+      "product_ids": [
+        "psu-014"
+      ],
+      "size": [
+        762,
+        571
+      ],
+      "alpha": true,
+      "bbox": [
+        61,
+        46,
+        701,
+        525
+      ],
+      "fill": 0.8399,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-015/main.webp",
+      "product_ids": [
+        "psu-015"
+      ],
+      "size": [
+        716,
+        827
+      ],
+      "alpha": true,
+      "bbox": [
+        57,
+        66,
+        658,
+        760
+      ],
+      "fill": 0.83939,
+      "center": [
+        0.4993016759776536,
+        0.49939540507859737
+      ]
+    },
+    {
+      "path": "images/products/psu-015/01.webp",
+      "product_ids": [
+        "psu-015"
+      ],
+      "size": [
+        949,
+        900
+      ],
+      "alpha": true,
+      "bbox": [
+        76,
+        72,
+        873,
+        828
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-015/02.webp",
+      "product_ids": [
+        "psu-015"
+      ],
+      "size": [
+        1042,
+        742
+      ],
+      "alpha": true,
+      "bbox": [
+        83,
+        59,
+        958,
+        682
+      ],
+      "fill": 0.83973,
+      "center": [
+        0.4995201535508637,
+        0.49932614555256066
+      ]
+    },
+    {
+      "path": "images/products/psu-015/03.webp",
+      "product_ids": [
+        "psu-015"
+      ],
+      "size": [
+        1000,
+        834
+      ],
+      "alpha": true,
+      "bbox": [
+        80,
+        67,
+        920,
+        767
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-015/04.webp",
+      "product_ids": [
+        "psu-015"
+      ],
+      "size": [
+        1096,
+        1081
+      ],
+      "alpha": true,
+      "bbox": [
+        88,
+        86,
+        1008,
+        994
+      ],
+      "fill": 0.83996,
+      "center": [
+        0.5,
+        0.49953746530989823
+      ]
+    },
+    {
+      "path": "images/products/psu-015/05.webp",
+      "product_ids": [
+        "psu-015"
+      ],
+      "size": [
+        1120,
+        925
+      ],
+      "alpha": true,
+      "bbox": [
+        90,
+        74,
+        1030,
+        851
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-016/main.webp",
+      "product_ids": [
+        "psu-016"
+      ],
+      "size": [
+        737,
+        725
+      ],
+      "alpha": true,
+      "bbox": [
+        59,
+        58,
+        678,
+        667
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-016/01.webp",
+      "product_ids": [
+        "psu-016"
+      ],
+      "size": [
+        749,
+        708
+      ],
+      "alpha": true,
+      "bbox": [
+        60,
+        57,
+        689,
+        651
+      ],
+      "fill": 0.83979,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-016/02.webp",
+      "product_ids": [
+        "psu-016"
+      ],
+      "size": [
+        856,
+        764
+      ],
+      "alpha": true,
+      "bbox": [
+        68,
+        61,
+        787,
+        702
+      ],
+      "fill": 0.83995,
+      "center": [
+        0.4994158878504673,
+        0.4993455497382199
+      ]
+    },
+    {
+      "path": "images/products/psu-016/03.webp",
+      "product_ids": [
+        "psu-016"
+      ],
+      "size": [
+        380,
+        727
+      ],
+      "alpha": true,
+      "bbox": [
+        30,
+        58,
+        349,
+        668
+      ],
+      "fill": 0.83947,
+      "center": [
+        0.4986842105263158,
+        0.49931224209078406
+      ]
+    },
+    {
+      "path": "images/products/psu-016/04.webp",
+      "product_ids": [
+        "psu-016"
+      ],
+      "size": [
+        722,
+        536
+      ],
+      "alpha": true,
+      "bbox": [
+        58,
+        43,
+        664,
+        493
+      ],
+      "fill": 0.83955,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-017/main.webp",
+      "product_ids": [
+        "psu-017"
+      ],
+      "size": [
+        1191,
+        1061
+      ],
+      "alpha": true,
+      "bbox": [
+        95,
+        85,
+        1095,
+        976
+      ],
+      "fill": 0.83977,
+      "center": [
+        0.4995801847187238,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-017/01.webp",
+      "product_ids": [
+        "psu-017"
+      ],
+      "size": [
+        1191,
+        1172
+      ],
+      "alpha": true,
+      "bbox": [
+        95,
+        94,
+        1095,
+        1078
+      ],
+      "fill": 0.83963,
+      "center": [
+        0.4995801847187238,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/psu-017/02.webp",
+      "product_ids": [
+        "psu-017"
+      ],
+      "size": [
+        1073,
+        1015
+      ],
+      "alpha": true,
+      "bbox": [
+        86,
+        81,
+        987,
+        933
+      ],
+      "fill": 0.8397,
+      "center": [
+        0.5,
+        0.4995073891625616
+      ]
+    },
+    {
+      "path": "images/products/psu-017/03.webp",
+      "product_ids": [
+        "psu-017"
+      ],
+      "size": [
+        566,
+        452
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        36,
+        520,
+        415
+      ],
+      "fill": 0.83922,
+      "center": [
+        0.4991166077738516,
+        0.49889380530973454
+      ]
+    },
+    {
+      "path": "images/products/psu-017/04.webp",
+      "product_ids": [
+        "psu-017"
+      ],
+      "size": [
+        1112,
+        972
+      ],
+      "alpha": true,
+      "bbox": [
+        89,
+        78,
+        1023,
+        894
+      ],
+      "fill": 0.83993,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-001/04.webp",
+      "product_ids": [
+        "cooling-001"
+      ],
+      "size": [
+        702,
+        868
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        69,
+        645,
+        798
+      ],
+      "fill": 0.83986,
+      "center": [
+        0.49928774928774927,
+        0.49942396313364057
+      ]
+    },
+    {
+      "path": "images/products/cooling-001/main.webp",
+      "product_ids": [
+        "cooling-001"
+      ],
+      "size": [
+        777,
+        918
+      ],
+      "alpha": true,
+      "bbox": [
+        62,
+        73,
+        714,
+        844
+      ],
+      "fill": 0.83987,
+      "center": [
+        0.49935649935649934,
+        0.49945533769063183
+      ]
+    },
+    {
+      "path": "images/products/cooling-001/01.webp",
+      "product_ids": [
+        "cooling-001"
+      ],
+      "size": [
+        523,
+        878
+      ],
+      "alpha": true,
+      "bbox": [
+        42,
+        70,
+        481,
+        807
+      ],
+      "fill": 0.83941,
+      "center": [
+        0.5,
+        0.4994305239179954
+      ]
+    },
+    {
+      "path": "images/products/cooling-001/02.webp",
+      "product_ids": [
+        "cooling-001"
+      ],
+      "size": [
+        836,
+        830
+      ],
+      "alpha": true,
+      "bbox": [
+        67,
+        66,
+        769,
+        763
+      ],
+      "fill": 0.83976,
+      "center": [
+        0.5,
+        0.49939759036144576
+      ]
+    },
+    {
+      "path": "images/products/cooling-001/03.webp",
+      "product_ids": [
+        "cooling-001"
+      ],
+      "size": [
+        883,
+        929
+      ],
+      "alpha": true,
+      "bbox": [
+        71,
+        74,
+        812,
+        854
+      ],
+      "fill": 0.83961,
+      "center": [
+        0.5,
+        0.49946178686759957
+      ]
+    },
+    {
+      "path": "images/products/cooling-002/main.webp",
+      "product_ids": [
+        "cooling-002"
+      ],
+      "size": [
+        915,
+        786
+      ],
+      "alpha": true,
+      "bbox": [
+        73,
+        63,
+        841,
+        723
+      ],
+      "fill": 0.83969,
+      "center": [
+        0.4994535519125683,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-002/01.webp",
+      "product_ids": [
+        "cooling-002"
+      ],
+      "size": [
+        939,
+        520
+      ],
+      "alpha": true,
+      "bbox": [
+        75,
+        42,
+        863,
+        478
+      ],
+      "fill": 0.83919,
+      "center": [
+        0.4994675186368477,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-002/02.webp",
+      "product_ids": [
+        "cooling-002"
+      ],
+      "size": [
+        900,
+        555
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        44,
+        828,
+        510
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.4990990990990991
+      ]
+    },
+    {
+      "path": "images/products/cooling-002/03.webp",
+      "product_ids": [
+        "cooling-002"
+      ],
+      "size": [
+        923,
+        762
+      ],
+      "alpha": true,
+      "bbox": [
+        74,
+        61,
+        849,
+        701
+      ],
+      "fill": 0.8399,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-003/main.webp",
+      "product_ids": [
+        "cooling-003"
+      ],
+      "size": [
+        889,
+        611
+      ],
+      "alpha": true,
+      "bbox": [
+        71,
+        49,
+        817,
+        562
+      ],
+      "fill": 0.83961,
+      "center": [
+        0.49943757030371205,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-003/01.webp",
+      "product_ids": [
+        "cooling-003"
+      ],
+      "size": [
+        905,
+        375
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        30,
+        832,
+        345
+      ],
+      "fill": 0.84,
+      "center": [
+        0.4994475138121547,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-003/02.webp",
+      "product_ids": [
+        "cooling-003"
+      ],
+      "size": [
+        862,
+        833
+      ],
+      "alpha": true,
+      "bbox": [
+        69,
+        67,
+        793,
+        766
+      ],
+      "fill": 0.83991,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-003/03.webp",
+      "product_ids": [
+        "cooling-003"
+      ],
+      "size": [
+        903,
+        575
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        46,
+        830,
+        529
+      ],
+      "fill": 0.84,
+      "center": [
+        0.4994462901439646,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-003/04.webp",
+      "product_ids": [
+        "cooling-003"
+      ],
+      "size": [
+        904,
+        520
+      ],
+      "alpha": true,
+      "bbox": [
+        72,
+        42,
+        831,
+        478
+      ],
+      "fill": 0.8396,
+      "center": [
+        0.49944690265486724,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-005/main.webp",
+      "product_ids": [
+        "cooling-005"
+      ],
+      "size": [
+        595,
+        506
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        40,
+        547,
+        465
+      ],
+      "fill": 0.83992,
+      "center": [
+        0.5,
+        0.4990118577075099
+      ]
+    },
+    {
+      "path": "images/products/cooling-005/01.webp",
+      "product_ids": [
+        "cooling-005"
+      ],
+      "size": [
+        500,
+        547
+      ],
+      "alpha": true,
+      "bbox": [
+        40,
+        44,
+        460,
+        503
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-005/02.webp",
+      "product_ids": [
+        "cooling-005"
+      ],
+      "size": [
+        605,
+        553
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        44,
+        556,
+        508
+      ],
+      "fill": 0.83967,
+      "center": [
+        0.4991735537190083,
+        0.49909584086799275
+      ]
+    },
+    {
+      "path": "images/products/cooling-005/03.webp",
+      "product_ids": [
+        "cooling-005"
+      ],
+      "size": [
+        481,
+        615
+      ],
+      "alpha": true,
+      "bbox": [
+        38,
+        49,
+        442,
+        565
+      ],
+      "fill": 0.83992,
+      "center": [
+        0.498960498960499,
+        0.4991869918699187
+      ]
+    },
+    {
+      "path": "images/products/cooling-012/main.webp",
+      "product_ids": [
+        "cooling-012"
+      ],
+      "size": [
+        636,
+        246
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        20,
+        585,
+        226
+      ],
+      "fill": 0.83962,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-012/01.webp",
+      "product_ids": [
+        "cooling-012"
+      ],
+      "size": [
+        355,
+        402
+      ],
+      "alpha": true,
+      "bbox": [
+        28,
+        32,
+        326,
+        369
+      ],
+      "fill": 0.83944,
+      "center": [
+        0.49859154929577465,
+        0.4987562189054726
+      ]
+    },
+    {
+      "path": "images/products/cooling-012/02.webp",
+      "product_ids": [
+        "cooling-012"
+      ],
+      "size": [
+        466,
+        468
+      ],
+      "alpha": true,
+      "bbox": [
+        37,
+        37,
+        428,
+        430
+      ],
+      "fill": 0.83974,
+      "center": [
+        0.4989270386266094,
+        0.49893162393162394
+      ]
+    },
+    {
+      "path": "images/products/cooling-012/03.webp",
+      "product_ids": [
+        "cooling-012"
+      ],
+      "size": [
+        653,
+        273
+      ],
+      "alpha": true,
+      "bbox": [
+        52,
+        22,
+        600,
+        251
+      ],
+      "fill": 0.8392,
+      "center": [
+        0.4992343032159265,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-012/04.webp",
+      "product_ids": [
+        "cooling-012"
+      ],
+      "size": [
+        579,
+        541
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        43,
+        532,
+        497
+      ],
+      "fill": 0.83938,
+      "center": [
+        0.4991364421416235,
+        0.49907578558225507
+      ]
+    },
+    {
+      "path": "images/products/cooling-013/main.webp",
+      "product_ids": [
+        "cooling-013"
+      ],
+      "size": [
+        1065,
+        439
+      ],
+      "alpha": true,
+      "bbox": [
+        85,
+        35,
+        979,
+        403
+      ],
+      "fill": 0.83944,
+      "center": [
+        0.49953051643192486,
+        0.4988610478359909
+      ]
+    },
+    {
+      "path": "images/products/cooling-013/01.webp",
+      "product_ids": [
+        "cooling-013"
+      ],
+      "size": [
+        981,
+        897
+      ],
+      "alpha": true,
+      "bbox": [
+        78,
+        72,
+        902,
+        825
+      ],
+      "fill": 0.83996,
+      "center": [
+        0.49949031600407745,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-013/02.webp",
+      "product_ids": [
+        "cooling-013"
+      ],
+      "size": [
+        1386,
+        577
+      ],
+      "alpha": true,
+      "bbox": [
+        111,
+        46,
+        1275,
+        530
+      ],
+      "fill": 0.83983,
+      "center": [
+        0.5,
+        0.49913344887348354
+      ]
+    },
+    {
+      "path": "images/products/cooling-013/03.webp",
+      "product_ids": [
+        "cooling-013"
+      ],
+      "size": [
+        1070,
+        1072
+      ],
+      "alpha": true,
+      "bbox": [
+        86,
+        86,
+        984,
+        986
+      ],
+      "fill": 0.83955,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-014/main.webp",
+      "product_ids": [
+        "cooling-014"
+      ],
+      "size": [
+        829,
+        350
+      ],
+      "alpha": true,
+      "bbox": [
+        66,
+        28,
+        762,
+        322
+      ],
+      "fill": 0.84,
+      "center": [
+        0.49939686369119424,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-015/main.webp",
+      "product_ids": [
+        "cooling-015"
+      ],
+      "size": [
+        637,
+        314
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        25,
+        586,
+        288
+      ],
+      "fill": 0.83987,
+      "center": [
+        0.5,
+        0.4984076433121019
+      ]
+    },
+    {
+      "path": "images/products/cooling-015/01.webp",
+      "product_ids": [
+        "cooling-015"
+      ],
+      "size": [
+        462,
+        379
+      ],
+      "alpha": true,
+      "bbox": [
+        37,
+        30,
+        425,
+        348
+      ],
+      "fill": 0.83983,
+      "center": [
+        0.5,
+        0.49868073878627966
+      ]
+    },
+    {
+      "path": "images/products/cooling-015/02.webp",
+      "product_ids": [
+        "cooling-015"
+      ],
+      "size": [
+        466,
+        468
+      ],
+      "alpha": true,
+      "bbox": [
+        37,
+        37,
+        428,
+        430
+      ],
+      "fill": 0.83974,
+      "center": [
+        0.4989270386266094,
+        0.49893162393162394
+      ]
+    },
+    {
+      "path": "images/products/cooling-015/03.webp",
+      "product_ids": [
+        "cooling-015"
+      ],
+      "size": [
+        475,
+        245
+      ],
+      "alpha": true,
+      "bbox": [
+        38,
+        20,
+        437,
+        225
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-015/04.webp",
+      "product_ids": [
+        "cooling-015"
+      ],
+      "size": [
+        561,
+        554
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        44,
+        516,
+        509
+      ],
+      "fill": 0.83957,
+      "center": [
+        0.5,
+        0.4990974729241877
+      ]
+    },
+    {
+      "path": "images/products/cooling-016/main.webp",
+      "product_ids": [
+        "cooling-016"
+      ],
+      "size": [
+        702,
+        373
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        30,
+        645,
+        343
+      ],
+      "fill": 0.83914,
+      "center": [
+        0.49928774928774927,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-016/01.webp",
+      "product_ids": [
+        "cooling-016"
+      ],
+      "size": [
+        566,
+        509
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        41,
+        520,
+        468
+      ],
+      "fill": 0.83922,
+      "center": [
+        0.4991166077738516,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-016/02.webp",
+      "product_ids": [
+        "cooling-016"
+      ],
+      "size": [
+        667,
+        354
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        28,
+        613,
+        325
+      ],
+      "fill": 0.83958,
+      "center": [
+        0.4992503748125937,
+        0.4985875706214689
+      ]
+    },
+    {
+      "path": "images/products/cooling-016/03.webp",
+      "product_ids": [
+        "cooling-016"
+      ],
+      "size": [
+        696,
+        274
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        22,
+        640,
+        252
+      ],
+      "fill": 0.83942,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-016/04.webp",
+      "product_ids": [
+        "cooling-016"
+      ],
+      "size": [
+        697,
+        443
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        35,
+        641,
+        407
+      ],
+      "fill": 0.83973,
+      "center": [
+        0.5,
+        0.49887133182844245
+      ]
+    },
+    {
+      "path": "images/products/cooling-017/main.webp",
+      "product_ids": [
+        "cooling-017"
+      ],
+      "size": [
+        698,
+        393
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        31,
+        642,
+        361
+      ],
+      "fill": 0.83969,
+      "center": [
+        0.5,
+        0.49872773536895676
+      ]
+    },
+    {
+      "path": "images/products/cooling-017/01.webp",
+      "product_ids": [
+        "cooling-017"
+      ],
+      "size": [
+        590,
+        424
+      ],
+      "alpha": true,
+      "bbox": [
+        47,
+        34,
+        542,
+        390
+      ],
+      "fill": 0.83962,
+      "center": [
+        0.49915254237288137,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-017/02.webp",
+      "product_ids": [
+        "cooling-017"
+      ],
+      "size": [
+        602,
+        436
+      ],
+      "alpha": true,
+      "bbox": [
+        48,
+        35,
+        553,
+        401
+      ],
+      "fill": 0.83945,
+      "center": [
+        0.49916943521594687,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-017/03.webp",
+      "product_ids": [
+        "cooling-017"
+      ],
+      "size": [
+        661,
+        384
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        31,
+        608,
+        353
+      ],
+      "fill": 0.83964,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-017/04.webp",
+      "product_ids": [
+        "cooling-017"
+      ],
+      "size": [
+        634,
+        305
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        24,
+        583,
+        280
+      ],
+      "fill": 0.83934,
+      "center": [
+        0.5,
+        0.49836065573770494
+      ]
+    },
+    {
+      "path": "images/products/cooling-018/main.webp",
+      "product_ids": [
+        "cooling-018"
+      ],
+      "size": [
+        504,
+        505
+      ],
+      "alpha": true,
+      "bbox": [
+        40,
+        40,
+        463,
+        464
+      ],
+      "fill": 0.8396,
+      "center": [
+        0.4990079365079365,
+        0.499009900990099
+      ]
+    },
+    {
+      "path": "images/products/cooling-018/01.webp",
+      "product_ids": [
+        "cooling-018"
+      ],
+      "size": [
+        579,
+        499
+      ],
+      "alpha": true,
+      "bbox": [
+        46,
+        40,
+        532,
+        459
+      ],
+      "fill": 0.83968,
+      "center": [
+        0.4991364421416235,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-019/main.webp",
+      "product_ids": [
+        "cooling-019"
+      ],
+      "size": [
+        637,
+        314
+      ],
+      "alpha": true,
+      "bbox": [
+        51,
+        25,
+        586,
+        288
+      ],
+      "fill": 0.83987,
+      "center": [
+        0.5,
+        0.4984076433121019
+      ]
+    },
+    {
+      "path": "images/products/cooling-019/01.webp",
+      "product_ids": [
+        "cooling-019"
+      ],
+      "size": [
+        462,
+        379
+      ],
+      "alpha": true,
+      "bbox": [
+        37,
+        30,
+        425,
+        348
+      ],
+      "fill": 0.83983,
+      "center": [
+        0.5,
+        0.49868073878627966
+      ]
+    },
+    {
+      "path": "images/products/cooling-019/02.webp",
+      "product_ids": [
+        "cooling-019"
+      ],
+      "size": [
+        466,
+        468
+      ],
+      "alpha": true,
+      "bbox": [
+        37,
+        37,
+        428,
+        430
+      ],
+      "fill": 0.83974,
+      "center": [
+        0.4989270386266094,
+        0.49893162393162394
+      ]
+    },
+    {
+      "path": "images/products/cooling-019/03.webp",
+      "product_ids": [
+        "cooling-019"
+      ],
+      "size": [
+        475,
+        245
+      ],
+      "alpha": true,
+      "bbox": [
+        38,
+        20,
+        437,
+        225
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-019/04.webp",
+      "product_ids": [
+        "cooling-019"
+      ],
+      "size": [
+        561,
+        554
+      ],
+      "alpha": true,
+      "bbox": [
+        45,
+        44,
+        516,
+        509
+      ],
+      "fill": 0.83957,
+      "center": [
+        0.5,
+        0.4990974729241877
+      ]
+    },
+    {
+      "path": "images/products/cooling-020/main.webp",
+      "product_ids": [
+        "cooling-020"
+      ],
+      "size": [
+        731,
+        300
+      ],
+      "alpha": true,
+      "bbox": [
+        58,
+        24,
+        672,
+        276
+      ],
+      "fill": 0.84,
+      "center": [
+        0.4993160054719562,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-021/main.webp",
+      "product_ids": [
+        "cooling-021"
+      ],
+      "size": [
+        692,
+        356
+      ],
+      "alpha": true,
+      "bbox": [
+        55,
+        28,
+        636,
+        327
+      ],
+      "fill": 0.83989,
+      "center": [
+        0.49927745664739887,
+        0.49859550561797755
+      ]
+    },
+    {
+      "path": "images/products/cooling-021/01.webp",
+      "product_ids": [
+        "cooling-021"
+      ],
+      "size": [
+        514,
+        524
+      ],
+      "alpha": true,
+      "bbox": [
+        41,
+        42,
+        472,
+        482
+      ],
+      "fill": 0.83969,
+      "center": [
+        0.4990272373540856,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cooling-021/02.webp",
+      "product_ids": [
+        "cooling-021"
+      ],
+      "size": [
+        627,
+        493
+      ],
+      "alpha": true,
+      "bbox": [
+        50,
+        39,
+        576,
+        453
+      ],
+      "fill": 0.83976,
+      "center": [
+        0.49920255183413076,
+        0.49898580121703856
+      ]
+    },
+    {
+      "path": "images/products/cooling-021/03.webp",
+      "product_ids": [
+        "cooling-021"
+      ],
+      "size": [
+        706,
+        314
+      ],
+      "alpha": true,
+      "bbox": [
+        56,
+        25,
+        649,
+        288
+      ],
+      "fill": 0.83994,
+      "center": [
+        0.4992917847025496,
+        0.4984076433121019
+      ]
+    },
+    {
+      "path": "images/products/cooling-021/04.webp",
+      "product_ids": [
+        "cooling-021"
+      ],
+      "size": [
+        308,
+        471
+      ],
+      "alpha": true,
+      "bbox": [
+        25,
+        38,
+        283,
+        433
+      ],
+      "fill": 0.83864,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ssd-23/main.webp",
+      "product_ids": [
+        "ssd-23"
+      ],
+      "size": [
+        1048,
+        299
+      ],
+      "alpha": true,
+      "bbox": [
+        73,
+        21,
+        974,
+        278
+      ],
+      "fill": 0.85973,
+      "center": [
+        0.49952290076335876,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/gpu-10/main.webp",
+      "product_ids": [
+        "gpu-10"
+      ],
+      "size": [
+        612,
+        475
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        38,
+        563,
+        437
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/gpu-10/02.webp",
+      "product_ids": [
+        "gpu-10"
+      ],
+      "size": [
+        611,
+        475
+      ],
+      "alpha": true,
+      "bbox": [
+        49,
+        38,
+        562,
+        437
+      ],
+      "fill": 0.84,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/gpu-10/03.webp",
+      "product_ids": [
+        "gpu-10"
+      ],
+      "size": [
+        622,
+        272
+      ],
+      "alpha": true,
+      "bbox": [
+        50,
+        22,
+        572,
+        250
+      ],
+      "fill": 0.83923,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/gpu-11/main.webp",
+      "product_ids": [
+        "gpu-11"
+      ],
+      "size": [
+        978,
+        656
+      ],
+      "alpha": true,
+      "bbox": [
+        78,
+        52,
+        899,
+        603
+      ],
+      "fill": 0.83994,
+      "center": [
+        0.4994887525562372,
+        0.4992378048780488
+      ]
+    },
+    {
+      "path": "images/products/cooling-22/main.webp",
+      "product_ids": [
+        "cooling-22"
+      ],
+      "size": [
+        862,
+        931
+      ],
+      "alpha": true,
+      "bbox": [
+        69,
+        74,
+        793,
+        856
+      ],
+      "fill": 0.83996,
+      "center": [
+        0.5,
+        0.49946294307196565
+      ]
+    },
+    {
+      "path": "images/products/mb-17/main.webp",
+      "product_ids": [
+        "mb-17"
+      ],
+      "size": [
+        861,
+        1104
+      ],
+      "alpha": true,
+      "bbox": [
+        77,
+        99,
+        783,
+        1004
+      ],
+      "fill": 0.81998,
+      "center": [
+        0.4994192799070848,
+        0.4995471014492754
+      ]
+    },
+    {
+      "path": "images/products/mb-18/main.webp",
+      "product_ids": [
+        "mb-18"
+      ],
+      "size": [
+        585,
+        785
+      ],
+      "alpha": true,
+      "bbox": [
+        53,
+        71,
+        532,
+        714
+      ],
+      "fill": 0.81911,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/mb-19/main.webp",
+      "product_ids": [
+        "mb-19"
+      ],
+      "size": [
+        792,
+        1096
+      ],
+      "alpha": true,
+      "bbox": [
+        71,
+        99,
+        720,
+        997
+      ],
+      "fill": 0.81944,
+      "center": [
+        0.49936868686868685,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-13/main.webp",
+      "product_ids": [
+        "ram-13"
+      ],
+      "size": [
+        1050,
+        541
+      ],
+      "alpha": true,
+      "bbox": [
+        73,
+        38,
+        976,
+        503
+      ],
+      "fill": 0.86,
+      "center": [
+        0.49952380952380954,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-14/main.webp",
+      "product_ids": [
+        "ram-14"
+      ],
+      "size": [
+        927,
+        250
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        17,
+        862,
+        232
+      ],
+      "fill": 0.86,
+      "center": [
+        0.5,
+        0.498
+      ]
+    },
+    {
+      "path": "images/products/ram-14/02.webp",
+      "product_ids": [
+        "ram-14"
+      ],
+      "size": [
+        916,
+        496
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        35,
+        851,
+        461
+      ],
+      "fill": 0.85917,
+      "center": [
+        0.49945414847161573,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-15/main.webp",
+      "product_ids": [
+        "ram-15"
+      ],
+      "size": [
+        935,
+        223
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        16,
+        869,
+        207
+      ],
+      "fill": 0.85989,
+      "center": [
+        0.4994652406417112,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-15/02.webp",
+      "product_ids": [
+        "ram-15"
+      ],
+      "size": [
+        913,
+        347
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        24,
+        849,
+        322
+      ],
+      "fill": 0.8598,
+      "center": [
+        0.5,
+        0.49855907780979825
+      ]
+    },
+    {
+      "path": "images/products/ram-16/main.webp",
+      "product_ids": [
+        "ram-16"
+      ],
+      "size": [
+        935,
+        223
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        16,
+        869,
+        207
+      ],
+      "fill": 0.85989,
+      "center": [
+        0.4994652406417112,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/ram-16/02.webp",
+      "product_ids": [
+        "ram-16"
+      ],
+      "size": [
+        919,
+        476
+      ],
+      "alpha": true,
+      "bbox": [
+        64,
+        33,
+        854,
+        442
+      ],
+      "fill": 0.85963,
+      "center": [
+        0.499455930359086,
+        0.4989495798319328
+      ]
+    },
+    {
+      "path": "images/products/ram-17/main.webp",
+      "product_ids": [
+        "ram-17"
+      ],
+      "size": [
+        935,
+        405
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        28,
+        869,
+        376
+      ],
+      "fill": 0.85989,
+      "center": [
+        0.4994652406417112,
+        0.49876543209876545
+      ]
+    },
+    {
+      "path": "images/products/ram-18/main.webp",
+      "product_ids": [
+        "ram-18"
+      ],
+      "size": [
+        934,
+        223
+      ],
+      "alpha": true,
+      "bbox": [
+        65,
+        16,
+        868,
+        207
+      ],
+      "fill": 0.85974,
+      "center": [
+        0.4994646680942184,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-18/main.webp",
+      "product_ids": [
+        "cpu-18"
+      ],
+      "size": [
+        849,
+        1020
+      ],
+      "alpha": true,
+      "bbox": [
+        68,
+        82,
+        781,
+        938
+      ],
+      "fill": 0.83981,
+      "center": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "path": "images/products/cpu-20/main.webp",
+      "product_ids": [
+        "cpu-20"
+      ],
+      "size": [
+        759,
+        890
+      ],
+      "alpha": true,
+      "bbox": [
+        61,
+        71,
+        698,
+        818
+      ],
+      "fill": 0.83933,
+      "center": [
+        0.5,
+        0.499438202247191
+      ]
+    }
+  ],
+  "per_category": {
+    "Процессоры": {
+      "products": 20,
+      "with_photos": 18,
+      "without_photos": [
+        "cpu-005",
+        "cpu-19"
+      ],
+      "photo_refs": 18,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 18,
+      "target_fill": 0.84
+    },
+    "Видеокарты": {
+      "products": 12,
+      "with_photos": 10,
+      "without_photos": [
+        "gpu-9",
+        "gpu-12"
+      ],
+      "photo_refs": 12,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 12,
+      "target_fill": 0.84
+    },
+    "Материнские платы": {
+      "products": 19,
+      "with_photos": 19,
+      "without_photos": [],
+      "photo_refs": 26,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 26,
+      "target_fill": 0.82
+    },
+    "Оперативная память": {
+      "products": 18,
+      "with_photos": 17,
+      "without_photos": [
+        "ram-12"
+      ],
+      "photo_refs": 28,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 28,
+      "target_fill": 0.86
+    },
+    "SSD": {
+      "products": 23,
+      "with_photos": 18,
+      "without_photos": [
+        "ssd-001",
+        "ssd-008",
+        "ssd-017",
+        "ssd-020",
+        "ssd-022"
+      ],
+      "photo_refs": 29,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 29,
+      "target_fill": 0.86
+    },
+    "HDD": {
+      "products": 8,
+      "with_photos": 7,
+      "without_photos": [
+        "hdd-008"
+      ],
+      "photo_refs": 7,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 7,
+      "target_fill": 0.84
+    },
+    "Блоки питания": {
+      "products": 17,
+      "with_photos": 13,
+      "without_photos": [
+        "psu-007",
+        "psu-009",
+        "psu-010",
+        "psu-012"
+      ],
+      "photo_refs": 52,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 52,
+      "target_fill": 0.84
+    },
+    "Корпуса": {
+      "products": 19,
+      "with_photos": 14,
+      "without_photos": [
+        "cases-001",
+        "cases-007",
+        "cases-008",
+        "cases-18",
+        "cases-19"
+      ],
+      "photo_refs": 73,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 73,
+      "target_fill": 0.82
+    },
+    "Охлаждение": {
+      "products": 23,
+      "with_photos": 15,
+      "without_photos": [
+        "cooling-004",
+        "cooling-006",
+        "cooling-007",
+        "cooling-008",
+        "cooling-009",
+        "cooling-010",
+        "cooling-011",
+        "cooling-23"
+      ],
+      "photo_refs": 57,
+      "adjusted_products": 0,
+      "adjusted_refs": 0,
+      "already_standard_refs": 57,
+      "target_fill": 0.84
+    }
+  },
+  "browser_after": {
+    "checks": 45,
+    "failures": [],
+    "category_pages": [
+      {
+        "category": "Процессоры",
+        "expected": 20,
+        "rendered": 20,
+        "missing": []
+      },
+      {
+        "category": "Видеокарты",
+        "expected": 12,
+        "rendered": 12,
+        "missing": []
+      },
+      {
+        "category": "Материнские платы",
+        "expected": 19,
+        "rendered": 19,
+        "missing": []
+      },
+      {
+        "category": "Оперативная память",
+        "expected": 18,
+        "rendered": 18,
+        "missing": []
+      },
+      {
+        "category": "SSD",
+        "expected": 23,
+        "rendered": 23,
+        "missing": []
+      },
+      {
+        "category": "HDD",
+        "expected": 8,
+        "rendered": 8,
+        "missing": []
+      },
+      {
+        "category": "Блоки питания",
+        "expected": 17,
+        "rendered": 17,
+        "missing": []
+      },
+      {
+        "category": "Корпуса",
+        "expected": 19,
+        "rendered": 19,
+        "missing": []
+      },
+      {
+        "category": "Охлаждение",
+        "expected": 23,
+        "rendered": 23,
+        "missing": []
+      }
+    ],
+    "detail_pages": [
+      {
+        "category": "Процессоры",
+        "product_id": "cpu-001",
+        "image_count": 1
+      },
+      {
+        "category": "Видеокарты",
+        "product_id": "gpu-10",
+        "image_count": 3
+      },
+      {
+        "category": "Материнские платы",
+        "product_id": "mb-001",
+        "image_count": 4
+      },
+      {
+        "category": "Оперативная память",
+        "product_id": "ram-005",
+        "image_count": 4
+      },
+      {
+        "category": "SSD",
+        "product_id": "ssd-004",
+        "image_count": 4
+      },
+      {
+        "category": "HDD",
+        "product_id": "hdd-001",
+        "image_count": 1
+      },
+      {
+        "category": "Блоки питания",
+        "product_id": "psu-014",
+        "image_count": 6
+      },
+      {
+        "category": "Корпуса",
+        "product_id": "cases-011",
+        "image_count": 9
+      },
+      {
+        "category": "Охлаждение",
+        "product_id": "cooling-001",
+        "image_count": 5
+      }
+    ]
+  },
+  "batch_commits": [
+    {
+      "batch": 1,
+      "product_count": 12,
+      "products": [
+        "gpu-001",
+        "gpu-002",
+        "gpu-003",
+        "gpu-004",
+        "gpu-005",
+        "gpu-006",
+        "gpu-007",
+        "gpu-008",
+        "cpu-001",
+        "cpu-002",
+        "cpu-003",
+        "cpu-004"
+      ],
+      "photo_refs": 12,
+      "adjusted_refs": 0,
+      "already_standard_refs": 12,
+      "issues": [],
+      "commit": "dbc2dcc9f3989ce0f9cf6550862940193198be60"
+    },
+    {
+      "batch": 2,
+      "product_count": 12,
+      "products": [
+        "cpu-005",
+        "cpu-006",
+        "cpu-007",
+        "cpu-008",
+        "cpu-009",
+        "cpu-010",
+        "cpu-011",
+        "cpu-012",
+        "cpu-013",
+        "cpu-014",
+        "cpu-015",
+        "cpu-016"
+      ],
+      "photo_refs": 11,
+      "adjusted_refs": 0,
+      "already_standard_refs": 11,
+      "issues": [],
+      "commit": "17c3d081a7c3529da3063e8e12b648200c810749"
+    },
+    {
+      "batch": 3,
+      "product_count": 12,
+      "products": [
+        "cpu-017",
+        "ssd-001",
+        "ssd-002",
+        "ssd-003",
+        "ssd-004",
+        "ssd-005",
+        "ssd-006",
+        "ssd-007",
+        "ssd-008",
+        "ssd-009",
+        "ssd-010",
+        "ssd-011"
+      ],
+      "photo_refs": 17,
+      "adjusted_refs": 0,
+      "already_standard_refs": 17,
+      "issues": [],
+      "commit": "c031527ef76b5971a44537cc49d4ec5da5714a03"
+    },
+    {
+      "batch": 4,
+      "product_count": 12,
+      "products": [
+        "ssd-012",
+        "ssd-013",
+        "ssd-014",
+        "ssd-015",
+        "ssd-016",
+        "ssd-017",
+        "ssd-018",
+        "ssd-019",
+        "ssd-020",
+        "ssd-021",
+        "ssd-022",
+        "mb-001"
+      ],
+      "photo_refs": 16,
+      "adjusted_refs": 0,
+      "already_standard_refs": 16,
+      "issues": [],
+      "commit": "1bb2700f2f6eb2af71b25efc310bfb0e4def865b"
+    },
+    {
+      "batch": 5,
+      "product_count": 12,
+      "products": [
+        "mb-002",
+        "mb-003",
+        "mb-004",
+        "mb-005",
+        "mb-006",
+        "mb-007",
+        "mb-008",
+        "mb-009",
+        "mb-010",
+        "mb-011",
+        "mb-012",
+        "mb-013"
+      ],
+      "photo_refs": 13,
+      "adjusted_refs": 0,
+      "already_standard_refs": 13,
+      "issues": [],
+      "commit": "6e25b8e4446df63d7ba3beca1b3bbf80e4f21a49"
+    },
+    {
+      "batch": 6,
+      "product_count": 12,
+      "products": [
+        "mb-014",
+        "mb-015",
+        "mb-016",
+        "ram-001",
+        "ram-002",
+        "ram-003",
+        "ram-004",
+        "ram-005",
+        "ram-006",
+        "ram-007",
+        "ram-008",
+        "ram-009"
+      ],
+      "photo_refs": 20,
+      "adjusted_refs": 0,
+      "already_standard_refs": 20,
+      "issues": [],
+      "commit": "5e7025ed7e73fe4aca2012831a3847b04d616b16"
+    },
+    {
+      "batch": 7,
+      "product_count": 12,
+      "products": [
+        "ram-010",
+        "ram-011",
+        "hdd-001",
+        "hdd-002",
+        "hdd-003",
+        "hdd-004",
+        "hdd-005",
+        "hdd-006",
+        "hdd-007",
+        "hdd-008",
+        "cases-001",
+        "cases-002"
+      ],
+      "photo_refs": 13,
+      "adjusted_refs": 0,
+      "already_standard_refs": 13,
+      "issues": [],
+      "commit": "7c478a67e5be127ffa7f84784975a8bec390590f"
+    },
+    {
+      "batch": 8,
+      "product_count": 12,
+      "products": [
+        "cases-003",
+        "cases-004",
+        "cases-005",
+        "cases-006",
+        "cases-007",
+        "cases-008",
+        "cases-009",
+        "cases-010",
+        "cases-011",
+        "cases-012",
+        "cases-013",
+        "cases-014"
+      ],
+      "photo_refs": 52,
+      "adjusted_refs": 0,
+      "already_standard_refs": 52,
+      "issues": [],
+      "commit": "e3b2d959b281b5e19ae235d1fa2f4823cb644ac8"
+    },
+    {
+      "batch": 9,
+      "product_count": 12,
+      "products": [
+        "cases-015",
+        "cases-016",
+        "cases-017",
+        "psu-001",
+        "psu-002",
+        "psu-003",
+        "psu-004",
+        "psu-005",
+        "psu-006",
+        "psu-007",
+        "psu-008",
+        "psu-009"
+      ],
+      "photo_refs": 44,
+      "adjusted_refs": 0,
+      "already_standard_refs": 44,
+      "issues": [],
+      "commit": "239a6dc21b8aeeeca15fe7ee6f681e3649f68c02"
+    },
+    {
+      "batch": 10,
+      "product_count": 12,
+      "products": [
+        "psu-010",
+        "psu-011",
+        "psu-012",
+        "psu-013",
+        "psu-014",
+        "psu-015",
+        "psu-016",
+        "psu-017",
+        "cooling-001",
+        "cooling-002",
+        "cooling-003",
+        "cooling-004"
+      ],
+      "photo_refs": 42,
+      "adjusted_refs": 0,
+      "already_standard_refs": 42,
+      "issues": [],
+      "commit": "8530df793b82bacf49d817a2614e2e07650c4ae2"
+    },
+    {
+      "batch": 11,
+      "product_count": 12,
+      "products": [
+        "cooling-005",
+        "cooling-006",
+        "cooling-007",
+        "cooling-008",
+        "cooling-009",
+        "cooling-010",
+        "cooling-011",
+        "cooling-012",
+        "cooling-013",
+        "cooling-014",
+        "cooling-015",
+        "cooling-016"
+      ],
+      "photo_refs": 24,
+      "adjusted_refs": 0,
+      "already_standard_refs": 24,
+      "issues": [],
+      "commit": "de9ec2307a74fda51d6fae3770ff28cb2ef23e49"
+    },
+    {
+      "batch": 12,
+      "product_count": 12,
+      "products": [
+        "cooling-017",
+        "cooling-018",
+        "cooling-019",
+        "cooling-020",
+        "cooling-021",
+        "ssd-23",
+        "gpu-9",
+        "gpu-10",
+        "gpu-11",
+        "gpu-12",
+        "cooling-22",
+        "cooling-23"
+      ],
+      "photo_refs": 24,
+      "adjusted_refs": 0,
+      "already_standard_refs": 24,
+      "issues": [],
+      "commit": "b726b2610b316689522a0d0a2a3d6da75a5d4375"
+    },
+    {
+      "batch": 13,
+      "product_count": 15,
+      "products": [
+        "cases-18",
+        "cases-19",
+        "mb-17",
+        "mb-18",
+        "mb-19",
+        "ram-12",
+        "ram-13",
+        "ram-14",
+        "ram-15",
+        "ram-16",
+        "ram-17",
+        "ram-18",
+        "cpu-18",
+        "cpu-19",
+        "cpu-20"
+      ],
+      "photo_refs": 14,
+      "adjusted_refs": 0,
+      "already_standard_refs": 14,
+      "issues": [],
+      "commit": "fba3576a9eddd91abc8e10b3bd79567ac6d9f519"
+    }
+  ],
+  "checkpoint_commit": "2ddc7ba5d7999c99c8a27de04f435e3e0ba94415",
+  "image_operations": {
+    "lossless": true,
+    "pixels_resampled": false,
+    "details_cropped": false,
+    "target_fill_percent": {
+      "min": 82,
+      "max": 86
+    },
+    "transparent_canvas": true
+  }
+}

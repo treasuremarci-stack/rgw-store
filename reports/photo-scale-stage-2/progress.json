@@ -205,6 +205,29 @@
       "photo_refs": 44,
       "adjusted_refs": 0,
       "already_standard_refs": 44,
+      "issues": [],
+      "commit": "239a6dc21b8aeeeca15fe7ee6f681e3649f68c02"
+    },
+    {
+      "batch": 10,
+      "product_count": 12,
+      "products": [
+        "psu-010",
+        "psu-011",
+        "psu-012",
+        "psu-013",
+        "psu-014",
+        "psu-015",
+        "psu-016",
+        "psu-017",
+        "cooling-001",
+        "cooling-002",
+        "cooling-003",
+        "cooling-004"
+      ],
+      "photo_refs": 42,
+      "adjusted_refs": 0,
+      "already_standard_refs": 42,
       "issues": []
     }
   ]

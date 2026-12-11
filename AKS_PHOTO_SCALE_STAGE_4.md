@@ -26,7 +26,8 @@
 | 14 | 10 | 6 | 8 |
 | 15 | 10 | 6 | 10 |
 | 16 | 10 | 1 | 1 |
-| **Всего** | **160** | **77** | **103** |
+| 17 | 10 | 0 | 0 |
+| **Всего** | **170** | **77** | **103** |
 
 В первой партии скорректированы фотографии `routers-40`, `routers-12`, `ups-4`, `ups-13`, `wifi-11`, `switches-1`, `switches-26`, `switches-37` и `access-10`. Для `switches-26` и `switches-37` обработаны также дополнительные кадры галерей. `wifi-12` проверен и оставлен без изменений: устройство доходит до края исходного кадра, поэтому увеличение могло бы его обрезать.
 
@@ -60,6 +61,8 @@
 
 В шестнадцатой партии проверены `ups-16`, `ups-17`, `access-12`, `access-13`, `network_accessories-8`, `network_accessories-9`, `cards-3`, `cards-4`, `cards-5` и `routers-26`, включая три дополнительных кадра. Большинство основных и дополнительных фото уже находилось в диапазоне заполнения около 80–90%. В дополнительном виде `routers-26/02` сам белый роутер занимал слишком малую часть кадра; его содержимое увеличено до примерно 80% ширины и центрировано, с сохранением полей. В партии исправлен один товар и один файл.
 
+В семнадцатой партии проверены роутеры `routers-27`, `routers-30`, `routers-34`, `routers-35`, `routers-36`, `routers-37`, `routers-38`, `routers-42`, `routers-43` и `routers-44`. Антенны и корпуса занимают примерно 82–89% длинной стороны, с отступами от краёв. Изменения масштаба не потребовались.
+
 Изменения увеличивают и центрируют видимый предмет, сохраняя пропорции. Все скорректированные кадры сохранены в WebP; исходный тип фона сохранён, фон не удалялся и не добавлялся. Проверка геометрии показала заполнение около 85% по длинной стороне. `products.json`, CSS, JS, карточки, цены, остатки, характеристики и идентификаторы не менялись.
 
 ## Визуальные материалы
@@ -82,6 +85,7 @@
 - Сравнение четырнадцатой партии и галерейных кадров: `reports/photo-scale-stage-4/before/batch-14.jpg`, `reports/photo-scale-stage-4/after/batch-14.jpg`, `reports/photo-scale-stage-4/before/batch-14-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-14-gallery.jpg`.
 - Сравнение пятнадцатой партии и галерейных кадров: `reports/photo-scale-stage-4/before/batch-15.jpg`, `reports/photo-scale-stage-4/after/batch-15.jpg`, `reports/photo-scale-stage-4/before/batch-15-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-15-gallery.jpg`.
 - Сравнение шестнадцатой партии и галереи: `reports/photo-scale-stage-4/before/batch-16.jpg`, `reports/photo-scale-stage-4/after/batch-16.jpg`, `reports/photo-scale-stage-4/before/batch-16-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-16-gallery.jpg`.
+- Сравнение семнадцатой партии: `reports/photo-scale-stage-4/before/batch-17.jpg` и `reports/photo-scale-stage-4/after/batch-17.jpg`.
 - Это контактные листы исходников и результатов, а не снимки страницы сайта.
 
 ## Незавершённые проверки

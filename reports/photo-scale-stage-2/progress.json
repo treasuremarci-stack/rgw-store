@@ -300,7 +300,8 @@
       "photo_refs": 14,
       "adjusted_refs": 0,
       "already_standard_refs": 14,
-      "issues": []
+      "issues": [],
+      "commit": "fba3576a9eddd91abc8e10b3bd79567ac6d9f519"
     }
   ]
 }

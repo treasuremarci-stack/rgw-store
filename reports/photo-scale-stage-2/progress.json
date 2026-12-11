@@ -1,0 +1,27 @@
+{
+  "target_products": 159,
+  "completed_batches": [
+    {
+      "batch": 1,
+      "product_count": 12,
+      "products": [
+        "gpu-001",
+        "gpu-002",
+        "gpu-003",
+        "gpu-004",
+        "gpu-005",
+        "gpu-006",
+        "gpu-007",
+        "gpu-008",
+        "cpu-001",
+        "cpu-002",
+        "cpu-003",
+        "cpu-004"
+      ],
+      "photo_refs": 12,
+      "adjusted_refs": 9,
+      "already_standard_refs": 3,
+      "issues": []
+    }
+  ]
+}

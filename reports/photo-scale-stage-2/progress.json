@@ -182,6 +182,29 @@
       "photo_refs": 52,
       "adjusted_refs": 51,
       "already_standard_refs": 1,
+      "issues": [],
+      "commit": "aa6ba77f4d3fb55b1dedb51e5c8bdad8dacecf6d"
+    },
+    {
+      "batch": 9,
+      "product_count": 12,
+      "products": [
+        "cases-015",
+        "cases-016",
+        "cases-017",
+        "psu-001",
+        "psu-002",
+        "psu-003",
+        "psu-004",
+        "psu-005",
+        "psu-006",
+        "psu-007",
+        "psu-008",
+        "psu-009"
+      ],
+      "photo_refs": 44,
+      "adjusted_refs": 44,
+      "already_standard_refs": 0,
       "issues": []
     }
   ]

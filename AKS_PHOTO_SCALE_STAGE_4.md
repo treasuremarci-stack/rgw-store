@@ -92,10 +92,92 @@
 - Сравнение восемнадцатой партии и кадров галереи: `reports/photo-scale-stage-4/before/batch-18.jpg`, `reports/photo-scale-stage-4/after/batch-18.jpg`, `reports/photo-scale-stage-4/before/batch-18-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-18-gallery.jpg`.
 - Это контактные листы исходников и результатов, а не снимки страницы сайта.
 
-## Незавершённые проверки
+## Итоговый аудит каталога
 
-Browser runtime недоступен: CUA сообщил, что браузерная среда отсутствует; системный Chromium не запускается, так как отсутствует `/usr/lib/chromium/chromium`. Поэтому проверка непосредственно на сайте — desktop/mobile, индивидуальные карточки и интерактивная галерея — ещё не выполнена. Не следует считать этап завершённым до этой проверки и визуального аудита оставшихся товаров с фотографиями.
+- Проверено **232 товара** в 19 назначенных категориях: 180 карточек с фотографиями и 52 карточки без основного фото и галереи.
+- Проверено **418 ссылок на изображения**, **237 уникальных файлов**. Все файлы существуют и декодируются как WebP; битых путей и повреждённых файлов — **0**.
+- В 18 партиях проверены все 180 карточек с фотографиями и их доступные галерейные кадры. Исправлено **77 товаров** и **103 файла изображений**.
+- Шесть кадров галерей `bridges-4` и `bridges-5` имеют только 96×96 пикселей; они оставлены без увеличения, чтобы не сделать детали ещё более размытыми.
+- `products.json` не изменялся. Изображения, на которые ссылаются товары вне зоны этапа, не менялись. Цены, остатки, характеристики, ID, SKU, коды 1С, CSS и JS не затрагивались.
 
-## Следующие шаги
+### Товары без фотографий
 
-Продолжить аудит оставшихся карточек с фотографиями, сохранять коммит после каждой партии из 10 товаров, затем выполнить браузерные проверки и дополнить отчёт итоговыми количествами. После завершения этапа обновить `PROJECT_STATUS.md` и отправить рабочую ветку; изменения с `main` не объединять.
+У этих карточек не задано ни основное фото, ни кадры галереи; масштабировать нечего. Список нужен для отдельного этапа добавления фотографий.
+
+### UPS (1)
+- `ups-1` — APC Easy UPS RAIL KIT. 700mm for SRV1. SRV2. SRV3kVA
+
+### Батареи для UPS (3)
+- `batteries-1` — Батарейка MERCURY SEALED LEADED BATTERY 8.2AH/12V
+- `batteries-2` — Батарейка 12 В 5 Ампер
+- `batteries-3` — Батарейка MERCURY SEALED LEADED BATTERY 9AH/12V
+
+### Инверторы (2)
+- `inverters-1` — Инвертор Mercury Inverter 1200 with LCD PANE
+- `inverters-2` — Инвертор Mercury MC-33024E Radiant Inverter 3kva/24V
+
+### Коннекторы и розетки (8)
+- `connectors-1` — Зажим RJ45 HT 546 Зард
+- `connectors-2` — Зажим RJ45 Прастой
+- `connectors-3` — Зажим RJ45
+- `connectors-4` — Конектор RJ45 ( 100 донага )
+- `connectors-5` — Конектор RJ45 Железный сквозной
+- `connectors-6` — Розетка RJ45 Кришка
+- `connectors-7` — Розетка RJ45 Сат 6 1 Выход
+- `connectors-8` — Розетка RJ45 Сат 6 2 Выход
+
+### Патч-панели (3)
+- `patch_panels-1` — Network patch panel CAT6 UTP 24port
+- `patch_panels-2` — Network patch panel CAT6 UTP 48port
+- `patch_panels-3` — Зажим Пач Панель
+
+### Серверные шкафы (14)
+- `server_racks-1` — Шкаф 15 U 600x1000mm standing type server rack
+- `server_racks-2` — Шкаф 18 U 600x1000mm standing type server rack
+- `server_racks-3` — Шкаф 22 U 600x1000mm standing type server rack
+- `server_racks-4` — Шкаф 32U 600x1000mm standing type server rack
+- `server_racks-5` — Шкаф 37 U 600x1000 mm wall mounted type
+- `server_racks-6` — Шкаф 4 U 600x450mm Китай
+- `server_racks-7` — Шкаф 42U 800x1000mm standing type server rack
+- `server_racks-8` — Шкаф 6 U 600x450mm Китай
+- `server_racks-9` — Шкаф 9 U 600x450mm Китай
+- `server_racks-10` — Шкаф 42U 600x1200mm standing type server rack
+- `server_racks-11` — Шкаф 27U 600x1000mm standing type server rack
+- `server_racks-12` — Шкаф 22 U 600x600mm standing type server rack
+- `server_racks-13` — Шкаф 12 U 600x450mm Китай
+- `server_racks-14` — Шкаф 42U 600x1000mm standing type server rack
+
+### Сетевые аксессуары (9)
+- `network_accessories-1` — Кабель канал Metal cable manager 1U 19inch
+- `network_accessories-2` — РЕЛЬС Sliding shelf for 600*1000mm cabinets
+- `network_accessories-3` — Тестер Lan
+- `network_accessories-4` — Полка серверный шкаф калон
+- `network_accessories-5` — Полка серверный шкаф майда
+- `network_accessories-6` — D Link Медиаконвертор 10/100 Прастой
+- `network_accessories-7` — D Link Медиаконвертор 10/100/1000 Гигабайт
+- `network_accessories-11` — Блок Питани для гранстрим телефон
+- `network_accessories-13` — Шкаф 5 Pairs Punch Down Tool
+
+### Сетевые кабели (7)
+- `network_cables-3` — Кабель SFTP Cat6 305M Бабина Сафед Китай
+- `network_cables-4` — Кабель SFTP Cat6 Сиех Бабина арзон
+- `network_cables-5` — Кабель SFTP Cat6 0.56mm Copper, 80*0.12AL-MGbraiding PVC+PEdouble Jacket Outdoor
+- `network_cables-6` — Кабель SFTP AMPXL 6668 Сat 6 24AVG
+- `network_cables-7` — OM3-150M indoor fiber cable , PVC jacket 4 cores
+- `network_cables-8` — Кабель SFTP Cat6 0.56mm Copper, 80*0.12 AL-MG braiding Indoor
+- `network_cables-9` — Кабель Baseus High Speed CAT5 Gigabit (Round Cable)10m Cluster Black
+
+### Сетевые фильтры / пилоты (3)
+- `strips-3` — Пилот Китай 3m
+- `strips-4` — Пилот Стоичный 8 Портов
+- `strips-5` — Пилот MERCURY 6240U-SCK 5m
+
+### Стабилизаторы (2)
+- `stabilizers-6` — Стабилизатор AVR ANDELI 500va
+- `stabilizers-8` — Стабилизатор Automatic Voltage Regulator 1500VA
+
+## Ограничение браузерной проверки
+
+CUA вернул ошибку `Browser runtime unavailable`. Установленный `/usr/bin/chromium` не запускается: отсутствует `/usr/lib/chromium/chromium`; Playwright сообщает об отсутствии `chrome-headless-shell`. Поэтому проверить в браузере опубликованные индивидуальные карточки, галерею и компьютерную/мобильную версии не удалось. Скриншоты в `reports/photo-scale-stage-4/` — контактные листы исходников и результатов, а не снимки сайта. Рабочая ветка не объединялась с `main`, поэтому изменения ещё не опубликованы на GitHub Pages.
+
+Следующее действие для закрытия проверки: открыть ветку в браузерном окружении, проверить карточки и галерею на компьютере и телефоне, затем решить отдельно вопрос 52 карточек без фотографий. До этого live-проверку сайта считать невыполненной.

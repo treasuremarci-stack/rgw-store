@@ -136,6 +136,29 @@
       "photo_refs": 20,
       "adjusted_refs": 0,
       "already_standard_refs": 20,
+      "issues": [],
+      "commit": "5e7025ed7e73fe4aca2012831a3847b04d616b16"
+    },
+    {
+      "batch": 7,
+      "product_count": 12,
+      "products": [
+        "ram-010",
+        "ram-011",
+        "hdd-001",
+        "hdd-002",
+        "hdd-003",
+        "hdd-004",
+        "hdd-005",
+        "hdd-006",
+        "hdd-007",
+        "hdd-008",
+        "cases-001",
+        "cases-002"
+      ],
+      "photo_refs": 13,
+      "adjusted_refs": 0,
+      "already_standard_refs": 13,
       "issues": []
     }
   ]

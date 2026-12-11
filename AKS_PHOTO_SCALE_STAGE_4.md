@@ -20,7 +20,8 @@
 | 8 | 10 | 1 | 2 |
 | 9 | 10 | 0 | 0 |
 | 10 | 10 | 4 | 4 |
-| **Всего** | **100** | **60** | **80** |
+| 11 | 10 | 0 | 0 |
+| **Всего** | **110** | **60** | **80** |
 
 В первой партии скорректированы фотографии `routers-40`, `routers-12`, `ups-4`, `ups-13`, `wifi-11`, `switches-1`, `switches-26`, `switches-37` и `access-10`. Для `switches-26` и `switches-37` обработаны также дополнительные кадры галерей. `wifi-12` проверен и оставлен без изменений: устройство доходит до края исходного кадра, поэтому увеличение могло бы его обрезать.
 
@@ -42,6 +43,8 @@
 
 В десятой партии проверены `mesh-9`, `mesh-10`, `mesh-11`, `mini_pbx-1`, `network_cables-1`, `network_cables-2`, `network_cables-10`, `cards-1`, `strips-1` и `strips-2`, включая дополнительный кадр сетевой карты. У `mesh-11`, `mini_pbx-1` и двух сетевых фильтров предметы почти касались границ; масштаб уменьшен, сохранено исходное максимальное разрешение. Остальные кадры оставлены без изменений как уже сбалансированные.
 
+В одиннадцатой партии проверены `routers-10`, `routers-11`, `routers-13`, `routers-15`, `routers-17`, `routers-20`, `routers-21`, `routers-22`, `routers-23` и `routers-24`, включая три дополнительных кадра галереи. Изображения основных роутеров и два полноразмерных кадра уже имели правильный масштаб; дополнительный кадр `routers-24/03` оставлен без обработки из-за исходного размера 96×96.
+
 Изменения увеличивают и центрируют видимый предмет, сохраняя пропорции. Все скорректированные кадры сохранены в WebP; исходный тип фона сохранён, фон не удалялся и не добавлялся. Проверка геометрии показала заполнение около 85% по длинной стороне. `products.json`, CSS, JS, карточки, цены, остатки, характеристики и идентификаторы не менялись.
 
 ## Визуальные материалы
@@ -57,7 +60,8 @@
 - Сравнение седьмой партии и кадров Mesh-галереи: `reports/photo-scale-stage-4/before/batch-07.jpg`, `reports/photo-scale-stage-4/after/batch-07.jpg`, `reports/photo-scale-stage-4/before/batch-07-gallery.jpg`, `reports/photo-scale-stage-4/after/batch-07-gallery.jpg`;
 - Сравнение восьмой партии и дополнительных кадров: `reports/photo-scale-stage-4/before/batch-08.jpg`, `reports/photo-scale-stage-4/after/batch-08.jpg`, `reports/photo-scale-stage-4/before/batch-08-gallery.jpg`, `reports/photo-scale-stage-4/after/batch-08-gallery.jpg`;
 - Сравнение девятой партии: `reports/photo-scale-stage-4/before/batch-09.jpg` и `reports/photo-scale-stage-4/after/batch-09.jpg`;
-- Сравнение десятой партии и галерейного кадра сетевой карты: `reports/photo-scale-stage-4/before/batch-10.jpg`, `reports/photo-scale-stage-4/after/batch-10.jpg`, `reports/photo-scale-stage-4/before/batch-10-gallery.jpg`, `reports/photo-scale-stage-4/after/batch-10-gallery.jpg`.
+- Сравнение десятой партии и галерейного кадра сетевой карты: `reports/photo-scale-stage-4/before/batch-10.jpg`, `reports/photo-scale-stage-4/after/batch-10.jpg`, `reports/photo-scale-stage-4/before/batch-10-gallery.jpg`, `reports/photo-scale-stage-4/after/batch-10-gallery.jpg`;
+- Сравнение одиннадцатой партии и кадров роутеров: `reports/photo-scale-stage-4/before/batch-11.jpg`, `reports/photo-scale-stage-4/after/batch-11.jpg`, `reports/photo-scale-stage-4/before/batch-11-gallery.jpg`, `reports/photo-scale-stage-4/after/batch-11-gallery.jpg`.
 - Это контактные листы исходников и результатов, а не снимки страницы сайта.
 
 ## Незавершённые проверки

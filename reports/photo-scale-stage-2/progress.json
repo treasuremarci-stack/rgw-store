@@ -159,6 +159,29 @@
       "photo_refs": 13,
       "adjusted_refs": 0,
       "already_standard_refs": 13,
+      "issues": [],
+      "commit": "7c478a67e5be127ffa7f84784975a8bec390590f"
+    },
+    {
+      "batch": 8,
+      "product_count": 12,
+      "products": [
+        "cases-003",
+        "cases-004",
+        "cases-005",
+        "cases-006",
+        "cases-007",
+        "cases-008",
+        "cases-009",
+        "cases-010",
+        "cases-011",
+        "cases-012",
+        "cases-013",
+        "cases-014"
+      ],
+      "photo_refs": 52,
+      "adjusted_refs": 0,
+      "already_standard_refs": 52,
       "issues": []
     }
   ]

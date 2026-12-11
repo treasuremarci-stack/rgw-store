@@ -5315,7 +5315,6 @@
       "images/products/cases-015/02.webp",
       "images/products/cases-015/03.webp",
       "images/products/case-006/main.webp",
-      "images/products/case-006/angle.webp",
       "images/products/case-006/detail.webp",
       "images/products/case-006/rear.webp",
       "images/products/case-006/top.webp"
@@ -5367,10 +5366,7 @@
       "images/products/cases-016/03.webp",
       "images/products/cases-016/04.webp",
       "images/products/case-007/main.webp",
-      "images/products/case-007/angle.webp",
-      "images/products/case-007/detail.webp",
-      "images/products/case-007/rear.webp",
-      "images/products/case-007/top.webp"
+      "images/products/case-007/detail.webp"
     ],
     "verifiedSpecs": []
   },
@@ -5412,7 +5408,6 @@
     "images": [
       "images/products/cases-017/main.webp",
       "images/products/case-008/main.webp",
-      "images/products/case-008/angle.webp",
       "images/products/case-008/detail.webp",
       "images/products/case-008/rear.webp",
       "images/products/case-008/top.webp"

@@ -2519,7 +2519,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-001/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 512 GB"
@@ -2546,9 +2546,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-001/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "ssd-002",
@@ -2814,8 +2812,7 @@
       }
     ],
     "images": [
-      "images/products/ssd-007/main.webp",
-      "images/products/ssd-007/01.webp"
+      "images/products/ssd-007/main.webp"
     ]
   },
   {
@@ -2826,7 +2823,7 @@
     "category": "SSD",
     "categoryName": "SSD",
     "categoryUrl": "rgw_page_ssd.html",
-    "image": "images/products/ssd-008/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "family": "2,5 Lexar 128 GB"
@@ -2853,9 +2850,7 @@
         "group": "Накопители"
       }
     ],
-    "images": [
-      "images/products/ssd-008/main.webp"
-    ]
+    "images": []
   },
   {
     "id": "ssd-009",
@@ -2949,7 +2944,6 @@
     "images": [
       "images/products/ssd-010/main.webp",
       "images/products/ssd-010/01.webp",
-      "images/products/ssd-010/02.webp",
       "images/products/ssd-010/03.webp"
     ]
   },
@@ -3006,7 +3000,6 @@
     "images": [
       "images/products/ssd-011/main.webp",
       "images/products/ssd-011/01.webp",
-      "images/products/ssd-011/02.webp",
       "images/products/ssd-011/03.webp"
     ]
   },

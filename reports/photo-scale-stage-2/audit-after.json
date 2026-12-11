@@ -144,8 +144,8 @@
     }
   ],
   "active_unique_photo_refs": 302,
-  "processed_refs": 0,
-  "already_standard_refs": 302,
+  "processed_refs": 293,
+  "already_standard_refs": 9,
   "opaque_refs": [],
   "empty_alpha_refs": [],
   "unsupported_refs": [],
@@ -6798,19 +6798,6 @@
     }
   ],
   "per_category": {
-    "Процессоры": {
-      "products": 20,
-      "with_photos": 18,
-      "without_photos": [
-        "cpu-005",
-        "cpu-19"
-      ],
-      "photo_refs": 18,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 18,
-      "target_fill": 0.84
-    },
     "Видеокарты": {
       "products": 12,
       "with_photos": 10,
@@ -6819,32 +6806,23 @@
         "gpu-12"
       ],
       "photo_refs": 12,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 12,
+      "adjusted_products": 7,
+      "adjusted_refs": 9,
+      "already_standard_refs": 3,
       "target_fill": 0.84
     },
-    "Материнские платы": {
-      "products": 19,
-      "with_photos": 19,
-      "without_photos": [],
-      "photo_refs": 26,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 26,
-      "target_fill": 0.82
-    },
-    "Оперативная память": {
-      "products": 18,
-      "with_photos": 17,
+    "Процессоры": {
+      "products": 20,
+      "with_photos": 18,
       "without_photos": [
-        "ram-12"
+        "cpu-005",
+        "cpu-19"
       ],
-      "photo_refs": 28,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 28,
-      "target_fill": 0.86
+      "photo_refs": 18,
+      "adjusted_products": 17,
+      "adjusted_refs": 17,
+      "already_standard_refs": 1,
+      "target_fill": 0.84
     },
     "SSD": {
       "products": 23,
@@ -6857,9 +6835,31 @@
         "ssd-022"
       ],
       "photo_refs": 29,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 29,
+      "adjusted_products": 18,
+      "adjusted_refs": 26,
+      "already_standard_refs": 3,
+      "target_fill": 0.86
+    },
+    "Материнские платы": {
+      "products": 19,
+      "with_photos": 19,
+      "without_photos": [],
+      "photo_refs": 26,
+      "adjusted_products": 19,
+      "adjusted_refs": 26,
+      "already_standard_refs": 0,
+      "target_fill": 0.82
+    },
+    "Оперативная память": {
+      "products": 18,
+      "with_photos": 17,
+      "without_photos": [
+        "ram-12"
+      ],
+      "photo_refs": 28,
+      "adjusted_products": 17,
+      "adjusted_refs": 27,
+      "already_standard_refs": 1,
       "target_fill": 0.86
     },
     "HDD": {
@@ -6869,24 +6869,9 @@
         "hdd-008"
       ],
       "photo_refs": 7,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 7,
-      "target_fill": 0.84
-    },
-    "Блоки питания": {
-      "products": 17,
-      "with_photos": 13,
-      "without_photos": [
-        "psu-007",
-        "psu-009",
-        "psu-010",
-        "psu-012"
-      ],
-      "photo_refs": 52,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 52,
+      "adjusted_products": 7,
+      "adjusted_refs": 7,
+      "already_standard_refs": 0,
       "target_fill": 0.84
     },
     "Корпуса": {
@@ -6900,10 +6885,25 @@
         "cases-19"
       ],
       "photo_refs": 73,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 73,
+      "adjusted_products": 14,
+      "adjusted_refs": 72,
+      "already_standard_refs": 1,
       "target_fill": 0.82
+    },
+    "Блоки питания": {
+      "products": 17,
+      "with_photos": 13,
+      "without_photos": [
+        "psu-007",
+        "psu-009",
+        "psu-010",
+        "psu-012"
+      ],
+      "photo_refs": 52,
+      "adjusted_products": 13,
+      "adjusted_refs": 52,
+      "already_standard_refs": 0,
+      "target_fill": 0.84
     },
     "Охлаждение": {
       "products": 23,
@@ -6919,9 +6919,9 @@
         "cooling-23"
       ],
       "photo_refs": 57,
-      "adjusted_products": 0,
-      "adjusted_refs": 0,
-      "already_standard_refs": 57,
+      "adjusted_products": 15,
+      "adjusted_refs": 57,
+      "already_standard_refs": 0,
       "target_fill": 0.84
     }
   },
@@ -7036,307 +7036,108 @@
     {
       "batch": 1,
       "product_count": 12,
-      "products": [
-        "gpu-001",
-        "gpu-002",
-        "gpu-003",
-        "gpu-004",
-        "gpu-005",
-        "gpu-006",
-        "gpu-007",
-        "gpu-008",
-        "cpu-001",
-        "cpu-002",
-        "cpu-003",
-        "cpu-004"
-      ],
       "photo_refs": 12,
-      "adjusted_refs": 0,
-      "already_standard_refs": 12,
-      "issues": [],
-      "commit": "dbc2dcc9f3989ce0f9cf6550862940193198be60"
+      "adjusted_refs": 9,
+      "already_standard_refs": 3,
+      "commit": "32d90a91b4fef6f3fe0b268b91fe82249b4aba13"
     },
     {
       "batch": 2,
       "product_count": 12,
-      "products": [
-        "cpu-005",
-        "cpu-006",
-        "cpu-007",
-        "cpu-008",
-        "cpu-009",
-        "cpu-010",
-        "cpu-011",
-        "cpu-012",
-        "cpu-013",
-        "cpu-014",
-        "cpu-015",
-        "cpu-016"
-      ],
       "photo_refs": 11,
-      "adjusted_refs": 0,
-      "already_standard_refs": 11,
-      "issues": [],
-      "commit": "17c3d081a7c3529da3063e8e12b648200c810749"
+      "adjusted_refs": 10,
+      "already_standard_refs": 1,
+      "commit": "1d1e84a9ded47855771e587170134ec596bf8f25"
     },
     {
       "batch": 3,
       "product_count": 12,
-      "products": [
-        "cpu-017",
-        "ssd-001",
-        "ssd-002",
-        "ssd-003",
-        "ssd-004",
-        "ssd-005",
-        "ssd-006",
-        "ssd-007",
-        "ssd-008",
-        "ssd-009",
-        "ssd-010",
-        "ssd-011"
-      ],
       "photo_refs": 17,
-      "adjusted_refs": 0,
-      "already_standard_refs": 17,
-      "issues": [],
-      "commit": "c031527ef76b5971a44537cc49d4ec5da5714a03"
+      "adjusted_refs": 15,
+      "already_standard_refs": 2,
+      "commit": "dc28aa236f34dc327d88ef2b41d961cacc8574af"
     },
     {
       "batch": 4,
       "product_count": 12,
-      "products": [
-        "ssd-012",
-        "ssd-013",
-        "ssd-014",
-        "ssd-015",
-        "ssd-016",
-        "ssd-017",
-        "ssd-018",
-        "ssd-019",
-        "ssd-020",
-        "ssd-021",
-        "ssd-022",
-        "mb-001"
-      ],
       "photo_refs": 16,
-      "adjusted_refs": 0,
-      "already_standard_refs": 16,
-      "issues": [],
-      "commit": "1bb2700f2f6eb2af71b25efc310bfb0e4def865b"
+      "adjusted_refs": 15,
+      "already_standard_refs": 1,
+      "commit": "4356b0e6b2970bec0a2c84c698c4955b6ab21440"
     },
     {
       "batch": 5,
       "product_count": 12,
-      "products": [
-        "mb-002",
-        "mb-003",
-        "mb-004",
-        "mb-005",
-        "mb-006",
-        "mb-007",
-        "mb-008",
-        "mb-009",
-        "mb-010",
-        "mb-011",
-        "mb-012",
-        "mb-013"
-      ],
       "photo_refs": 13,
-      "adjusted_refs": 0,
-      "already_standard_refs": 13,
-      "issues": [],
-      "commit": "6e25b8e4446df63d7ba3beca1b3bbf80e4f21a49"
+      "adjusted_refs": 13,
+      "already_standard_refs": 0,
+      "commit": "82a626aa34fa8923689d067d886704babdd7dfe5"
     },
     {
       "batch": 6,
       "product_count": 12,
-      "products": [
-        "mb-014",
-        "mb-015",
-        "mb-016",
-        "ram-001",
-        "ram-002",
-        "ram-003",
-        "ram-004",
-        "ram-005",
-        "ram-006",
-        "ram-007",
-        "ram-008",
-        "ram-009"
-      ],
       "photo_refs": 20,
-      "adjusted_refs": 0,
-      "already_standard_refs": 20,
-      "issues": [],
-      "commit": "5e7025ed7e73fe4aca2012831a3847b04d616b16"
+      "adjusted_refs": 19,
+      "already_standard_refs": 1,
+      "commit": "f196501762fee68f6d6c1d407eaaa9f5d4104e68"
     },
     {
       "batch": 7,
       "product_count": 12,
-      "products": [
-        "ram-010",
-        "ram-011",
-        "hdd-001",
-        "hdd-002",
-        "hdd-003",
-        "hdd-004",
-        "hdd-005",
-        "hdd-006",
-        "hdd-007",
-        "hdd-008",
-        "cases-001",
-        "cases-002"
-      ],
       "photo_refs": 13,
-      "adjusted_refs": 0,
-      "already_standard_refs": 13,
-      "issues": [],
-      "commit": "7c478a67e5be127ffa7f84784975a8bec390590f"
+      "adjusted_refs": 13,
+      "already_standard_refs": 0,
+      "commit": "8c165d4775dae0368d8d675169745df67fbe163c"
     },
     {
       "batch": 8,
       "product_count": 12,
-      "products": [
-        "cases-003",
-        "cases-004",
-        "cases-005",
-        "cases-006",
-        "cases-007",
-        "cases-008",
-        "cases-009",
-        "cases-010",
-        "cases-011",
-        "cases-012",
-        "cases-013",
-        "cases-014"
-      ],
       "photo_refs": 52,
-      "adjusted_refs": 0,
-      "already_standard_refs": 52,
-      "issues": [],
-      "commit": "e3b2d959b281b5e19ae235d1fa2f4823cb644ac8"
+      "adjusted_refs": 51,
+      "already_standard_refs": 1,
+      "commit": "aa6ba77f4d3fb55b1dedb51e5c8bdad8dacecf6d"
     },
     {
       "batch": 9,
       "product_count": 12,
-      "products": [
-        "cases-015",
-        "cases-016",
-        "cases-017",
-        "psu-001",
-        "psu-002",
-        "psu-003",
-        "psu-004",
-        "psu-005",
-        "psu-006",
-        "psu-007",
-        "psu-008",
-        "psu-009"
-      ],
       "photo_refs": 44,
-      "adjusted_refs": 0,
-      "already_standard_refs": 44,
-      "issues": [],
-      "commit": "239a6dc21b8aeeeca15fe7ee6f681e3649f68c02"
+      "adjusted_refs": 44,
+      "already_standard_refs": 0,
+      "commit": "18354a54a7ab9c18cbe593ef9b6920f48781bb94"
     },
     {
       "batch": 10,
       "product_count": 12,
-      "products": [
-        "psu-010",
-        "psu-011",
-        "psu-012",
-        "psu-013",
-        "psu-014",
-        "psu-015",
-        "psu-016",
-        "psu-017",
-        "cooling-001",
-        "cooling-002",
-        "cooling-003",
-        "cooling-004"
-      ],
       "photo_refs": 42,
-      "adjusted_refs": 0,
-      "already_standard_refs": 42,
-      "issues": [],
-      "commit": "8530df793b82bacf49d817a2614e2e07650c4ae2"
+      "adjusted_refs": 42,
+      "already_standard_refs": 0,
+      "commit": "5556de64720c2402d7f1de98deccd84d55d2c295"
     },
     {
       "batch": 11,
       "product_count": 12,
-      "products": [
-        "cooling-005",
-        "cooling-006",
-        "cooling-007",
-        "cooling-008",
-        "cooling-009",
-        "cooling-010",
-        "cooling-011",
-        "cooling-012",
-        "cooling-013",
-        "cooling-014",
-        "cooling-015",
-        "cooling-016"
-      ],
       "photo_refs": 24,
-      "adjusted_refs": 0,
-      "already_standard_refs": 24,
-      "issues": [],
-      "commit": "de9ec2307a74fda51d6fae3770ff28cb2ef23e49"
+      "adjusted_refs": 24,
+      "already_standard_refs": 0,
+      "commit": "c0052a1eab5e4888bcc5274f3b9aef21959390b9"
     },
     {
       "batch": 12,
       "product_count": 12,
-      "products": [
-        "cooling-017",
-        "cooling-018",
-        "cooling-019",
-        "cooling-020",
-        "cooling-021",
-        "ssd-23",
-        "gpu-9",
-        "gpu-10",
-        "gpu-11",
-        "gpu-12",
-        "cooling-22",
-        "cooling-23"
-      ],
       "photo_refs": 24,
-      "adjusted_refs": 0,
-      "already_standard_refs": 24,
-      "issues": [],
-      "commit": "b726b2610b316689522a0d0a2a3d6da75a5d4375"
+      "adjusted_refs": 24,
+      "already_standard_refs": 0,
+      "commit": "e06c7355283e25343512bf1f3e50555824db929e"
     },
     {
       "batch": 13,
       "product_count": 15,
-      "products": [
-        "cases-18",
-        "cases-19",
-        "mb-17",
-        "mb-18",
-        "mb-19",
-        "ram-12",
-        "ram-13",
-        "ram-14",
-        "ram-15",
-        "ram-16",
-        "ram-17",
-        "ram-18",
-        "cpu-18",
-        "cpu-19",
-        "cpu-20"
-      ],
       "photo_refs": 14,
-      "adjusted_refs": 0,
-      "already_standard_refs": 14,
-      "issues": [],
-      "commit": "fba3576a9eddd91abc8e10b3bd79567ac6d9f519"
+      "adjusted_refs": 14,
+      "already_standard_refs": 0,
+      "commit": "4d72d51991c7a2ac077c3bf1786434aea98101e0"
     }
   ],
-  "checkpoint_commit": "2ddc7ba5d7999c99c8a27de04f435e3e0ba94415",
   "image_operations": {
     "lossless": true,
     "pixels_resampled": false,

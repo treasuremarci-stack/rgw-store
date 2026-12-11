@@ -14,7 +14,8 @@
 | 2 | 10 | 10 | 13 |
 | 3 | 10 | 10 | 10 |
 | 4 | 10 | 10 | 11 |
-| **Всего** | **40** | **39** | **46** |
+| 5 | 10 | 10 | 16 |
+| **Всего** | **50** | **49** | **62** |
 
 В первой партии скорректированы фотографии `routers-40`, `routers-12`, `ups-4`, `ups-13`, `wifi-11`, `switches-1`, `switches-26`, `switches-37` и `access-10`. Для `switches-26` и `switches-37` обработаны также дополнительные кадры галерей. `wifi-12` проверен и оставлен без изменений: устройство доходит до края исходного кадра, поэтому увеличение могло бы его обрезать.
 
@@ -23,6 +24,8 @@
 В третьей партии скорректированы основные фотографии `access-4`, `ip_telephony-6`, `ip_telephony-9`, `stabilizers-1`, `stabilizers-7`, `switches-5`, `switches-8`, `switches-13`, `switches-22` и `ups-8`. Эти изображения заметно недозаполняли карточку; после изменения объект занимает около 85% длинной стороны.
 
 В четвёртой партии исправлены `ups-9`, `ups-11`, `ups-12`, `ups-14`, `wifi-2`, `wifi-9`, `wifi-10`, `bridges-1`, `access-11` и `network_accessories-12`. У `ups-14` скорректирован также дополнительный кадр галереи. После проверки поля изображений каталога выявлено 52 товара без основного фото; эти карточки включены в общий аудит, но масштабировать в них нечего.
+
+В пятой партии обработаны `switches-27`—`switches-36`. Скорректированы десять основных и шесть дополнительных фотографий; ещё два дополнительных кадра в этой партии уже находились в диапазоне 80–90% и сохранены без изменений.
 
 Изменения увеличивают и центрируют видимый предмет, сохраняя пропорции. Все скорректированные кадры сохранены в WebP; исходный тип фона сохранён, фон не удалялся и не добавлялся. Проверка геометрии показала заполнение около 85% по длинной стороне. `products.json`, CSS, JS, карточки, цены, остатки, характеристики и идентификаторы не менялись.
 
@@ -33,7 +36,8 @@
 - Сравнение партий: `reports/photo-scale-stage-4/before/batch-01.jpg`, `reports/photo-scale-stage-4/after/batch-01.jpg`, `reports/photo-scale-stage-4/before/batch-02.jpg` и `reports/photo-scale-stage-4/after/batch-02.jpg`;
 - Сравнение третьей партии: `reports/photo-scale-stage-4/before/batch-03.jpg` и `reports/photo-scale-stage-4/after/batch-03.jpg`;
 - Сравнение четвёртой партии: `reports/photo-scale-stage-4/before/batch-04.jpg` и `reports/photo-scale-stage-4/after/batch-04.jpg`;
-- Дополнительный кадр товара `ups-14`: `reports/photo-scale-stage-4/before/batch-04-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-04-gallery.jpg`.
+- Дополнительный кадр товара `ups-14`: `reports/photo-scale-stage-4/before/batch-04-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-04-gallery.jpg`;
+- Сравнение пятой партии и её кадров галереи: `reports/photo-scale-stage-4/before/batch-05.jpg`, `reports/photo-scale-stage-4/after/batch-05.jpg`, `reports/photo-scale-stage-4/before/batch-05-gallery.jpg` и `reports/photo-scale-stage-4/after/batch-05-gallery.jpg`.
 - Это контактные листы исходников и результатов, а не снимки страницы сайта.
 
 ## Незавершённые проверки

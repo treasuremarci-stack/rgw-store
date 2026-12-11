@@ -21,6 +21,29 @@
       "photo_refs": 12,
       "adjusted_refs": 9,
       "already_standard_refs": 3,
+      "issues": [],
+      "commit": "32d90a91b4fef6f3fe0b268b91fe82249b4aba13"
+    },
+    {
+      "batch": 2,
+      "product_count": 12,
+      "products": [
+        "cpu-005",
+        "cpu-006",
+        "cpu-007",
+        "cpu-008",
+        "cpu-009",
+        "cpu-010",
+        "cpu-011",
+        "cpu-012",
+        "cpu-013",
+        "cpu-014",
+        "cpu-015",
+        "cpu-016"
+      ],
+      "photo_refs": 11,
+      "adjusted_refs": 10,
+      "already_standard_refs": 1,
       "issues": []
     }
   ]

@@ -48,14 +48,14 @@ def alpha_info(path):
 def replace_missing_card(page_path,product_id,emoji):
     p=ROOT/page_path
     text=p.read_text(encoding="utf-8")
-    pat=re.compile(r'(<article\\b[^>]*data-product-id=["\\']'+re.escape(product_id)+r'["\\'][^>]*>[\\s\\S]*?</article>)')
+    pat=re.compile(r"""(<article\b[^>]*data-product-id=["']"""+re.escape(product_id)+r"""["'][^>]*>[\s\S]*?</article>)""")
     matches=list(pat.finditer(text))
     if not matches:
         return 0
     changed=0
     for m in reversed(matches):
         card=m.group(1)
-        img=re.search(r'<img\\b[^>]*>',card)
+        img=re.search(r'<img\b[^>]*>',card)
         if not img:
             continue
         card2=card[:img.start()]+'<span class="placeholder-icon">'+emoji+'</span>'+card[img.end():]

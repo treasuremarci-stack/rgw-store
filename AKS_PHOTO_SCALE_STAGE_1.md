@@ -124,7 +124,7 @@
 |---|---|---:|---|
 | 1 | `laptop-001`–`laptop-008`, `monitors-1`–`monitors-6` | 19 | [`352f61d`](https://github.com/treasuremarci-stack/rgw-store/commit/352f61d237291001870923bba307ba614a709074) |
 | 2 | `laptop-13`–`laptop-22`, `mono-001`–`mono-004` | 31 | [`9ba8262`](https://github.com/treasuremarci-stack/rgw-store/commit/9ba82622f40676d82fefbb726c58b819a06ccd37) |
-| 3 | `mono-005`–`mono-006`, `monitors-7`–`monitors-18` | 22 | [`cb62b55`](https://github.com/treasuremarci-stack/rgw-store/commit/cb62b5523d17dbb4eb7cd7ed147c8328cf8f562a) |
+| 3 | `mono-005`–`mono-006`, `monitors-7`–`monitors-18` | 22 | [`02c4641`](https://github.com/treasuremarci-stack/rgw-store/commit/02c46419bff302d5aab67781eccacb23907b6d46) |
 | 4 | `laptop-009`–`laptop-012`, `monitors-19`–`monitors-28` | 19 | [`83afdf9`](https://github.com/treasuremarci-stack/rgw-store/commit/83afdf90b58ac3e612b54aeb5920ba8c33dbc545) |
 
 Работа ограничена отдельной веткой `photo-scale-stage-1`; слияние с `main` не выполнялось.

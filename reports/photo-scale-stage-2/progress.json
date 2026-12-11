@@ -228,6 +228,29 @@
       "photo_refs": 42,
       "adjusted_refs": 42,
       "already_standard_refs": 0,
+      "issues": [],
+      "commit": "5556de64720c2402d7f1de98deccd84d55d2c295"
+    },
+    {
+      "batch": 11,
+      "product_count": 12,
+      "products": [
+        "cooling-005",
+        "cooling-006",
+        "cooling-007",
+        "cooling-008",
+        "cooling-009",
+        "cooling-010",
+        "cooling-011",
+        "cooling-012",
+        "cooling-013",
+        "cooling-014",
+        "cooling-015",
+        "cooling-016"
+      ],
+      "photo_refs": 24,
+      "adjusted_refs": 24,
+      "already_standard_refs": 0,
       "issues": []
     }
   ]

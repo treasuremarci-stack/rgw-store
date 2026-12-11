@@ -113,6 +113,29 @@
       "photo_refs": 13,
       "adjusted_refs": 0,
       "already_standard_refs": 13,
+      "issues": [],
+      "commit": "6e25b8e4446df63d7ba3beca1b3bbf80e4f21a49"
+    },
+    {
+      "batch": 6,
+      "product_count": 12,
+      "products": [
+        "mb-014",
+        "mb-015",
+        "mb-016",
+        "ram-001",
+        "ram-002",
+        "ram-003",
+        "ram-004",
+        "ram-005",
+        "ram-006",
+        "ram-007",
+        "ram-008",
+        "ram-009"
+      ],
+      "photo_refs": 20,
+      "adjusted_refs": 0,
+      "already_standard_refs": 20,
       "issues": []
     }
   ]

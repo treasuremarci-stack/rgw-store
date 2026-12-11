@@ -274,6 +274,32 @@
       "photo_refs": 24,
       "adjusted_refs": 0,
       "already_standard_refs": 24,
+      "issues": [],
+      "commit": "b726b2610b316689522a0d0a2a3d6da75a5d4375"
+    },
+    {
+      "batch": 13,
+      "product_count": 15,
+      "products": [
+        "cases-18",
+        "cases-19",
+        "mb-17",
+        "mb-18",
+        "mb-19",
+        "ram-12",
+        "ram-13",
+        "ram-14",
+        "ram-15",
+        "ram-16",
+        "ram-17",
+        "ram-18",
+        "cpu-18",
+        "cpu-19",
+        "cpu-20"
+      ],
+      "photo_refs": 14,
+      "adjusted_refs": 0,
+      "already_standard_refs": 14,
       "issues": []
     }
   ]

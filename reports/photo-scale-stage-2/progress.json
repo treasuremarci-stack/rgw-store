@@ -251,6 +251,29 @@
       "photo_refs": 24,
       "adjusted_refs": 24,
       "already_standard_refs": 0,
+      "issues": [],
+      "commit": "c0052a1eab5e4888bcc5274f3b9aef21959390b9"
+    },
+    {
+      "batch": 12,
+      "product_count": 12,
+      "products": [
+        "cooling-017",
+        "cooling-018",
+        "cooling-019",
+        "cooling-020",
+        "cooling-021",
+        "ssd-23",
+        "gpu-9",
+        "gpu-10",
+        "gpu-11",
+        "gpu-12",
+        "cooling-22",
+        "cooling-23"
+      ],
+      "photo_refs": 24,
+      "adjusted_refs": 24,
+      "already_standard_refs": 0,
       "issues": []
     }
   ]

@@ -6220,7 +6220,7 @@
     "category": "Охлаждение",
     "categoryName": "Охлаждение",
     "categoryUrl": "rgw_page_cooling.html",
-    "image": "images/products/cooling-011/main.webp",
+    "image": null,
     "placeholder": null,
     "identifiers": {
       "modelNumber": "LQ240"
@@ -6237,12 +6237,7 @@
         "group": "Охлаждение"
       }
     ],
-    "images": [
-      "images/products/cooling-011/main.webp",
-      "images/products/cooling-011/01.webp",
-      "images/products/cooling-011/02.webp",
-      "images/products/cooling-011/03.webp"
-    ]
+    "images": []
   },
   {
     "id": "cooling-012",

@@ -90,6 +90,29 @@
       "photo_refs": 16,
       "adjusted_refs": 15,
       "already_standard_refs": 1,
+      "issues": [],
+      "commit": "4356b0e6b2970bec0a2c84c698c4955b6ab21440"
+    },
+    {
+      "batch": 5,
+      "product_count": 12,
+      "products": [
+        "mb-002",
+        "mb-003",
+        "mb-004",
+        "mb-005",
+        "mb-006",
+        "mb-007",
+        "mb-008",
+        "mb-009",
+        "mb-010",
+        "mb-011",
+        "mb-012",
+        "mb-013"
+      ],
+      "photo_refs": 13,
+      "adjusted_refs": 13,
+      "already_standard_refs": 0,
       "issues": []
     }
   ]

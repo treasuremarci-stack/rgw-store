@@ -1,0 +1,786 @@
+{
+  "base_main": "a919efa1e19be0fee27c7cddf2a682441c8ff24a",
+  "source_branch": "photo-bg-stage-2",
+  "merge_base": "a2d9c6e6ade0a6fdd89cea4d52a474e69653c865",
+  "target_products": 159,
+  "products_without_photo": [
+    {
+      "id": "cpu-005",
+      "name": "Процессор I3-3260",
+      "category": "Процессоры"
+    },
+    {
+      "id": "hdd-008",
+      "name": "HDD 1TB 2,5 Ноутбучный",
+      "category": "HDD"
+    },
+    {
+      "id": "cases-001",
+      "name": "Кейс 240",
+      "category": "Корпуса"
+    },
+    {
+      "id": "cases-007",
+      "name": "Кейс 360",
+      "category": "Корпуса"
+    },
+    {
+      "id": "cases-008",
+      "name": "Кейс Vision USB 3.0",
+      "category": "Корпуса"
+    },
+    {
+      "id": "psu-007",
+      "name": "Блок Питания Vision 550wat МИНИ",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "psu-009",
+      "name": "Блок Питания Vision 850 wat ОЕМ",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "psu-010",
+      "name": "Блок Питания 500 wat Dragon",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "psu-012",
+      "name": "Блок Питания Vision 600wat",
+      "category": "Блоки питания"
+    },
+    {
+      "id": "cooling-004",
+      "name": "Кулер INTELL 1700",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-006",
+      "name": "Кулер 360 водянка",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-007",
+      "name": "Куллер Вал Валак",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-008",
+      "name": "Кулер С20 1700",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-009",
+      "name": "Кулер 240 водянка китай",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cooling-010",
+      "name": "Кулер INTELL 775",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "gpu-9",
+      "name": "Видеокарта ASUS RTX5060 8GB GDDR7 128BIT",
+      "category": "Видеокарты"
+    },
+    {
+      "id": "gpu-12",
+      "name": "Видеокарта MSI RTX 5060TI 8Gb SHADOW",
+      "category": "Видеокарты"
+    },
+    {
+      "id": "cooling-23",
+      "name": "Кулер реверсивный",
+      "category": "Охлаждение"
+    },
+    {
+      "id": "cases-18",
+      "name": "Кейс Gamemax Siega Pro ATX BK WH",
+      "category": "Корпуса"
+    },
+    {
+      "id": "cases-19",
+      "name": "Кейс мини китай",
+      "category": "Корпуса"
+    },
+    {
+      "id": "ram-12",
+      "name": "Оперативка Corsair Vengeance DDR4 16 Gb 3200",
+      "category": "Оперативная память"
+    },
+    {
+      "id": "cpu-19",
+      "name": "Процессор TRAY Ultra 5 225K",
+      "category": "Процессоры"
+    }
+  ],
+  "active_unique_photo_refs": 332,
+  "image_alpha_audit": {
+    "checked": 332,
+    "transparent": 328,
+    "opaque_or_no_alpha": 4,
+    "missing": []
+  },
+  "imported_files": [
+    "images/products/cases-002/main.webp",
+    "images/products/cases-003/angle.webp",
+    "images/products/cases-003/back.webp",
+    "images/products/cases-003/front.webp",
+    "images/products/cases-003/interior.webp",
+    "images/products/cases-003/main.webp",
+    "images/products/cases-003/side.webp",
+    "images/products/cases-006/main.webp",
+    "images/products/cases-009/angle.webp",
+    "images/products/cases-009/front.webp",
+    "images/products/cases-009/interior.webp",
+    "images/products/cases-009/main.webp",
+    "images/products/cases-010/01.webp",
+    "images/products/cases-010/02.webp",
+    "images/products/cases-010/03.webp",
+    "images/products/cases-010/04.webp",
+    "images/products/cases-010/main.webp",
+    "images/products/cases-011/01.webp",
+    "images/products/cases-011/02.webp",
+    "images/products/cases-011/03.webp",
+    "images/products/cases-011/04.webp",
+    "images/products/cases-011/main.webp",
+    "images/products/cases-012/01.webp",
+    "images/products/cases-012/02.webp",
+    "images/products/cases-012/03.webp",
+    "images/products/cases-012/04.webp",
+    "images/products/cases-012/main.webp",
+    "images/products/cases-013/main.webp",
+    "images/products/cases-014/01.webp",
+    "images/products/cases-014/02.webp",
+    "images/products/cases-014/03.webp",
+    "images/products/cases-014/04.webp",
+    "images/products/cases-014/main.webp",
+    "images/products/cases-015/01.webp",
+    "images/products/cases-015/02.webp",
+    "images/products/cases-015/03.webp",
+    "images/products/cases-015/main.webp",
+    "images/products/cases-016/01.webp",
+    "images/products/cases-016/02.webp",
+    "images/products/cases-016/03.webp",
+    "images/products/cases-016/04.webp",
+    "images/products/cases-016/main.webp",
+    "images/products/cases-017/main.webp",
+    "images/products/cooling-001/01.webp",
+    "images/products/cooling-001/02.webp",
+    "images/products/cooling-001/03.webp",
+    "images/products/cooling-001/04.webp",
+    "images/products/cooling-001/main.webp",
+    "images/products/cooling-002/01.webp",
+    "images/products/cooling-002/02.webp",
+    "images/products/cooling-002/03.webp",
+    "images/products/cooling-002/main.webp",
+    "images/products/cooling-003/01.webp",
+    "images/products/cooling-003/02.webp",
+    "images/products/cooling-003/03.webp",
+    "images/products/cooling-003/04.webp",
+    "images/products/cooling-003/main.webp",
+    "images/products/cooling-005/01.webp",
+    "images/products/cooling-005/02.webp",
+    "images/products/cooling-005/03.webp",
+    "images/products/cooling-005/main.webp",
+    "images/products/cooling-012/01.webp",
+    "images/products/cooling-012/02.webp",
+    "images/products/cooling-012/03.webp",
+    "images/products/cooling-012/04.webp",
+    "images/products/cooling-012/main.webp",
+    "images/products/cooling-013/01.webp",
+    "images/products/cooling-013/02.webp",
+    "images/products/cooling-013/03.webp",
+    "images/products/cooling-013/main.webp",
+    "images/products/cooling-015/01.webp",
+    "images/products/cooling-015/02.webp",
+    "images/products/cooling-015/03.webp",
+    "images/products/cooling-015/04.webp",
+    "images/products/cooling-015/main.webp",
+    "images/products/cooling-016/01.webp",
+    "images/products/cooling-016/02.webp",
+    "images/products/cooling-016/03.webp",
+    "images/products/cooling-016/04.webp",
+    "images/products/cooling-016/main.webp",
+    "images/products/cooling-017/01.webp",
+    "images/products/cooling-017/02.webp",
+    "images/products/cooling-017/03.webp",
+    "images/products/cooling-017/04.webp",
+    "images/products/cooling-017/main.webp",
+    "images/products/cooling-018/01.webp",
+    "images/products/cooling-018/main.webp",
+    "images/products/cooling-019/01.webp",
+    "images/products/cooling-019/02.webp",
+    "images/products/cooling-019/03.webp",
+    "images/products/cooling-019/04.webp",
+    "images/products/cooling-019/main.webp",
+    "images/products/cooling-020/main.webp",
+    "images/products/cooling-021/01.webp",
+    "images/products/cooling-021/02.webp",
+    "images/products/cooling-021/03.webp",
+    "images/products/cooling-021/04.webp",
+    "images/products/cooling-021/main.webp",
+    "images/products/cooling-22/main.webp",
+    "images/products/cpu-18/main.webp",
+    "images/products/cpu-20/main.webp",
+    "images/products/gpu-10/02.webp",
+    "images/products/gpu-10/03.webp",
+    "images/products/gpu-10/main.webp",
+    "images/products/gpu-11/main.webp",
+    "images/products/mb-17/main.webp",
+    "images/products/mb-18/main.webp",
+    "images/products/mb-19/main.webp",
+    "images/products/psu-001/main.webp",
+    "images/products/psu-002/01.webp",
+    "images/products/psu-002/02.webp",
+    "images/products/psu-002/03.webp",
+    "images/products/psu-002/04.webp",
+    "images/products/psu-002/main.webp",
+    "images/products/psu-014/01.webp",
+    "images/products/psu-014/02.webp",
+    "images/products/psu-014/03.webp",
+    "images/products/psu-014/04.webp",
+    "images/products/psu-014/05.webp",
+    "images/products/psu-014/main.webp",
+    "images/products/psu-015/01.webp",
+    "images/products/psu-015/02.webp",
+    "images/products/psu-015/03.webp",
+    "images/products/psu-015/04.webp",
+    "images/products/psu-015/05.webp",
+    "images/products/psu-015/main.webp",
+    "images/products/psu-016/01.webp",
+    "images/products/psu-016/02.webp",
+    "images/products/psu-016/03.webp",
+    "images/products/psu-016/04.webp",
+    "images/products/psu-016/main.webp",
+    "images/products/psu-017/01.webp",
+    "images/products/psu-017/02.webp",
+    "images/products/psu-017/03.webp",
+    "images/products/psu-017/04.webp",
+    "images/products/psu-017/main.webp",
+    "images/products/ram-005/01.webp",
+    "images/products/ram-005/02.webp",
+    "images/products/ram-005/03.webp",
+    "images/products/ram-005/main.webp",
+    "images/products/ram-008/01.webp",
+    "images/products/ram-008/02.webp",
+    "images/products/ram-011/01.webp",
+    "images/products/ram-011/02.webp",
+    "images/products/ram-011/03.webp",
+    "images/products/ram-011/main.webp",
+    "images/products/ram-13/main.webp",
+    "images/products/ram-14/02.webp",
+    "images/products/ram-14/main.webp",
+    "images/products/ram-15/02.webp",
+    "images/products/ram-15/main.webp",
+    "images/products/ram-16/02.webp",
+    "images/products/ram-16/main.webp",
+    "images/products/ram-17/main.webp",
+    "images/products/ram-18/main.webp",
+    "images/products/ssd-004/01.webp",
+    "images/products/ssd-004/02.webp",
+    "images/products/ssd-004/03.webp",
+    "images/products/ssd-004/main.webp",
+    "images/products/ssd-007/main.webp",
+    "images/products/ssd-010/01.webp",
+    "images/products/ssd-010/03.webp",
+    "images/products/ssd-011/01.webp",
+    "images/products/ssd-011/03.webp",
+    "images/products/ssd-012/01.webp",
+    "images/products/ssd-012/main.webp",
+    "images/products/ssd-016/01.webp",
+    "images/products/ssd-021/01.webp",
+    "images/products/ssd-021/03.webp",
+    "images/products/ssd-23/main.webp",
+    "products.json",
+    "rgw_page_cooling.html",
+    "rgw_page_ssd.html"
+  ],
+  "conflicts_preserved_current": [],
+  "import_commits": [
+    {
+      "batch": 3,
+      "products": [
+        "cpu-017",
+        "ssd-001",
+        "ssd-002",
+        "ssd-003",
+        "ssd-004",
+        "ssd-005",
+        "ssd-006",
+        "ssd-007",
+        "ssd-008",
+        "ssd-009",
+        "ssd-010",
+        "ssd-011"
+      ],
+      "files": [
+        "images/products/ssd-004/01.webp",
+        "images/products/ssd-004/02.webp",
+        "images/products/ssd-004/03.webp",
+        "images/products/ssd-004/main.webp",
+        "images/products/ssd-007/main.webp",
+        "images/products/ssd-010/01.webp",
+        "images/products/ssd-010/03.webp",
+        "images/products/ssd-011/01.webp",
+        "images/products/ssd-011/03.webp",
+        "rgw_page_ssd.html"
+      ],
+      "commit": "1cd57e4b3230428b39e971d5115073cc4808dcac"
+    },
+    {
+      "batch": 4,
+      "products": [
+        "ssd-012",
+        "ssd-013",
+        "ssd-014",
+        "ssd-015",
+        "ssd-016",
+        "ssd-017",
+        "ssd-018",
+        "ssd-019",
+        "ssd-020",
+        "ssd-021",
+        "ssd-022",
+        "mb-001"
+      ],
+      "files": [
+        "images/products/ssd-012/01.webp",
+        "images/products/ssd-012/main.webp",
+        "images/products/ssd-016/01.webp",
+        "images/products/ssd-021/01.webp",
+        "images/products/ssd-021/03.webp",
+        "rgw_page_ssd.html"
+      ],
+      "commit": "553b886d60332d1084d71ed5f07e2e562424183a"
+    },
+    {
+      "batch": 6,
+      "products": [
+        "mb-014",
+        "mb-015",
+        "mb-016",
+        "ram-001",
+        "ram-002",
+        "ram-003",
+        "ram-004",
+        "ram-005",
+        "ram-006",
+        "ram-007",
+        "ram-008",
+        "ram-009"
+      ],
+      "files": [
+        "images/products/ram-005/01.webp",
+        "images/products/ram-005/02.webp",
+        "images/products/ram-005/03.webp",
+        "images/products/ram-005/main.webp",
+        "images/products/ram-008/01.webp",
+        "images/products/ram-008/02.webp"
+      ],
+      "commit": "a2476429f43eb4e42cdb6812256f814cea1dd7e0"
+    },
+    {
+      "batch": 7,
+      "products": [
+        "ram-010",
+        "ram-011",
+        "hdd-001",
+        "hdd-002",
+        "hdd-003",
+        "hdd-004",
+        "hdd-005",
+        "hdd-006",
+        "hdd-007",
+        "hdd-008",
+        "cases-001",
+        "cases-002"
+      ],
+      "files": [
+        "images/products/cases-002/main.webp",
+        "images/products/ram-011/01.webp",
+        "images/products/ram-011/02.webp",
+        "images/products/ram-011/03.webp",
+        "images/products/ram-011/main.webp"
+      ],
+      "commit": "f358971e356fdfa43c333daa5582d2fc35ddf06a"
+    },
+    {
+      "batch": 8,
+      "products": [
+        "cases-003",
+        "cases-004",
+        "cases-005",
+        "cases-006",
+        "cases-007",
+        "cases-008",
+        "cases-009",
+        "cases-010",
+        "cases-011",
+        "cases-012",
+        "cases-013",
+        "cases-014"
+      ],
+      "files": [
+        "images/products/cases-003/angle.webp",
+        "images/products/cases-003/back.webp",
+        "images/products/cases-003/front.webp",
+        "images/products/cases-003/interior.webp",
+        "images/products/cases-003/main.webp",
+        "images/products/cases-003/side.webp",
+        "images/products/cases-006/main.webp",
+        "images/products/cases-009/angle.webp",
+        "images/products/cases-009/front.webp",
+        "images/products/cases-009/interior.webp",
+        "images/products/cases-009/main.webp",
+        "images/products/cases-010/01.webp",
+        "images/products/cases-010/02.webp",
+        "images/products/cases-010/03.webp",
+        "images/products/cases-010/04.webp",
+        "images/products/cases-010/main.webp",
+        "images/products/cases-011/01.webp",
+        "images/products/cases-011/02.webp",
+        "images/products/cases-011/03.webp",
+        "images/products/cases-011/04.webp",
+        "images/products/cases-011/main.webp",
+        "images/products/cases-012/01.webp",
+        "images/products/cases-012/02.webp",
+        "images/products/cases-012/03.webp",
+        "images/products/cases-012/04.webp",
+        "images/products/cases-012/main.webp",
+        "images/products/cases-013/main.webp",
+        "images/products/cases-014/01.webp",
+        "images/products/cases-014/02.webp",
+        "images/products/cases-014/03.webp",
+        "images/products/cases-014/04.webp",
+        "images/products/cases-014/main.webp"
+      ],
+      "commit": "17446f7e40d993f9dc923a3e05b8ace40635aa69"
+    },
+    {
+      "batch": 9,
+      "products": [
+        "cases-015",
+        "cases-016",
+        "cases-017",
+        "psu-001",
+        "psu-002",
+        "psu-003",
+        "psu-004",
+        "psu-005",
+        "psu-006",
+        "psu-007",
+        "psu-008",
+        "psu-009"
+      ],
+      "files": [
+        "images/products/cases-015/01.webp",
+        "images/products/cases-015/02.webp",
+        "images/products/cases-015/03.webp",
+        "images/products/cases-015/main.webp",
+        "images/products/cases-016/01.webp",
+        "images/products/cases-016/02.webp",
+        "images/products/cases-016/03.webp",
+        "images/products/cases-016/04.webp",
+        "images/products/cases-016/main.webp",
+        "images/products/cases-017/main.webp",
+        "images/products/psu-001/main.webp",
+        "images/products/psu-002/01.webp",
+        "images/products/psu-002/02.webp",
+        "images/products/psu-002/03.webp",
+        "images/products/psu-002/04.webp",
+        "images/products/psu-002/main.webp"
+      ],
+      "commit": "6fe20e2cadfa0b0e5c7963efb4b8dd4d6be6c8a9"
+    },
+    {
+      "batch": 10,
+      "products": [
+        "psu-010",
+        "psu-011",
+        "psu-012",
+        "psu-013",
+        "psu-014",
+        "psu-015",
+        "psu-016",
+        "psu-017",
+        "cooling-001",
+        "cooling-002",
+        "cooling-003",
+        "cooling-004"
+      ],
+      "files": [
+        "images/products/cooling-001/01.webp",
+        "images/products/cooling-001/02.webp",
+        "images/products/cooling-001/03.webp",
+        "images/products/cooling-001/04.webp",
+        "images/products/cooling-001/main.webp",
+        "images/products/cooling-002/01.webp",
+        "images/products/cooling-002/02.webp",
+        "images/products/cooling-002/03.webp",
+        "images/products/cooling-002/main.webp",
+        "images/products/cooling-003/01.webp",
+        "images/products/cooling-003/02.webp",
+        "images/products/cooling-003/03.webp",
+        "images/products/cooling-003/04.webp",
+        "images/products/cooling-003/main.webp",
+        "images/products/psu-014/01.webp",
+        "images/products/psu-014/02.webp",
+        "images/products/psu-014/03.webp",
+        "images/products/psu-014/04.webp",
+        "images/products/psu-014/05.webp",
+        "images/products/psu-014/main.webp",
+        "images/products/psu-015/01.webp",
+        "images/products/psu-015/02.webp",
+        "images/products/psu-015/03.webp",
+        "images/products/psu-015/04.webp",
+        "images/products/psu-015/05.webp",
+        "images/products/psu-015/main.webp",
+        "images/products/psu-016/01.webp",
+        "images/products/psu-016/02.webp",
+        "images/products/psu-016/03.webp",
+        "images/products/psu-016/04.webp",
+        "images/products/psu-016/main.webp",
+        "images/products/psu-017/01.webp",
+        "images/products/psu-017/02.webp",
+        "images/products/psu-017/03.webp",
+        "images/products/psu-017/04.webp",
+        "images/products/psu-017/main.webp"
+      ],
+      "commit": "7fee208b4940e49ee4eb54c930ad0fd9c7888be0"
+    },
+    {
+      "batch": 11,
+      "products": [
+        "cooling-005",
+        "cooling-006",
+        "cooling-007",
+        "cooling-008",
+        "cooling-009",
+        "cooling-010",
+        "cooling-011",
+        "cooling-012",
+        "cooling-013",
+        "cooling-014",
+        "cooling-015",
+        "cooling-016"
+      ],
+      "files": [
+        "images/products/cooling-005/01.webp",
+        "images/products/cooling-005/02.webp",
+        "images/products/cooling-005/03.webp",
+        "images/products/cooling-005/main.webp",
+        "images/products/cooling-012/01.webp",
+        "images/products/cooling-012/02.webp",
+        "images/products/cooling-012/03.webp",
+        "images/products/cooling-012/04.webp",
+        "images/products/cooling-012/main.webp",
+        "images/products/cooling-013/01.webp",
+        "images/products/cooling-013/02.webp",
+        "images/products/cooling-013/03.webp",
+        "images/products/cooling-013/main.webp",
+        "images/products/cooling-015/01.webp",
+        "images/products/cooling-015/02.webp",
+        "images/products/cooling-015/03.webp",
+        "images/products/cooling-015/04.webp",
+        "images/products/cooling-015/main.webp",
+        "images/products/cooling-016/01.webp",
+        "images/products/cooling-016/02.webp",
+        "images/products/cooling-016/03.webp",
+        "images/products/cooling-016/04.webp",
+        "images/products/cooling-016/main.webp",
+        "rgw_page_cooling.html"
+      ],
+      "commit": "ab317b09c9afa60ab267ddf9585f4b5d2609ba92"
+    },
+    {
+      "batch": 12,
+      "products": [
+        "cooling-017",
+        "cooling-018",
+        "cooling-019",
+        "cooling-020",
+        "cooling-021",
+        "ssd-23",
+        "gpu-9",
+        "gpu-10",
+        "gpu-11",
+        "gpu-12",
+        "cooling-22",
+        "cooling-23"
+      ],
+      "files": [
+        "images/products/cooling-017/01.webp",
+        "images/products/cooling-017/02.webp",
+        "images/products/cooling-017/03.webp",
+        "images/products/cooling-017/04.webp",
+        "images/products/cooling-017/main.webp",
+        "images/products/cooling-018/01.webp",
+        "images/products/cooling-018/main.webp",
+        "images/products/cooling-019/01.webp",
+        "images/products/cooling-019/02.webp",
+        "images/products/cooling-019/03.webp",
+        "images/products/cooling-019/04.webp",
+        "images/products/cooling-019/main.webp",
+        "images/products/cooling-020/main.webp",
+        "images/products/cooling-021/01.webp",
+        "images/products/cooling-021/02.webp",
+        "images/products/cooling-021/03.webp",
+        "images/products/cooling-021/04.webp",
+        "images/products/cooling-021/main.webp",
+        "images/products/cooling-22/main.webp",
+        "images/products/gpu-10/02.webp",
+        "images/products/gpu-10/03.webp",
+        "images/products/gpu-10/main.webp",
+        "images/products/gpu-11/main.webp",
+        "images/products/ssd-23/main.webp"
+      ],
+      "commit": "88fe62c4749220de880e8a6828653061cfd1a68c"
+    },
+    {
+      "batch": 13,
+      "products": [
+        "cases-18",
+        "cases-19",
+        "mb-17",
+        "mb-18",
+        "mb-19",
+        "ram-12",
+        "ram-13",
+        "ram-14",
+        "ram-15",
+        "ram-16",
+        "ram-17",
+        "ram-18",
+        "cpu-18",
+        "cpu-19",
+        "cpu-20"
+      ],
+      "files": [
+        "images/products/cpu-18/main.webp",
+        "images/products/cpu-20/main.webp",
+        "images/products/mb-17/main.webp",
+        "images/products/mb-18/main.webp",
+        "images/products/mb-19/main.webp",
+        "images/products/ram-13/main.webp",
+        "images/products/ram-14/02.webp",
+        "images/products/ram-14/main.webp",
+        "images/products/ram-15/02.webp",
+        "images/products/ram-15/main.webp",
+        "images/products/ram-16/02.webp",
+        "images/products/ram-16/main.webp",
+        "images/products/ram-17/main.webp",
+        "images/products/ram-18/main.webp"
+      ],
+      "commit": "af9d989eeac9b3a7fec85fe86aae3dacafa92463"
+    }
+  ],
+  "before_browser": {
+    "checks": 45,
+    "failures": [],
+    "category_pages": [
+      {
+        "category": "Процессоры",
+        "products_expected": 20,
+        "cards_rendered": 20,
+        "missing": []
+      },
+      {
+        "category": "Видеокарты",
+        "products_expected": 12,
+        "cards_rendered": 12,
+        "missing": []
+      },
+      {
+        "category": "Материнские платы",
+        "products_expected": 19,
+        "cards_rendered": 19,
+        "missing": []
+      },
+      {
+        "category": "Оперативная память",
+        "products_expected": 18,
+        "cards_rendered": 18,
+        "missing": []
+      },
+      {
+        "category": "SSD",
+        "products_expected": 23,
+        "cards_rendered": 23,
+        "missing": []
+      },
+      {
+        "category": "HDD",
+        "products_expected": 8,
+        "cards_rendered": 8,
+        "missing": []
+      },
+      {
+        "category": "Блоки питания",
+        "products_expected": 17,
+        "cards_rendered": 17,
+        "missing": []
+      },
+      {
+        "category": "Корпуса",
+        "products_expected": 19,
+        "cards_rendered": 19,
+        "missing": []
+      },
+      {
+        "category": "Охлаждение",
+        "products_expected": 23,
+        "cards_rendered": 23,
+        "missing": []
+      }
+    ],
+    "detail_pages": [
+      {
+        "category": "Процессоры",
+        "product_id": "cpu-001",
+        "image_count": 1
+      },
+      {
+        "category": "Видеокарты",
+        "product_id": "gpu-10",
+        "image_count": 3
+      },
+      {
+        "category": "Материнские платы",
+        "product_id": "mb-001",
+        "image_count": 4
+      },
+      {
+        "category": "Оперативная память",
+        "product_id": "ram-005",
+        "image_count": 4
+      },
+      {
+        "category": "SSD",
+        "product_id": "ssd-004",
+        "image_count": 4
+      },
+      {
+        "category": "HDD",
+        "product_id": "hdd-001",
+        "image_count": 1
+      },
+      {
+        "category": "Блоки питания",
+        "product_id": "psu-014",
+        "image_count": 6
+      },
+      {
+        "category": "Корпуса",
+        "product_id": "cases-010",
+        "image_count": 10
+      },
+      {
+        "category": "Охлаждение",
+        "product_id": "cooling-001",
+        "image_count": 5
+      }
+    ]
+  }
+}

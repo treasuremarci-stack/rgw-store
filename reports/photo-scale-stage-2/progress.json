@@ -44,6 +44,29 @@
       "photo_refs": 11,
       "adjusted_refs": 0,
       "already_standard_refs": 11,
+      "issues": [],
+      "commit": "17c3d081a7c3529da3063e8e12b648200c810749"
+    },
+    {
+      "batch": 3,
+      "product_count": 12,
+      "products": [
+        "cpu-017",
+        "ssd-001",
+        "ssd-002",
+        "ssd-003",
+        "ssd-004",
+        "ssd-005",
+        "ssd-006",
+        "ssd-007",
+        "ssd-008",
+        "ssd-009",
+        "ssd-010",
+        "ssd-011"
+      ],
+      "photo_refs": 17,
+      "adjusted_refs": 0,
+      "already_standard_refs": 17,
       "issues": []
     }
   ]

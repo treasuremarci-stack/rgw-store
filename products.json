@@ -1198,13 +1198,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "A76D Black GF RTX3050 6GB EX White",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 3050",
+        "value": "NVIDIA RTX3050",
         "group": "Графика"
       },
       {
@@ -1223,13 +1218,25 @@
         "group": "Графика"
       },
       {
-        "label": "Видеовыходы",
-        "value": "DisplayPort, HDMI, DVI-D",
+        "label": "Интерфейс",
+        "value": "PCI-E 4.0",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "300 Вт",
+        "group": "Питание"
       }
     ],
     "images": [
       "images/products/gpu-001/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта A76D Black GF RTX3050 6GB EX White PCI-E / GDDR6 96Bit. Графический процессор NVIDIA RTX3050. графика: NVIDIA RTX3050, тип памяти: GDDR6.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -1247,13 +1254,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "B67D Black GF RTX5060 Ti 1-Click OC White",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060 Ti",
+        "value": "NVIDIA RTX5060 Ti",
         "group": "Графика"
       },
       {
@@ -1272,13 +1274,35 @@
         "group": "Графика"
       },
       {
+        "label": "Пропускная способность памяти",
+        "value": "448 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
         "label": "Интерфейс",
-        "value": "PCI Express",
+        "value": "PCI-E 5.0",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "600 Вт",
+        "group": "Питание"
       }
     ],
     "images": [
       "images/products/gpu-002/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта B67D Black GF RTX5060 Ti 1-Click OC White PCI-E 8GB / GDDR7. Графический процессор NVIDIA RTX5060 Ti. графика: NVIDIA RTX5060 Ti, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -1296,13 +1320,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "B67O Black GF RTX5060 1-Click OC V2",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060",
+        "value": "NVIDIA RTX5060",
         "group": "Графика"
       },
       {
@@ -1321,13 +1340,60 @@
         "group": "Графика"
       },
       {
+        "label": "Пропускная способность памяти",
+        "value": "448 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
         "label": "Интерфейс",
-        "value": "PCI Express",
+        "value": "PCI-E 5.0",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Частота Boost",
+        "value": "2512 МГц",
+        "group": "Графика"
+      },
+      {
+        "label": "Длина",
+        "value": "234 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Высота",
+        "value": "129.5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Толщина",
+        "value": "40.6 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "550 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы питания",
+        "value": "1 × PCIe 8-pin",
+        "group": "Питание"
       }
     ],
     "images": [
       "images/products/gpu-003/gpu-003-factory-box.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта B67O Black GF RTX5060 1-Click OC V2 PCI-E 8GB / GDDR7 128BIT. Графический процессор NVIDIA RTX5060. графика: NVIDIA RTX5060, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -1345,13 +1411,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "B76O Black GF RTX5050 1-Click OC",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5050",
+        "value": "NVIDIA RTX5050",
         "group": "Графика"
       },
       {
@@ -1363,10 +1424,67 @@
         "label": "Тип памяти",
         "value": "GDDR6",
         "group": "Графика"
+      },
+      {
+        "label": "Шина памяти",
+        "value": "128 бит",
+        "group": "Графика"
+      },
+      {
+        "label": "Пропускная способность памяти",
+        "value": "320 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCI-E 5.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Частота Boost",
+        "value": "2587 МГц",
+        "group": "Графика"
+      },
+      {
+        "label": "Длина",
+        "value": "234 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Высота",
+        "value": "129.5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Толщина",
+        "value": "40.6 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "550 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы питания",
+        "value": "1 × PCIe 8-pin",
+        "group": "Питание"
       }
     ],
     "images": [
       "images/products/gpu-004/gpu-004-factory-box.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта B76O Black GF RTX5050 1-Click OC PCI-E 8GB / GDDR6. Графический процессор NVIDIA RTX5050. графика: NVIDIA RTX5050, тип памяти: GDDR6.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -2898,28 +3016,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Семейство",
-        "value": "Core i5",
-        "group": "Процессор"
-      },
-      {
         "label": "Процессор",
         "value": "Intel Core i5-3470",
-        "group": "Процессор"
-      },
-      {
-        "label": "Ядра/потоки",
-        "value": "4 / 4",
-        "group": "Процессор"
-      },
-      {
-        "label": "Частота Turbo",
-        "value": "до 3.6 ГГц",
-        "group": "Процессор"
-      },
-      {
-        "label": "Кэш",
-        "value": "6 МБ",
         "group": "Процессор"
       },
       {
@@ -2928,13 +3026,80 @@
         "group": "Процессор"
       },
       {
+        "label": "Кодовое имя",
+        "value": "Ivy Bridge",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра/потоки",
+        "value": "4 / 4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота",
+        "value": "3.20 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота",
+        "value": "3.60 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "6 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "22 nm",
+        "group": "Процессор"
+      },
+      {
+        "label": "TDP",
+        "value": "77 W",
+        "group": "Процессор"
+      },
+      {
         "label": "Графика",
         "value": "Intel HD Graphics 2500",
         "group": "Графика"
+      },
+      {
+        "label": "Память",
+        "value": "DDR3 1333/1600",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "32 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "3.0",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/cpu-013/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор I5-3470. 4 ядер и 4 потоков, сокет LGA1155.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -2952,8 +3117,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Семейство",
-        "value": "Core i7",
+        "label": "Процессор",
+        "value": "Intel Core i7-14700",
         "group": "Процессор"
       },
       {
@@ -2962,8 +3127,23 @@
         "group": "Процессор"
       },
       {
-        "label": "Процессор",
-        "value": "Intel Core i7-14700",
+        "label": "Поколение",
+        "value": "14",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кодовое имя",
+        "value": "Raptor Lake",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "20",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "28",
         "group": "Процессор"
       },
       {
@@ -2972,18 +3152,43 @@
         "group": "Процессор"
       },
       {
-        "label": "Частота Turbo",
-        "value": "до 5.4 ГГц",
+        "label": "P-ядра / E-ядра",
+        "value": "8 / 12",
         "group": "Процессор"
       },
       {
-        "label": "Кэш",
-        "value": "33 МБ",
+        "label": "Базовая частота",
+        "value": "2.1 GHz",
         "group": "Процессор"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Базовая частота E-ядер",
+        "value": "1.5 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота",
+        "value": "5.4 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "33 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "Intel 7",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая мощность",
+        "value": "65 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная турбомощность",
+        "value": "219 W",
         "group": "Процессор"
       },
       {
@@ -2993,12 +3198,34 @@
       },
       {
         "label": "Память",
-        "value": "DDR5-5600 / DDR4-3200",
+        "value": "DDR5 5600 MT/s / DDR4 3200 MT/s",
         "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "192 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "5.0 and 4.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Линии PCI Express",
+        "value": "20",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/cpu-014/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор Intel Core i7 -14700. 20 ядер и 28 потоков, сокет LGA1700.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3016,8 +3243,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Семейство",
-        "value": "Core i7",
+        "label": "Процессор",
+        "value": "Intel Core i7-14700K",
         "group": "Процессор"
       },
       {
@@ -3026,8 +3253,23 @@
         "group": "Процессор"
       },
       {
-        "label": "Процессор",
-        "value": "Intel Core i7-14700K",
+        "label": "Поколение",
+        "value": "14",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кодовое имя",
+        "value": "Raptor Lake",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "20",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "28",
         "group": "Процессор"
       },
       {
@@ -3036,18 +3278,43 @@
         "group": "Процессор"
       },
       {
-        "label": "Частота Turbo",
-        "value": "до 5.6 ГГц",
+        "label": "P-ядра / E-ядра",
+        "value": "8 / 12",
         "group": "Процессор"
       },
       {
-        "label": "Кэш",
-        "value": "33 МБ",
+        "label": "Базовая частота",
+        "value": "3.4 GHz",
         "group": "Процессор"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Базовая частота E-ядер",
+        "value": "2.5 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота",
+        "value": "5.6 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "33 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "Intel 7",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая мощность",
+        "value": "125 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная турбомощность",
+        "value": "253 W",
         "group": "Процессор"
       },
       {
@@ -3057,12 +3324,34 @@
       },
       {
         "label": "Память",
-        "value": "DDR5-5600 / DDR4-3200",
+        "value": "DDR5 5600 MT/s / DDR4 3200 MT/s",
         "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "192 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "5.0 and 4.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Линии PCI Express",
+        "value": "20",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/cpu-015/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор Intel Core i7 -14700К. 20 ядер и 28 потоков, сокет LGA1700.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3080,23 +3369,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Семейство",
-        "value": "Core i3",
-        "group": "Процессор"
-      },
-      {
         "label": "Процессор",
         "value": "Intel Core i3-4170",
-        "group": "Процессор"
-      },
-      {
-        "label": "Ядра/потоки",
-        "value": "2 / 4",
-        "group": "Процессор"
-      },
-      {
-        "label": "Частота",
-        "value": "3.7 ГГц",
         "group": "Процессор"
       },
       {
@@ -3105,13 +3379,85 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение",
+        "value": "4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кодовое имя",
+        "value": "Haswell",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра/потоки",
+        "value": "2 / 4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота",
+        "value": "3.70 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "3 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "22 nm",
+        "group": "Процессор"
+      },
+      {
+        "label": "TDP",
+        "value": "54 W",
+        "group": "Процессор"
+      },
+      {
         "label": "Графика",
         "value": "Intel HD Graphics 4400",
         "group": "Графика"
+      },
+      {
+        "label": "Память",
+        "value": "DDR3-1333/1600, DDR3L-1333/1600 @ 1.5V",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "32 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "Up to 3.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Линии PCI Express",
+        "value": "16",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/cpu-016/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор I3-4170. 2 ядер и 4 потоков, сокет LGA1150.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3129,28 +3475,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Семейство",
-        "value": "Core Ultra",
-        "group": "Процессор"
-      },
-      {
         "label": "Процессор",
         "value": "Intel Core Ultra 5 225F",
-        "group": "Процессор"
-      },
-      {
-        "label": "Ядра/потоки",
-        "value": "10 / 10 (6P + 4E)",
-        "group": "Процессор"
-      },
-      {
-        "label": "Частота Turbo",
-        "value": "до 4.9 ГГц",
-        "group": "Процессор"
-      },
-      {
-        "label": "Кэш",
-        "value": "20 МБ",
         "group": "Процессор"
       },
       {
@@ -3159,18 +3485,105 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение",
+        "value": "Core Ultra, серия 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кодовое имя",
+        "value": "Arrow Lake",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "10",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "10",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра/потоки",
+        "value": "10 / 10",
+        "group": "Процессор"
+      },
+      {
+        "label": "P-ядра / E-ядра",
+        "value": "6 / 4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота",
+        "value": "3.3 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота E-ядер",
+        "value": "2.7 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота",
+        "value": "4.9 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "20 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "TSMC N3B",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая мощность",
+        "value": "65 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная турбомощность",
+        "value": "121 W",
+        "group": "Процессор"
+      },
+      {
         "label": "Графика",
-        "value": "Нет встроенной графики",
+        "value": "Отсутствует",
         "group": "Графика"
       },
       {
         "label": "Память",
-        "value": "DDR5-6400",
+        "value": "DDR5 6400 MT/s",
         "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "256 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "5.0 and 4.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Линии PCI Express",
+        "value": "24",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/cpu-017/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор Ultra 5 225F. 10 ядер и 10 потоков, сокет LGA1851.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -22985,8 +23398,115 @@
     "categoryUrl": "rgw_page_processors.html",
     "image": "images/products/cpu-18/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core i5-14400",
+        "group": "Процессор"
+      },
+      {
+        "label": "Сокет",
+        "value": "LGA1700",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение",
+        "value": "14",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кодовое имя",
+        "value": "Raptor Lake",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "10",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "16",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра/потоки",
+        "value": "10 / 16",
+        "group": "Процессор"
+      },
+      {
+        "label": "P-ядра / E-ядра",
+        "value": "6 / 4",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота",
+        "value": "2.5 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота E-ядер",
+        "value": "1.8 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота",
+        "value": "4.7 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "20 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "Intel 7",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая мощность",
+        "value": "65 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная турбомощность",
+        "value": "148 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel UHD Graphics 730",
+        "group": "Графика"
+      },
+      {
+        "label": "Память",
+        "value": "DDR5 4800 MT/s / DDR4 3200 MT/s",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "192 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "5.0 and 4.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Линии PCI Express",
+        "value": "20",
+        "group": "Интерфейсы"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор Intel Core i5 -14400. 10 ядер и 16 потоков, сокет LGA1700.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000436"
     },
@@ -23007,7 +23527,13 @@
     "categoryUrl": "rgw_page_processors.html",
     "image": null,
     "placeholder": "⚙️",
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "TRAY Ultra 5 225K",
+        "group": "Общие параметры"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001120"
@@ -23027,8 +23553,115 @@
     "categoryUrl": "rgw_page_processors.html",
     "image": "images/products/cpu-20/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 7 270K PLUS",
+        "group": "Процессор"
+      },
+      {
+        "label": "Сокет",
+        "value": "LGA1851",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение",
+        "value": "Core Ultra, серия 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кодовое имя",
+        "value": "Arrow Lake",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра",
+        "value": "24",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки",
+        "value": "24",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра/потоки",
+        "value": "24 / 24",
+        "group": "Процессор"
+      },
+      {
+        "label": "P-ядра / E-ядра",
+        "value": "8 / 16",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота",
+        "value": "3.7 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота E-ядер",
+        "value": "3.2 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота",
+        "value": "5.5 GHz",
+        "group": "Процессор"
+      },
+      {
+        "label": "Кэш Intel Smart Cache",
+        "value": "36 MB",
+        "group": "Процессор"
+      },
+      {
+        "label": "Техпроцесс",
+        "value": "TSMC N3B",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая мощность",
+        "value": "125 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная турбомощность",
+        "value": "250 W",
+        "group": "Процессор"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "Память",
+        "value": "DDR5 7200 MT/s",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "256 GB",
+        "group": "Память"
+      },
+      {
+        "label": "PCI Express",
+        "value": "5.0 and 4.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Линии PCI Express",
+        "value": "24",
+        "group": "Интерфейсы"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Процессор Ultra 7 270K Plus. 24 ядер и 24 потоков, сокет LGA1851.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001121"
     },

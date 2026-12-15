@@ -9,6 +9,16 @@
     "placeholder": "💻",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Acer",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Acer Aspire Go 15 AG15-42P-R917",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "AMD Ryzen 7 7730U",
         "group": "Процессор"
@@ -184,8 +194,33 @@
     "placeholder": "🎮",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "ASUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "ASUS ROG Strix G18 G815LM-IS96",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core Ultra 9 275HX",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "24 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "24 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,4 ГГц",
         "group": "Процессор"
       },
       {
@@ -199,14 +234,14 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "18\" WQXGA",
+        "label": "Диагональ экрана",
+        "value": "18″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060 8 ГБ",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "2560×1600",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -214,53 +249,37 @@
         "group": "Экран"
       },
       {
-        "label": "ОС",
-        "value": "Windows 11",
-        "group": "Общие параметры"
-      }
-    ],
-    "verifiedSpecs": [
-      {
-        "label": "Модель",
-        "value": "ROG Strix G18 (2025), G815LM-IS96",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Процессор",
-        "value": "Intel Core Ultra 9 275HX",
-        "group": "Процессор"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060 Laptop GPU, 8 ГБ",
+        "value": "NVIDIA GeForce RTX 5060 Laptop",
         "group": "Графика"
       },
       {
-        "label": "Экран",
-        "value": "18\" 2560×1600 WQXGA, 240 Гц",
-        "group": "Экран"
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
       },
       {
-        "label": "Оперативная память",
-        "value": "32 ГБ DDR5",
+        "label": "Тип памяти",
+        "value": "DDR5",
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ PCIe 4.0 M.2 SSD",
-        "group": "Накопители"
-      },
-      {
-        "label": "Расширение",
-        "value": "2 слота DDR5 SO-DIMM; 2 слота M.2",
-        "group": "Дополнительно"
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
       }
     ],
+    "verifiedSpecs": [],
     "identifiers": {
       "modelNumber": "G815LM-IS96"
     },
     "images": [
       "assets/products/laptop-002/main.webp"
+    ],
+    "description": "Ноутбук ASUS ROG Strix G18 G815LM-IS96. В каталоге указан процессор Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html",
+      "https://www.asus.com/us/news/7afc8pdjrowxu3er/"
     ]
   },
   {
@@ -273,9 +292,14 @@
     "placeholder": "💻",
     "catalogFacts": [
       {
-        "label": "Процессор",
-        "value": "Intel Core 5 (точная модификация не подтверждена)",
-        "group": "Процессор"
+        "label": "Производитель",
+        "value": "ASUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "ASUS Vivobook X1504VA-BQ4172",
+        "group": "Общие параметры"
       },
       {
         "label": "Оперативная память",
@@ -288,14 +312,9 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\"",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
-      },
-      {
-        "label": "Графика",
-        "value": "Интегрированная",
-        "group": "Графика"
       },
       {
         "label": "Частота экрана",
@@ -317,6 +336,10 @@
       "assets/products/laptop-003/side.webp",
       "assets/products/laptop-003/detail.webp",
       "assets/products/laptop-003/angle.webp"
+    ],
+    "description": "Ноутбук ASUS Vivobook X1504VA-BQ4172. Объём оперативной памяти — 8 ГБ.",
+    "sourceUrls": [
+      "https://www.asus.com/laptops/for-home/vivobook/asus-vivobook-15-x1504/techspec/"
     ]
   },
   {
@@ -328,6 +351,16 @@
     "image": "assets/products/laptop-004/main.webp",
     "placeholder": "🎮",
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "Lenovo",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo Legion 5i 16IAX10",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "Intel Core Ultra 9 275HX",
@@ -525,8 +558,33 @@
     "placeholder": "💻",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Lenovo",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo IdeaPad Slim 3 15IRH10",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i7-13620H",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "16 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,9 ГГц",
         "group": "Процессор"
       },
       {
@@ -540,46 +598,9 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.3\"",
-        "group": "Экран"
-      },
-      {
-        "label": "Графика",
-        "value": "Intel UHD Graphics (встроенная)",
-        "group": "Графика"
-      },
-      {
         "label": "Частота экрана",
         "value": "60 Гц",
         "group": "Экран"
-      },
-      {
-        "label": "ОС",
-        "value": "Windows 11",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "Luna Grey",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Клавиатура",
-        "value": "С подсветкой",
-        "group": "Клавиатура"
-      }
-    ],
-    "verifiedSpecs": [
-      {
-        "label": "Платформа",
-        "value": "IdeaPad Slim 3 15IRH10",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Процессор",
-        "value": "Intel Core i7-13620H",
-        "group": "Процессор"
       },
       {
         "label": "Графика",
@@ -587,26 +608,21 @@
         "group": "Графика"
       },
       {
-        "label": "Память",
-        "value": "16 ГБ DDR5-4800 (вариант с распаянной памятью и SODIMM)",
-        "group": "Оперативная память"
-      },
-      {
-        "label": "Накопитель",
-        "value": "512 ГБ PCIe 4.0 x4 M.2 2242 SSD",
-        "group": "Накопители"
-      },
-      {
-        "label": "Беспроводная связь",
-        "value": "Wi‑Fi 6/7 зависит от комплектации; точный модуль этой позиции не подтверждён",
-        "group": "Интерфейсы"
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
       }
     ],
+    "verifiedSpecs": [],
     "identifiers": {
       "family": "IdeaPad Slim 3 15IRH10"
     },
     "images": [
       "assets/products/laptop-005/main-clean.webp"
+    ],
+    "description": "Ноутбук Lenovo IdeaPad Slim 3 15IRH10. В каталоге указан процессор Intel Core i7-13620H. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/232130/intel-core-i713620h-processor-24m-cache-up-to-4-90-ghz/specifications.html?wapkw=Intel+Core+i7-13620H"
     ]
   },
   {
@@ -618,6 +634,16 @@
     "image": "assets/products/laptop-006/main.webp",
     "placeholder": "🎮",
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP Victus 15-fa2120nia",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "Intel Core 7 240H",
@@ -809,8 +835,33 @@
     "placeholder": "💼",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP ProBook 450 G10",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i5-1335U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "12 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,6 ГГц",
         "group": "Процессор"
       },
       {
@@ -824,14 +875,14 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" FHD IPS",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 2050 4 ГБ",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -839,23 +890,27 @@
         "group": "Экран"
       },
       {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 2050",
+        "group": "Графика"
+      },
+      {
         "label": "ОС",
         "value": "Windows 11",
         "group": "Общие параметры"
-      }
-    ],
-    "verifiedSpecs": [
-      {
-        "label": "Платформа",
-        "value": "HP ProBook 450 G10; официальные материалы описывают несколько конфигураций",
-        "group": "Общие параметры"
       },
       {
-        "label": "Процессор",
-        "value": "Intel Core i5-1335U",
-        "group": "Процессор"
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "4 ГБ",
+        "group": "Графика"
       }
     ],
+    "verifiedSpecs": [],
     "identifiers": {
       "family": "ProBook 450 G10"
     },
@@ -863,6 +918,11 @@
       "assets/products/laptop-007/main.webp",
       "assets/products/laptop-007/angle.webp",
       "assets/products/laptop-007/back.webp"
+    ],
+    "description": "Ноутбук HP ProBook 450 G10. В каталоге указан процессор Intel Core i5-1335U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/232153/intel-core-i51335u-processor-12m-cache-up-to-4-60-ghz/specifications.html?wapkw=i5-1335U",
+      "https://support.hp.com/us-en/document/ish_7795886-7795930-16"
     ]
   },
   {
@@ -874,6 +934,16 @@
     "image": "assets/products/laptop-008/main-official.webp",
     "placeholder": "💻",
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP 15-fd0183wm",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "Intel Core 7 150U",
@@ -1029,8 +1099,33 @@
     "placeholder": "💻",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Dell",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Dell 15 LDC15250-5434BLK-PUS",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i5-1334U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "12 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,6 ГГц",
         "group": "Процессор"
       },
       {
@@ -1044,14 +1139,9 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" 2K/FHD, сенсорный",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
-      },
-      {
-        "label": "Графика",
-        "value": "Интегрированная",
-        "group": "Графика"
       },
       {
         "label": "Частота экрана",
@@ -1062,11 +1152,6 @@
         "label": "ОС",
         "value": "Windows 11",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "Carbo Black",
-        "group": "Общие параметры"
       }
     ],
     "verifiedSpecs": [],
@@ -1075,6 +1160,11 @@
     },
     "images": [
       "assets/products/laptop-009/main-official.webp"
+    ],
+    "description": "Ноутбук Dell 15 LDC15250-5434BLK-PUS. В каталоге указан процессор Intel Core i5-1334U. Объём оперативной памяти — 8 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/232143/intel-core-i51334u-processor-12m-cache-up-to-4-60-ghz/specifications.html",
+      "https://www.dell.com/en-gb/shop/Laptop/spd/Dell15LaptopDC15250/dc15250_fixed_009"
     ]
   },
   {
@@ -1086,6 +1176,16 @@
     "image": "assets/products/laptop-010/main.webp",
     "placeholder": "💻",
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "ASUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "ASUS Vivobook Go 15 E1504FA-AS52",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "AMD Ryzen 5 7520U",
@@ -1220,8 +1320,33 @@
     "placeholder": "⚡",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "MSI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "MSI Crosshair 16 HX AI",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core Ultra 9 275HX",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "24 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "24 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,4 ГГц",
         "group": "Процессор"
       },
       {
@@ -1235,14 +1360,9 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "16\" QHD+",
+        "label": "Диагональ экрана",
+        "value": "16″",
         "group": "Экран"
-      },
-      {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5070 8 ГБ",
-        "group": "Графика"
       },
       {
         "label": "Частота экрана",
@@ -1250,36 +1370,30 @@
         "group": "Экран"
       },
       {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5070 Laptop",
+        "group": "Графика"
+      },
+      {
         "label": "ОС",
         "value": "Windows 11",
         "group": "Общие параметры"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
       }
     ],
-    "verifiedSpecs": [
-      {
-        "label": "Платформа",
-        "value": "Crosshair 16 HX AI D2XWX; точный SKU позиции не указан",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Экран",
-        "value": "16\" QHD+ 2560×1440, 240 Гц, IPS-Level, 100% DCI-P3",
-        "group": "Экран"
-      },
-      {
-        "label": "Подсветка",
-        "value": "24-зонная RGB-подсветка клавиатуры",
-        "group": "Клавиатура"
-      },
-      {
-        "label": "Процессор и графика",
-        "value": "Семейство поддерживает Core Ultra 9 275HX и RTX 5070 8 ГБ",
-        "group": "Процессор"
-      }
-    ],
+    "verifiedSpecs": [],
     "identifiers": {
       "family": "Crosshair 16 HX AI D2XWX"
-    }
+    },
+    "description": "Ноутбук MSI Crosshair 16 HX AI. В каталоге указан процессор Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html",
+      "https://www.msi.com/Laptop/Crosshair-16-HX-AI-D2XWX/Specification"
+    ]
   },
   {
     "id": "laptop-012",
@@ -1295,8 +1409,33 @@
     "placeholder": "💻",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Lenovo",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo IdeaPad Slim 3i",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i5-1334U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "12 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,6 ГГц",
         "group": "Процессор"
       },
       {
@@ -1310,14 +1449,14 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" FHD",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "Интегрированная",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -1333,7 +1472,11 @@
     "verifiedSpecs": [],
     "identifiers": {
       "family": "IdeaPad Slim 3 (точная платформа не подтверждена)"
-    }
+    },
+    "description": "Ноутбук Lenovo IdeaPad Slim 3i. В каталоге указан процессор Intel Core i5-1334U. Объём оперативной памяти — 8 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/232143/intel-core-i51334u-processor-12m-cache-up-to-4-60-ghz/specifications.html"
+    ]
   },
   {
     "id": "mono-001",
@@ -1428,6 +1571,16 @@
       "modelNumber": "HP-27-CR0008L"
     },
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP 27-cr0008l",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "Intel Core i5-1334U",
@@ -7215,6 +7368,16 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "DAHUA",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Dahua DHI-LM19-A200",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
         "value": "19,5″",
         "group": "Экран"
@@ -7317,6 +7480,16 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP 524sw",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
         "value": "23,8″",
         "group": "Экран"
@@ -7398,6 +7571,16 @@
     "image": "images/products/monitors-5/main.webp",
     "placeholder": null,
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP V24v G5",
+        "group": "Общие параметры"
+      },
       {
         "label": "Диагональ",
         "value": "23,8″",
@@ -7481,6 +7664,16 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP M22f",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
         "value": "21,5″",
         "group": "Экран"
@@ -7537,6 +7730,16 @@
     "image": "images/products/monitors-7/main.webp",
     "placeholder": null,
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "PHILIPS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Philips 27E2N1100",
+        "group": "Общие параметры"
+      },
       {
         "label": "Диагональ",
         "value": "27″",
@@ -7640,13 +7843,104 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "PHILIPS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Philips 34B2U3600C-93",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "34 дюймов",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3440×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-8/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3440×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3500:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "4 мс GtG",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI 2.0, DisplayPort 1.4, USB-C",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Высота, наклон, поворот",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "10,41 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "807×287×602 мм",
+        "group": "Габариты"
+      }
+    ],
+    "description": "Монитор Philips 34B2U3600C-93. Разрешение экрана — 3440×1440. Частота обновления — 120 Гц.",
+    "sourceUrls": [
+      "https://www.documents.philips.com/assets/20250124/1f0a86ec85d6450386d2b26f009a8cd1.pdf"
     ]
   },
   {
@@ -7682,13 +7976,84 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "PHILIPS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Philips 24E2N1100",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-10/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "1300:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Наклон −5…20°",
+        "group": "Конструкция"
+      }
+    ],
+    "description": "Монитор Philips 24E2N1100. Разрешение экрана — 1920×1080. Частота обновления — 120 Гц.",
+    "sourceUrls": [
+      "https://www.documents.philips.com/assets/20240709/3bd83c359f134e70ba0bb1a800968e14.pdf"
     ]
   },
   {
@@ -7701,9 +8066,101 @@
     "categoryUrl": "rgw_page_monitors.html",
     "image": "images/products/monitors-11/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP P34hc G4",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3440×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "100 Гц",
+        "group": "Экран"
+      }
+    ],
     "images": [
       "images/products/monitors-11/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3440×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "100 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "250 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3500:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "5 мс GtG с разгоном",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI 2.0, DisplayPort 1.2, USB-C",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Высота 100 мм, наклон −5…21°",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "10,51 кг",
+        "group": "Габариты"
+      }
+    ],
+    "description": "Монитор HP P34hc G4. Разрешение экрана — 3440×1440. Частота обновления — 100 Гц.",
+    "sourceUrls": [
+      "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c06973545"
     ]
   },
   {
@@ -7716,9 +8173,116 @@
     "categoryUrl": "rgw_page_monitors.html",
     "image": "images/products/monitors-12/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "LENOVO",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo Legion R27fc-30",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "240 Гц",
+        "group": "Экран"
+      }
+    ],
     "images": [
       "images/products/monitors-12/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "240 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "350 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "0,5 мс MPRT",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× HDMI 2.1, DisplayPort 1.4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Высота 135 мм, наклон, поворот, портрет",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "6,2 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "610,3×258,8×385,8–520,8 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Максимальная частота экрана",
+        "value": "280 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Цветовой охват sRGB",
+        "value": "99%",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор Lenovo Legion R27fc-30. Разрешение экрана — 1920×1080. Частота обновления — 240 Гц.",
+    "sourceUrls": [
+      "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Legion_R27fc_30_Monitor/Legion_R27fc_30_Monitor_Spec.PDF?v=b0cef2a0-840d-44be-86b9-349a113859d6"
     ]
   },
   {
@@ -7731,9 +8295,111 @@
     "categoryUrl": "rgw_page_monitors.html",
     "image": "images/products/monitors-13/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "LENOVO",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo Legion R27Qc-30",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "2560×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "180 Гц",
+        "group": "Экран"
+      }
+    ],
     "images": [
       "images/products/monitors-13/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "2560×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "180 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "350 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "0,5 мс MPRT",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× HDMI 2.1, DisplayPort 1.4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Высота 120 мм, наклон, поворот, портрет",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "6,1 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "610,4×258,8×385–505 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Цветовой охват sRGB",
+        "value": "99%",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор Lenovo Legion R27Qc-30. Разрешение экрана — 2560×1440. Частота обновления — 180 Гц.",
+    "sourceUrls": [
+      "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Legion_R27qc_30_Monitor/Legion_R27qc_30_Monitor_Spec.PDF?v=fa91d673-7cc3-4f6f-992b-e4e98bdef8e5"
     ]
   },
   {
@@ -7955,13 +8621,104 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "DELL",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Dell E2423H",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-24/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "250 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "5 мс с разгоном",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "VGA, DisplayPort 1.2",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Наклон −5…21°",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "3,85 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "552,64×171×420,35 мм",
+        "group": "Габариты"
+      }
+    ],
+    "description": "Монитор Dell E2423H. Разрешение экрана — 1920×1080. Частота обновления — 60 Гц.",
+    "sourceUrls": [
+      "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-24-monitor-e2423h-datasheet.pdf"
     ]
   },
   {
@@ -7994,13 +8751,104 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "PHILIPS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Philips 242M8",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "144 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-26/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "144 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "250 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "1000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "1 мс MPRT",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI, DisplayPort",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Наклон −5…20°",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "2,97 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "540×185×416 мм",
+        "group": "Габариты"
+      }
+    ],
+    "description": "Монитор Philips 242M8. Разрешение экрана — 1920×1080. Частота обновления — 144 Гц.",
+    "sourceUrls": [
+      "https://www.documents.philips.com/assets/20230530/88af2b34fe2f49c6b437b01200c3c055.pdf"
     ]
   },
   {
@@ -22383,6 +23231,16 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP OmniBook X Flip 16-as0023dx",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core Ultra 7 256V",
         "group": "Процессор"
@@ -22404,7 +23262,7 @@
       },
       {
         "label": "Графика",
-        "value": "Intel Graphics",
+        "value": "Intel Arc 140V",
         "group": "Графика"
       },
       {
@@ -22451,7 +23309,7 @@
       },
       {
         "label": "Графика",
-        "value": "Intel Graphics",
+        "value": "Intel Arc 140V",
         "group": "Графика"
       },
       {
@@ -22493,6 +23351,11 @@
         "label": "Разъёмы",
         "value": "2× USB-A, Thunderbolt 4, USB-C, HDMI 2.1, аудио 3,5 мм",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Сенсорный экран",
+        "value": "Да",
+        "group": "Экран"
       }
     ],
     "identifiers": {
@@ -22546,6 +23409,16 @@
     "image": "images/products/laptop-19/01.webp",
     "placeholder": null,
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP OmniBook 3 16-bu0305dx",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "Intel Core Ultra 5 225U",
@@ -22662,6 +23535,16 @@
         "label": "Разъёмы",
         "value": "2× USB-A, 2× USB-C, HDMI 2.1, аудио 3,5 мм",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Сенсорный экран",
+        "value": "Да",
+        "group": "Экран"
+      },
+      {
+        "label": "Габариты",
+        "value": "358,6×251,7×14,7 мм",
+        "group": "Габариты"
       }
     ],
     "identifiers": {
@@ -22738,6 +23621,16 @@
     "image": "images/products/laptop-22/02.webp",
     "placeholder": null,
     "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP Victus 15-fa2115nia",
+        "group": "Общие параметры"
+      },
       {
         "label": "Процессор",
         "value": "Intel Core 7 240H",

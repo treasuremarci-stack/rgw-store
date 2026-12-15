@@ -17,8 +17,8 @@ const hasCode = (result, code) => result.reasons.some(reason => reason.code === 
 
 test('full catalog audit covers all nine builder categories', () => {
   const audit = compatibility.auditProducts(products);
-  assert.equal(audit.length, 159);
-  assert.ok(audit.some(row => row.id === 'cpu-20' && row.missing.includes('socket')));
+  assert.equal(audit.length, 160);
+  assert.ok(audit.some(row => row.id === 'cpu-19' && row.missing.includes('socket')));
   assert.ok(audit.some(row => row.id === 'gpu-10' && row.missing.length === 0));
 });
 
@@ -90,9 +90,12 @@ test('a high memory heat spreader is checked against cooler clearance', () => {
     kind: 'cooling', coolingType: 'air', socketSupport: ['LGA1700'], heightMm: 150, capacityW: 300,
     ramClearanceMm: 35, powerW: 5
   });
+  const tallMemory = synthetic('tall-memory', 'Оперативная память', {
+    kind: 'memory', memoryType: 'DDR5', formFactor: 'DIMM', capacityGB: 32, moduleCount: 1, speedMTs: 5200, heightMm: 42.2
+  });
   const result = compatibility.evaluateAssembly(new Map([
     ['Процессоры', byId('cpu-012')], ['Материнские платы', byId('mb-001')],
-    ['Оперативная память', byId('ram-005')], ['Охлаждение', cooler]
+    ['Оперативная память', tallMemory], ['Охлаждение', cooler]
   ]));
   assert.equal(result.state, 'bad');
   assert.ok(hasCode(result, 'cooling-memory-clearance'));

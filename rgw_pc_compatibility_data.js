@@ -387,6 +387,9 @@
 
 
 
+
+
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -433,11 +436,11 @@
   set(["ram-011"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16,"speedMTs": 5200,"formFactor": "DIMM"});
   set(["ram-12"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16});
   set(["ram-13"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16});
-  set(["ram-14"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16,"speedMTs": 6000});
-  set(["ram-15"], {"kind": "memory","memoryType": "DDR4","capacityGB": 8,"speedMTs": 3200,"formFactor": "DIMM"});
-  set(["ram-16"], {"kind": "memory","memoryType": "DDR4","capacityGB": 32,"speedMTs": 3200,"formFactor": "DIMM"});
-  set(["ram-17"], {"kind": "memory","memoryType": "DDR4","capacityGB": 32,"speedMTs": 3200,"formFactor": "SO-DIMM"});
-  set(["ram-18"], {"kind": "memory","memoryType": "DDR5","capacityGB": 32,"speedMTs": 5600,"formFactor": "DIMM"});
+  set(["ram-14"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16,"speedMTs": 6000,"moduleCount": 1,"heightMm": 34.9});
+  set(["ram-15"], {"kind": "memory","memoryType": "DDR4","capacityGB": 8,"speedMTs": 3200,"formFactor": "DIMM","moduleCount": 1});
+  set(["ram-16"], {"kind": "memory","memoryType": "DDR4","capacityGB": 32,"speedMTs": 3200,"formFactor": "DIMM","moduleCount": 1});
+  set(["ram-17"], {"kind": "memory","memoryType": "DDR4","capacityGB": 32,"speedMTs": 3200,"formFactor": "SO-DIMM","moduleCount": 1});
+  set(["ram-18"], {"kind": "memory","memoryType": "DDR5","capacityGB": 32,"speedMTs": 5600,"formFactor": "DIMM","moduleCount": 1});
   set(["ssd-001"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
   set(["ssd-002"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
   set(["ssd-003"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
@@ -516,7 +519,19 @@
   set(["cooling-009"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240});
   set(["cooling-010"], {"kind": "cooling","coolingType": "air"});
   set(["cooling-011"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240,"socketSupport": ["LGA1851","AM4","AM5"]});
+  set(["cooling-012"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 360,"socketSupport": ["LGA1700","AM4","AM5"]});
+  set(["cooling-013"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 360,"socketSupport": ["LGA1851","AM4","AM5"]});
+  set(["cooling-014"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 360,"socketSupport": ["LGA1851","AM4","AM5"]});
+  set(["cooling-015"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240,"socketSupport": ["LGA1851","AM4","AM5"]});
+  set(["cooling-018"], {"kind": "cooling","coolingType": "air","socketSupport": ["LGA1200"]});
+  set(["cooling-019"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240,"socketSupport": ["LGA1851","AM4","AM5"]});
+  set(["cooling-020"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 360,"socketSupport": ["LGA1851","AM4","AM5"]});
+  set(["cooling-22"], {"kind": "cooling","coolingType": "air"});
+  set(["cooling-23"], {"kind": "cooling"});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
+  set(["ram-005"], { expo: null });
+  set(["ram-18"], { xmp: null, expo: null });
+  set(["ssd-23"], { storageInterface: null, formFactor: null, mountType: null, m2Length: null, m2Key: null, pcieGen: null });
   // End stage 2 verified component data
 
   const FALLBACK_LABELS = {

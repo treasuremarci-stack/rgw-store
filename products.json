@@ -15440,8 +15440,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "1780 × 1780 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Ручной",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-2",
@@ -15480,8 +15497,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2130 × 2130 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Электрический",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-3",
@@ -15520,8 +15554,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2130 × 2130 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Штатив",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-4",
@@ -15560,8 +15611,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2130 × 2130 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Ручной",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-5",
@@ -15600,8 +15668,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2440 × 2440 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Ручной",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-6",
@@ -15640,8 +15725,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2440 × 2440 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Штатив",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-7",
@@ -15680,8 +15782,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2660 × 1490 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Штатив",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-8",
@@ -15720,8 +15839,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "3050 × 3050 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Электрический",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-9",
@@ -15760,8 +15896,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "3500 × 3500 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Электрический",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-10",
@@ -15959,14 +16112,21 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Стойка для проектора",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000430"
     },
     "images": [],
     "code_1c": "НФ-00000430",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-13",
@@ -15995,11 +16155,18 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Интерактивная доска",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-projectors_screens-13/main.webp"
-    ]
+    ],
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-14",
@@ -16120,8 +16287,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "1780 × 1780 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Штатив",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-16",
@@ -16160,8 +16344,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "2440 × 2440 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Электрический",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-17",
@@ -16200,8 +16401,25 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проекционный экран",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер полотна",
+        "value": "4000 × 3000 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Механизм управления",
+        "value": "Электрический",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "acc-projectors_screens-18",

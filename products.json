@@ -10700,19 +10700,40 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Флеш-накопитель",
+        "group": "Основные параметры"
       },
       {
-        "label": "Ёмкость",
-        "value": "64 ГБ",
-        "group": "Дополнительно"
+        "label": "Объём, ГБ",
+        "value": 64,
+        "group": "Память"
       },
       {
         "label": "Интерфейс",
-        "value": "USB 3.0",
-        "group": "Дополнительно"
+        "value": "USB 3.2 Gen 1, Type-A / Type-C",
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость чтения, МБ/с",
+        "value": 130,
+        "group": "Производительность"
+      },
+      {
+        "label": "Материал",
+        "value": "Металл",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Android, Windows, macOS",
+        "group": "Подключения"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-flash_drives-2/main.webp"
@@ -17897,7 +17918,38 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Стереоколонки",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Каналы",
+        "value": 2,
+        "group": "Звук"
+      },
+      {
+        "label": "Подключение",
+        "value": "3,5 мм",
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      },
+      {
+        "label": "Частотный диапазон",
+        "value": "20–20 000 Гц",
+        "group": "Звук"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "65 × 65 × 105",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/speakers-2/main.webp"
@@ -17925,7 +17977,48 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Стереоколонки",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Каналы",
+        "value": 2,
+        "group": "Звук"
+      },
+      {
+        "label": "Подключение",
+        "value": "3,5 мм / USB",
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB 5 В",
+        "group": "Питание"
+      },
+      {
+        "label": "Мощность RMS, Вт",
+        "value": 5,
+        "group": "Звук"
+      },
+      {
+        "label": "Частотный диапазон",
+        "value": "100–20 000 Гц",
+        "group": "Звук"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "84 × 65 × 79",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 330,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/speakers-3/main.webp"
@@ -19885,14 +19978,50 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Разрешение",
-        "value": "1080p",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Разрешение видео",
+        "value": "1920 × 1080 / 1280 × 720",
+        "group": "Видео"
+      },
+      {
+        "label": "Частота кадров",
+        "value": "30 при 1080p, 60 при 720p",
+        "group": "Видео"
+      },
+      {
+        "label": "Угол обзора, °",
+        "value": 78,
+        "group": "Видео"
+      },
+      {
+        "label": "Фокусировка",
+        "value": "Автофокус",
+        "group": "Видео"
+      },
+      {
+        "label": "Микрофон",
+        "value": "Встроенный стерео",
+        "group": "Звук"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB 2.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Крепление",
+        "value": "На монитор / штатив",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 1.5,
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/webcams-1/main.webp"
@@ -19918,14 +20047,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Разрешение",
-        "value": "1080p",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Разрешение видео",
+        "value": "1920 × 1080",
+        "group": "Видео"
+      },
+      {
+        "label": "Частота кадров",
+        "value": "30 при 1080p",
+        "group": "Видео"
+      },
+      {
+        "label": "Угол обзора, °",
+        "value": 78,
+        "group": "Видео"
+      },
+      {
+        "label": "Фокусировка",
+        "value": "Автофокус",
+        "group": "Видео"
+      },
+      {
+        "label": "Микрофон",
+        "value": "Встроенный стерео",
+        "group": "Звук"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB",
+        "group": "Подключения"
+      },
+      {
+        "label": "Крепление",
+        "value": "На монитор / штатив",
+        "group": "Конструкция"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/webcams-2/main.webp"
@@ -21975,7 +22135,38 @@
     "image": "images/products/headphones-8/01.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Игровая гарнитура",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "Беспроводное / проводное 3,5 мм",
+        "group": "Подключения"
+      },
+      {
+        "label": "Частотный диапазон",
+        "value": "20–40 000 Гц",
+        "group": "Звук"
+      },
+      {
+        "label": "Микрофон",
+        "value": "Да",
+        "group": "Звук"
+      },
+      {
+        "label": "Автономность, ч",
+        "value": 40,
+        "group": "Питание"
+      },
+      {
+        "label": "Ёмкость аккумулятора, мА·ч",
+        "value": 600,
+        "group": "Питание"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000002"
     },
@@ -22000,7 +22191,33 @@
     "image": "images/products/headphones-9/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Открытые TWS-наушники",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "Bluetooth 5.4",
+        "group": "Подключения"
+      },
+      {
+        "label": "Диаметр динамика, мм",
+        "value": 10,
+        "group": "Звук"
+      },
+      {
+        "label": "Автономность, ч",
+        "value": 7,
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность с футляром, ч",
+        "value": 30,
+        "group": "Питание"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000003"
     },
@@ -22022,7 +22239,48 @@
     "image": "images/products/headphones-10/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Стереогарнитура, накладная",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "3,5 мм",
+        "group": "Подключения"
+      },
+      {
+        "label": "Частотный диапазон",
+        "value": "20–20 000 Гц",
+        "group": "Звук"
+      },
+      {
+        "label": "Сопротивление, Ом",
+        "value": 32,
+        "group": "Звук"
+      },
+      {
+        "label": "Чувствительность",
+        "value": "100 дБ ± 3 дБ",
+        "group": "Звук"
+      },
+      {
+        "label": "Микрофон",
+        "value": "Поворотный",
+        "group": "Звук"
+      },
+      {
+        "label": "Частотный диапазон микрофона",
+        "value": "100–16 000 Гц",
+        "group": "Звук"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 2.35,
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000361"
     },
@@ -22047,7 +22305,43 @@
     "image": "images/products/speakers-4/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Портативная колонка",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "Bluetooth 5.3",
+        "group": "Подключения"
+      },
+      {
+        "label": "Выходная мощность, Вт",
+        "value": 15,
+        "group": "Звук"
+      },
+      {
+        "label": "Частотный диапазон",
+        "value": "70–20 000 Гц",
+        "group": "Звук"
+      },
+      {
+        "label": "Автономность, ч",
+        "value": 15,
+        "group": "Питание"
+      },
+      {
+        "label": "Ёмкость аккумулятора, мА·ч",
+        "value": 2500,
+        "group": "Питание"
+      },
+      {
+        "label": "Вес, г",
+        "value": 550,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000004"
     },
@@ -22238,7 +22532,43 @@
     "image": "images/products/webcams-3/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Разрешение видео",
+        "value": "1280 × 720",
+        "group": "Видео"
+      },
+      {
+        "label": "Частота кадров",
+        "value": "До 30",
+        "group": "Видео"
+      },
+      {
+        "label": "Фокусировка",
+        "value": "Фиксированный",
+        "group": "Видео"
+      },
+      {
+        "label": "Микрофон",
+        "value": "Встроенный, с шумоподавлением",
+        "group": "Звук"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB 2.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Крепление",
+        "value": "На монитор",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 1.5,
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000091"
     },

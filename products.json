@@ -228,7 +228,7 @@
     "images": [
       "assets/products/laptop-001/main.webp"
     ],
-    "description": "Ноутбук Acer Aspire Go 15 AG15-42P-R917. В каталоге указан процессор AMD Ryzen 7 7730U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук Acer Aspire Go 15 AG15-42P-R917. Процессор — AMD Ryzen 7 7730U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.acer.com/us-en/laptops/aspire/aspire-go-amd/pdp/NX.JJHAA.003",
       "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7730u.html"
@@ -327,6 +327,16 @@
         "label": "Видеопамять",
         "value": "8 ГБ",
         "group": "Графика"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS-level",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип видеопамяти",
+        "value": "GDDR7",
+        "group": "Графика"
       }
     ],
     "verifiedSpecs": [],
@@ -336,10 +346,11 @@
     "images": [
       "assets/products/laptop-002/main.webp"
     ],
-    "description": "Ноутбук ASUS ROG Strix G18 G815LM-IS96. В каталоге указан процессор Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
+    "description": "Ноутбук ASUS ROG Strix G18 G815LM-IS96. Процессор — Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html",
-      "https://www.asus.com/us/news/7afc8pdjrowxu3er/"
+      "https://www.asus.com/us/news/7afc8pdjrowxu3er/",
+      "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2025/spec/?config=90NR0TH1-M001M0"
     ]
   },
   {
@@ -652,7 +663,7 @@
       "assets/products/laptop-004/main.webp",
       "assets/products/laptop-004/back.webp"
     ],
-    "description": "Ноутбук Lenovo Legion 5i 16IAX10. В каталоге указан процессор Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
+    "description": "Ноутбук Lenovo Legion 5i 16IAX10. Процессор — Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
     "sourceUrls": [
       "https://psref.lenovo.com/Detail/Legion_5_16IAX10?M=83NX0000US",
       "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html"
@@ -713,6 +724,16 @@
         "group": "Накопители"
       },
       {
+        "label": "Диагональ экрана",
+        "value": "15,3″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1200",
+        "group": "Экран"
+      },
+      {
         "label": "Частота экрана",
         "value": "60 Гц",
         "group": "Экран"
@@ -726,6 +747,16 @@
         "label": "ОС",
         "value": "Windows 11",
         "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× USB-A, USB-C, HDMI, аудио 3,5 мм",
+        "group": "Интерфейсы"
       }
     ],
     "verifiedSpecs": [],
@@ -735,9 +766,10 @@
     "images": [
       "assets/products/laptop-005/main-clean.webp"
     ],
-    "description": "Ноутбук Lenovo IdeaPad Slim 3 15IRH10. В каталоге указан процессор Intel Core i7-13620H. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук Lenovo IdeaPad Slim 3 15IRH10. Процессор — Intel Core i7-13620H. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
-      "https://www.intel.com/content/www/us/en/products/sku/232130/intel-core-i713620h-processor-24m-cache-up-to-4-90-ghz/specifications.html?wapkw=Intel+Core+i7-13620H"
+      "https://www.intel.com/content/www/us/en/products/sku/232130/intel-core-i713620h-processor-24m-cache-up-to-4-90-ghz/specifications.html?wapkw=Intel+Core+i7-13620H",
+      "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Slim_3_15IRH10/IdeaPad_Slim_3_15IRH10_Spec.PDF?v=8a75174d-7d72-48dd-a511-fcec8113b011"
     ]
   },
   {
@@ -979,7 +1011,7 @@
     "images": [
       "assets/products/laptop-006/main.webp"
     ],
-    "description": "Ноутбук HP Victus 15-fa2120nia. В каталоге указан процессор Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP Victus 15-fa2120nia. Процессор — Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.hp.com/emea_middle_east-en/products/laptops/product-details/product-specifications/2103606996",
       "https://www.intel.com/content/www/us/en/products/sku/241653/intel-core-7-processor-240h-24m-cache-up-to-5-20-ghz/specifications.html"
@@ -1089,7 +1121,7 @@
       "assets/products/laptop-007/angle.webp",
       "assets/products/laptop-007/back.webp"
     ],
-    "description": "Ноутбук HP ProBook 450 G10. В каталоге указан процессор Intel Core i5-1335U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP ProBook 450 G10. Процессор — Intel Core i5-1335U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/232153/intel-core-i51335u-processor-12m-cache-up-to-4-60-ghz/specifications.html?wapkw=i5-1335U",
       "https://support.hp.com/us-en/document/ish_7795886-7795930-16"
@@ -1288,7 +1320,7 @@
     "images": [
       "assets/products/laptop-008/main-official.webp"
     ],
-    "description": "Ноутбук HP 15-fd0183wm. В каталоге указан процессор Intel Core 7 150U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP 15-fd0183wm. Процессор — Intel Core 7 150U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://support.hp.com/us-en/product/product-specs/hp-15.6-inch-laptop-pc-15-fd0000/model/2102764698?sku=B4GZ5UA",
       "https://www.intel.com/content/www/us/en/products/sku/236795/intel-core-7-processor-150u-12m-cache-up-to-5-40-ghz/specifications.html"
@@ -1376,7 +1408,7 @@
     "images": [
       "assets/products/laptop-009/main-official.webp"
     ],
-    "description": "Ноутбук Dell 15 LDC15250-5434BLK-PUS. В каталоге указан процессор Intel Core i5-1334U. Объём оперативной памяти — 8 ГБ.",
+    "description": "Ноутбук Dell 15 LDC15250-5434BLK-PUS. Процессор — Intel Core i5-1334U. Объём оперативной памяти — 8 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/232143/intel-core-i51334u-processor-12m-cache-up-to-4-60-ghz/specifications.html",
       "https://www.dell.com/en-gb/shop/Laptop/spd/Dell15LaptopDC15250/dc15250_fixed_009"
@@ -1533,7 +1565,7 @@
       "assets/products/laptop-010/angle.webp",
       "assets/products/laptop-010/back.webp"
     ],
-    "description": "Ноутбук ASUS Vivobook Go 15 E1504FA-AS52. В каталоге указан процессор AMD Ryzen 5 7520U. Объём оперативной памяти — 8 ГБ.",
+    "description": "Ноутбук ASUS Vivobook Go 15 E1504FA-AS52. Процессор — AMD Ryzen 5 7520U. Объём оперативной памяти — 8 ГБ.",
     "sourceUrls": [
       "https://www.asus.com/us/laptops/for-home/vivobook/vivobook-go-15-oled-e1504f/where-to-buy/",
       "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7520u.html"
@@ -1610,6 +1642,11 @@
         "group": "Экран"
       },
       {
+        "label": "Разрешение экрана",
+        "value": "2560×1600",
+        "group": "Экран"
+      },
+      {
         "label": "Частота экрана",
         "value": "240 Гц",
         "group": "Экран"
@@ -1628,13 +1665,33 @@
         "label": "Видеопамять",
         "value": "8 ГБ",
         "group": "Графика"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS-level",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "96 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип видеопамяти",
+        "value": "GDDR7",
+        "group": "Графика"
       }
     ],
     "verifiedSpecs": [],
     "identifiers": {
       "family": "Crosshair 16 HX AI D2XWX"
     },
-    "description": "Ноутбук MSI Crosshair 16 HX AI. В каталоге указан процессор Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
+    "description": "Ноутбук MSI Crosshair 16 HX AI. Процессор — Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html",
       "https://www.msi.com/Laptop/Crosshair-16-HX-AI-D2XWX/Specification"
@@ -1728,7 +1785,7 @@
     "identifiers": {
       "family": "IdeaPad Slim 3 (точная платформа не подтверждена)"
     },
-    "description": "Ноутбук Lenovo IdeaPad Slim 3i. В каталоге указан процессор Intel Core i5-1334U. Объём оперативной памяти — 8 ГБ.",
+    "description": "Ноутбук Lenovo IdeaPad Slim 3i. Процессор — Intel Core i5-1334U. Объём оперативной памяти — 8 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/232143/intel-core-i51334u-processor-12m-cache-up-to-4-60-ghz/specifications.html"
     ]
@@ -1791,7 +1848,7 @@
       "assets/products/mono-001/side.webp",
       "assets/products/mono-001/rear.webp"
     ],
-    "description": "Моноблок HP 200 G4 22 AIO. В каталоге указан процессор Intel Core i3. Объём оперативной памяти — 4 ГБ.",
+    "description": "Моноблок HP 200 G4 22 AIO. Процессор — Intel Core i3. Объём оперативной памяти — 4 ГБ.",
     "sourceUrls": [
       "https://support.hp.com/rs-en/document/ish_1869137-1537860-16"
     ]
@@ -1841,7 +1898,7 @@
       }
     ],
     "verifiedSpecs": [],
-    "description": "Моноблок HP 290. В каталоге указан процессор Intel Core i5. Объём оперативной памяти — 8 ГБ."
+    "description": "Моноблок HP 290. Процессор — Intel Core i5. Объём оперативной памяти — 8 ГБ."
   },
   {
     "id": "mono-003",
@@ -2044,7 +2101,7 @@
       "assets/products/mono-003/angle.webp",
       "assets/products/mono-003/back.webp"
     ],
-    "description": "Моноблок HP 27-cr0008l. В каталоге указан процессор Intel Core i5-1334U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Моноблок HP 27-cr0008l. Процессор — Intel Core i5-1334U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.hp.com/lk-en/products/desktops/product-details/product-specifications/2102883702"
     ]
@@ -2105,7 +2162,7 @@
       "assets/products/mono-004/back.webp",
       "assets/products/mono-004/detail.webp"
     ],
-    "description": "Моноблок Lenovo IdeaCentre AIO 27IRH9. В каталоге указан процессор Intel Core i7. Объём оперативной памяти — 8 ГБ.",
+    "description": "Моноблок Lenovo IdeaCentre AIO 27IRH9. Процессор — Intel Core i7. Объём оперативной памяти — 8 ГБ.",
     "sourceUrls": [
       "https://psref.lenovo.com/Product/IdeaCentre/IdeaCentre_AIO_27IRH9"
     ]
@@ -2167,7 +2224,7 @@
       "assets/products/mono-005/detail.webp",
       "assets/products/mono-005/side.webp"
     ],
-    "description": "Моноблок Lenovo IdeaCentre AIO 27IRH9. В каталоге указан процессор Intel Core i5. Объём оперативной памяти — 16 ГБ.",
+    "description": "Моноблок Lenovo IdeaCentre AIO 27IRH9. Процессор — Intel Core i5. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://psref.lenovo.com/Product/IdeaCentre/IdeaCentre_AIO_27IRH9"
     ]
@@ -2234,7 +2291,7 @@
       "assets/products/mono-006/detail.webp",
       "assets/products/mono-006/side.webp"
     ],
-    "description": "Моноблок MSI PRO AP272P. В каталоге указан процессор Intel Core i5. Объём оперативной памяти — 16 ГБ.",
+    "description": "Моноблок MSI PRO AP272P. Процессор — Intel Core i5. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.msi.com/Business-Productivity-PC/PRO-AP272P-14M"
     ]
@@ -7827,7 +7884,7 @@
   {
     "id": "monitors-3",
     "sku": "НФ-00000293",
-    "name": "Монитор 19 DAHUA DHI-LM19-A200 FHD FHD",
+    "name": "Монитор 19,5 DAHUA DHI-LM19-A200 1600×900",
     "brand": "DAHUA",
     "category": "Мониторы",
     "categoryName": "Мониторы",
@@ -8443,14 +8500,26 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Sharp",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Sharp LC-24LE155M",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "24″",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-9/main.webp"
-    ]
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Sharp LC-24LE155M."
   },
   {
     "id": "monitors-10",
@@ -8908,14 +8977,36 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi 1A P24FBB-RA",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "100 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-14/main.webp"
-    ]
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi 1A P24FBB-RA. Разрешение экрана — 1920×1080. Частота обновления — 100 Гц."
   },
   {
     "id": "monitors-15",
@@ -8929,11 +9020,33 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi X27A",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
         "group": "Экран"
       }
-    ]
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi X27A. Разрешение экрана — 1920×1080. Частота обновления — 120 Гц."
   },
   {
     "id": "monitors-16",
@@ -8947,13 +9060,33 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G34WQ 2026",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "34 дюймов",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Изогнутый экран",
+        "value": "Да",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-16/main.webp"
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi G34WQ 2026.",
+    "sourceUrls": [
+      "https://www.mi.com/redmi-monitors/g34wq-2026"
     ]
   },
   {
@@ -8968,14 +9101,26 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G27U 2024",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-17/main.webp"
-    ]
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi G27U 2024."
   },
   {
     "id": "monitors-18",
@@ -8989,14 +9134,41 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G25",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "24″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "200 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "Fast IPS",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-18/main.webp"
-    ]
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi G25. Разрешение экрана — 1920×1080. Частота обновления — 200 Гц."
   },
   {
     "id": "monitors-19",
@@ -9010,13 +9182,38 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G27Q 320 Hz",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "2560×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "320 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-19/main.webp"
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi G27Q 320 Hz. Разрешение экрана — 2560×1440. Частота обновления — 320 Гц.",
+    "sourceUrls": [
+      "https://www.mi.com/shop/buy/detail?cfrom=search&product_id=23906"
     ]
   },
   {
@@ -9031,13 +9228,38 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G27Q 240 Hz 2026",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "2560×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "240 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-20/main.webp"
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi G27Q 240 Hz 2026. Разрешение экрана — 2560×1440. Частота обновления — 240 Гц.",
+    "sourceUrls": [
+      "https://www.mi.com/shop/buy/detail?product_id=23905"
     ]
   },
   {
@@ -9052,13 +9274,114 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G Pro 27U",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3840×2160",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "Fast IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "160 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-21/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3840×2160",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "Fast IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "160 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "1600 кд/м² (пиковая)",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "1100:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "1 мс",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× HDMI 2.1, DisplayPort 1.4, USB, аудио 3,5 мм",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "75×75 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Высота 120 мм, наклон, поворот, портрет",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "6,8 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "613,3×227,3×521,2 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Цветовой охват sRGB",
+        "value": "100%",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота при 1920×1080",
+        "value": "320 Гц",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор Redmi G Pro 27U. Разрешение экрана — 3840×2160. Частота обновления — 160 Гц.",
+    "sourceUrls": [
+      "https://www.mi.com/redmi-monitors/g-pro-27u/specs"
     ]
   },
   {
@@ -9073,13 +9396,54 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G Pro 27Q",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "180 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-22/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "180 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Подсветка",
+        "value": "Mini LED",
+        "group": "Экран"
+      },
+      {
+        "label": "Зоны подсветки",
+        "value": "1152",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор Redmi G Pro 27Q. Частота обновления — 180 Гц.",
+    "sourceUrls": [
+      "https://www.mi.com/shop/buy/detail?product_id=21189"
     ]
   },
   {
@@ -9094,13 +9458,28 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "REDMI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Redmi G24Q 2026",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "24″",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-23/main.webp"
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор Redmi G24Q 2026.",
+    "sourceUrls": [
+      "https://new-ams.c.mi.com/global/post/1894833"
     ]
   },
   {
@@ -9227,11 +9606,23 @@
     "placeholder": "🖥️",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HKC",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HKC",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
         "group": "Экран"
       }
-    ]
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор HKC."
   },
   {
     "id": "monitors-26",
@@ -23491,7 +23882,23 @@
     "categoryUrl": "rgw_page_monitors.html",
     "image": "images/products/monitors-27/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "AOC",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "AOC 24B36HE",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "23,8″",
+        "group": "Экран"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001118"
@@ -23501,7 +23908,8 @@
     ],
     "code_1c": "НФ-00001118",
     "stock": 31,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Монитор AOC 24B36HE."
   },
   {
     "id": "monitors-28",
@@ -23513,7 +23921,28 @@
     "categoryUrl": "rgw_page_monitors.html",
     "image": "images/products/monitors-28/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "Philips",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Philips 27E2N1110L",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
+        "group": "Экран"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001136"
@@ -23523,7 +23952,8 @@
     ],
     "code_1c": "НФ-00001136",
     "stock": 3,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Монитор Philips 27E2N1110L. Частота обновления — 120 Гц."
   },
   {
     "id": "mice-18",
@@ -23710,6 +24140,21 @@
         "label": "Видеопамять",
         "value": "8 ГБ",
         "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "64 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип видеопамяти",
+        "value": "GDDR7",
+        "group": "Графика"
       }
     ],
     "verifiedSpecs": [],
@@ -23722,7 +24167,7 @@
     "code_1c": "НФ-00001100",
     "stock": 1,
     "availability": "В наличии",
-    "description": "Ноутбук ASUS TUF Gaming A16 FA608UP-A16.R95070. В каталоге указан процессор AMD Ryzen 9 270. Объём оперативной памяти — 32 ГБ.",
+    "description": "Ноутбук ASUS TUF Gaming A16 FA608UP-A16.R95070. Процессор — AMD Ryzen 9 270. Объём оперативной памяти — 32 ГБ.",
     "sourceUrls": [
       "https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-9-270.html",
       "https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a16-2025/techspec/"
@@ -23815,7 +24260,7 @@
     "code_1c": "НФ-00001098",
     "stock": 4,
     "availability": "В наличии",
-    "description": "Ноутбук Dell Alienware LDA15260-7823BLK-PUS. В каталоге указан процессор Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук Dell Alienware LDA15260-7823BLK-PUS. Процессор — Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/241653/intel-core-7-processor-240h-24m-cache-up-to-5-20-ghz/specifications.html",
       "https://www.dell.com/en-us/shop/dell-laptop/alienware-15-gaming-laptop/spd/alienware-15-laptop"
@@ -23908,7 +24353,7 @@
     "code_1c": "НФ-00001090",
     "stock": 13,
     "availability": "В наличии",
-    "description": "Ноутбук Dell 16 Plus 2-in-1 LDB06250-7144BLU-PUS. В каталоге указан процессор Intel Core Ultra 7 256V. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук Dell 16 Plus 2-in-1 LDB06250-7144BLU-PUS. Процессор — Intel Core Ultra 7 256V. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/240954/intel-core-ultra-7-processor-256v-12m-cache-up-to-4-80-ghz/specifications.html",
       "https://www.dell.com/support/product-details/en-us/product/dell-16-plus-2-in-1-laptop-db06250/docs"
@@ -24001,7 +24446,7 @@
     "code_1c": "НФ-00001089",
     "stock": 3,
     "availability": "В наличии",
-    "description": "Ноутбук Dell 15 LDC15250-7427BLK-PUS. В каталоге указан процессор Intel Core i7-1355U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук Dell 15 LDC15250-7427BLK-PUS. Процессор — Intel Core i7-1355U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/232160/intel-core-i71355u-processor-12m-cache-up-to-5-00-ghz/specifications.html?wapkw=1355u",
       "https://www.dell.com/en-us/shop/cty/pdp/spd/dell15laptopdc15250"
@@ -24010,7 +24455,7 @@
   {
     "id": "laptop-17",
     "sku": "НФ-00001092",
-    "name": "Ноутбук HP OMNIBOOK 3 16-AS0023DX X FLIP 2-in-1 ULTRA 7-256V 16GB 1TB TOUCH 2K W11 FHD IPS W11 ECLIP",
+    "name": "Ноутбук HP OMNIBOOK X FLIP 16-AS0023DX 2-in-1 ULTRA 7-256V 16GB 1TB TOUCH 2K W11 FHD IPS W11 ECLIP",
     "brand": "HP",
     "category": "Ноутбуки",
     "categoryName": "Ноутбуки",
@@ -24201,7 +24646,7 @@
     "code_1c": "НФ-00001092",
     "stock": 1,
     "availability": "В наличии",
-    "description": "Ноутбук HP OmniBook X Flip 16-as0023dx. В каталоге указан процессор Intel Core Ultra 7 256V. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP OmniBook X Flip 16-as0023dx. Процессор — Intel Core Ultra 7 256V. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://support.hp.com/lamerica_nsc_carib-en/product/product-specs/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-16-as0000/model/2102686849?sku=B5UH1UA",
       "https://www.intel.com/content/www/us/en/products/sku/240954/intel-core-ultra-7-processor-256v-12m-cache-up-to-4-80-ghz/specifications.html"
@@ -24291,7 +24736,7 @@
     "code_1c": "НФ-00001096",
     "stock": 5,
     "availability": "В наличии",
-    "description": "Ноутбук HP OmniBook 3 16-bu007dx. В каталоге указан процессор Intel Core Ultra 7 255U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP OmniBook 3 16-bu007dx. Процессор — Intel Core Ultra 7 255U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/241860/intel-core-ultra-7-processor-255u-12m-cache-up-to-5-20-ghz/specifications.html"
     ]
@@ -24502,7 +24947,7 @@
     "code_1c": "НФ-00001094",
     "stock": 7,
     "availability": "В наличии",
-    "description": "Ноутбук HP OmniBook 3 16-bu0305dx. В каталоге указан процессор Intel Core Ultra 5 225U. Объём оперативной памяти — 8 ГБ.",
+    "description": "Ноутбук HP OmniBook 3 16-bu0305dx. Процессор — Intel Core Ultra 5 225U. Объём оперативной памяти — 8 ГБ.",
     "sourceUrls": [
       "https://support.hp.com/us-en/product/product-specs/hp-omnibook-3-16-inch-laptop-pc-16-bu0000/model/2103632455?sku=D7NF1UA",
       "https://www.intel.com/content/www/us/en/products/sku/241861/intel-core-ultra-5-processor-225u-12m-cache-up-to-4-80-ghz/specifications.html"
@@ -24606,7 +25051,7 @@
     "code_1c": "НФ-00001093",
     "stock": 1,
     "availability": "В наличии",
-    "description": "Ноутбук HP OmniBook 3 16-bu0315dx. В каталоге указан процессор Intel Core Ultra 5 225U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP OmniBook 3 16-bu0315dx. Процессор — Intel Core Ultra 5 225U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/241861/intel-core-ultra-5-processor-225u-12m-cache-up-to-4-80-ghz/specifications.html"
     ]
@@ -24703,7 +25148,7 @@
     "code_1c": "НФ-00001097",
     "stock": 3,
     "availability": "В наличии",
-    "description": "Ноутбук HP OmniBook 3 17-dg0107dx. В каталоге указан процессор Intel Core Ultra 7 255U. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP OmniBook 3 17-dg0107dx. Процессор — Intel Core Ultra 7 255U. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.intel.com/content/www/us/en/products/sku/241860/intel-core-ultra-7-processor-255u-12m-cache-up-to-5-20-ghz/specifications.html"
     ]
@@ -24912,7 +25357,7 @@
     "code_1c": "НФ-00000906",
     "stock": 1,
     "availability": "В наличии",
-    "description": "Ноутбук HP Victus 15-fa2115nia. В каталоге указан процессор Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
+    "description": "Ноутбук HP Victus 15-fa2115nia. Процессор — Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
     "sourceUrls": [
       "https://www.hp.com/emea_middle_east-en/products/laptops/product-details/product-specifications/2103606985",
       "https://www.intel.com/content/www/us/en/products/sku/241653/intel-core-7-processor-240h-24m-cache-up-to-5-20-ghz/specifications.html"

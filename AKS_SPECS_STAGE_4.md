@@ -290,3 +290,17 @@
 - `strips-3` — Пилот Китай 3m. Точная модель или паспорт не указаны. Параметры из названия. Максимальный ток, мощность и защитные функции не подтверждены.
 - `strips-4` — Пилот Стоичный 8 Портов. Точная модель или паспорт не указаны. Параметры из названия. Максимальный ток, мощность и защитные функции не подтверждены.
 - `strips-5` — Пилот MERCURY 6240U-SCK 5m. Точная модель или паспорт не указаны. Параметры из названия. Максимальный ток, мощность и защитные функции не подтверждены.
+
+### Партия 20
+
+- `access-10` — Aruba instant On AP 11 Access Point. [Источник](https://www.arubainstanton.com/files/DS_AIO_AP11.pdf). 
+- `switches-23` — TP-LINK 5-Port Gigabit Desktop Switch LS1005G. [Источник](https://www.tp-link.com/us/home-networking/5-port-switch/ls1005g/). 
+- `switches-10` — TPLINK SWITCH LS-SF 1005D. [Источник](https://static.tp-link.com/resources/document/TL-SF1005D_V11_Datasheet.pdf). В названии LS-SF 1005D; паспорт TL-SF1005D. Точный префикс проверить на корпусе.
+- `switches-17` — D-Link, DES-1024A /E1B, Неуправляемый коммутатор, Черный, Нет, 24 x RJ45, 24 портов 10/100 Мбит/сек. [Источник](https://www.dlink.com/en/products/des-1024a-24-port-fast-ethernet-unmanaged-switch). 
+- `switches-16` — Коммутатор FS328GP 28 Port Gigabit Smart PoE 24 PoE+ Port 4 x SFP Slots. Точная модель или паспорт не указаны. Параметры из названия; производитель и паспорт FS328GP не подтверждены.
+- `routers-30` — Netcraze Giga NC-1012. [Источник](https://netcraze.ru/ru/netcraze-giga-nc-1012). 
+- `bridges-4` — MikroTik SXT sq Lite 5 ax. [Источник](https://mikrotik.com/product/sxtsq_5ax). Название в каталоге содержит Lite; сверить маркировку с SXTsq 5 ax.
+- `access-5` — Ubiquiti adapter U7 Pro Max. Точная модель или паспорт не указаны. В названии указан адаптер, но U7 Pro Max — точка доступа. Тип и выходные параметры адаптера не установлены.
+- `wifi-11` — Ubiquiti adapter 24v 1a Poe. Точная модель или паспорт не указаны. Номиналы из названия. Стандарт PoE и полярность не подтверждены.
+- `routers-27` — Keenetic Launcher KN-1221-01. [Источник](https://support.keenetic.com/titan/kn-1811/en/20358.html). Справка по классу N300 относится к KN-1221; суффикс 01 требует проверки.
+- `access-3` — Netis WF-2301 150Mbps Wireless N Outdoor Access Point. Точная модель или паспорт не указаны. Параметры из названия. Точное обозначение WF-2301 и паспорт не подтверждены.

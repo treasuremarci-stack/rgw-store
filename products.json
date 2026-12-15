@@ -10543,19 +10543,35 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "SSD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "2 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний SSD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 2000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB",
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость чтения, МБ/с",
+        "value": 1050,
+        "group": "Производительность"
+      },
+      {
+        "label": "Скорость записи, МБ/с",
+        "value": 1000,
+        "group": "Производительность"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-10/main.webp"
@@ -10581,19 +10597,40 @@
         "label": "Производитель",
         "value": "toshiba",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "4 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD, 2,5″",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 4000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      },
+      {
+        "label": "Совместимость",
+        "value": "USB 3.0 / USB 2.0",
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-11/main.webp"
@@ -10619,19 +10656,35 @@
         "label": "Производитель",
         "value": "wd",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "4 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 4000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-12/main.webp"
@@ -10657,19 +10710,35 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "SSD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "1 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний SSD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 1000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB",
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость чтения, МБ/с",
+        "value": 1050,
+        "group": "Производительность"
+      },
+      {
+        "label": "Скорость записи, МБ/с",
+        "value": 1000,
+        "group": "Производительность"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-13/main.webp"
@@ -10695,19 +10764,35 @@
         "label": "Производитель",
         "value": "wd",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "5 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 5000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-14/main.webp"
@@ -10733,24 +10818,40 @@
         "label": "Производитель",
         "value": "seagate",
         "group": "Общие параметры"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
         "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
+        "value": "Настольный HDD с USB-хабом",
+        "group": "Основные параметры"
       },
       {
-        "label": "Ёмкость",
-        "value": "8 ТБ",
-        "group": "Дополнительно"
+        "label": "Объём, ГБ",
+        "value": 8000,
+        "group": "Память"
       },
       {
         "label": "Интерфейс",
-        "value": "USB 3.0",
-        "group": "Дополнительно"
+        "value": "USB 3.0, Micro-B",
+        "group": "Подключения"
+      },
+      {
+        "label": "Количество портов",
+        "value": 2,
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB 3.0 Type-A",
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "Внешний адаптер",
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-15/main.webp"
@@ -19820,24 +19921,40 @@
         "label": "Производитель",
         "value": "baseus",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "USB-A",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-A",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "4",
-        "group": "Дополнительно"
+        "value": 4,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "4 порта",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "4 × USB-A 3.0, USB-C для питания",
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 0.15,
+        "group": "Подключения"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-1/main.webp"
@@ -19863,34 +19980,30 @@
         "label": "Производитель",
         "value": "baseus",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Разъём",
-        "value": "USB-C",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Количество портов",
-        "value": "3",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "HDMI",
-        "value": "Да",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "3 экрана",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 2",
-        "value": "HDMI",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Док-станция",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI, USB-A 2.0 / 3.0, USB-C, RJ45, SD/TF, 3,5 мм",
+        "group": "Подключения"
+      },
+      {
+        "label": "Видеовыход",
+        "value": "3 × HDMI, до 4K 30 Гц",
+        "group": "Видео"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-2/main.webp"
@@ -19916,24 +20029,40 @@
         "label": "Производитель",
         "value": "baseus",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "USB-C",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "4",
-        "group": "Дополнительно"
+        "value": 4,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "4-в-1",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "4 × USB-A 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Материал",
+        "value": "Алюминий",
+        "group": "Конструкция"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-3/main.webp"
@@ -19959,24 +20088,45 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "USB-A",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-A",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "4",
-        "group": "Дополнительно"
+        "value": 4,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "4 порта",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "4 × USB-A 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "96 × 31 × 11",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 34.2,
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-4/main.webp"
@@ -20002,34 +20152,55 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-C хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "USB-C",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "5",
-        "group": "Дополнительно"
+        "value": 5,
+        "group": "Подключения"
       },
       {
-        "label": "HDMI",
-        "value": "Да",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "1 × USB-A 3.2 Gen 1, 2 × USB-A 2.0, HDMI, USB-C PD",
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "5-в-1",
-        "group": "Дополнительно"
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 2",
-        "value": "HDMI",
-        "group": "Дополнительно"
+        "label": "Видеовыход",
+        "value": "HDMI 1.4, 4K 30 Гц",
+        "group": "Видео"
+      },
+      {
+        "label": "Мощность входа PD, Вт",
+        "value": 100,
+        "group": "Питание"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "103 × 32 × 11",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 53,
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-5/main.webp"

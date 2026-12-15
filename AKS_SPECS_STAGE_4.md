@@ -101,3 +101,18 @@
 - `switches-30` — [Куди Cudy FS1026PS1](https://www.cudy.com/products/fs1026ps1-1-0). 8 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 7
+
+- `switches-31` — [Куди Cudy FS108D V5.0](https://www.cudy.com/products/fs108d-5-0). 6 характеристик, включая назначение.
+- `switches-32` — [Куди Cudy GS1010PE](https://www.cudy.com/products/gs1010pe-1-0). 8 характеристик, включая назначение.
+- `switches-33` — [Куди Cudy GS1016](https://www.cudy.com/products/gs1016-2-0). 7 характеристик, включая назначение.
+- `switches-34` — [Куди Cudy GS1016EPS2](https://www.cudy.com/products/gs1016eps2-1-0). 9 характеристик, включая назначение.
+- `switches-35` — [Куди Cudy GS1024 24-Port Gigabit Metal Switch](https://www.cudy.com/products/gs1024-2-0). 7 характеристик, включая назначение.
+- `switches-36` — [Куди Cudy GS1028ES2 26-Port Gigabit Easy-Managed Switch with 2 Combo Ports](https://www.cudy.com/products/gs1028es2-1-0). 7 характеристик, включая назначение.
+- `switches-37` — [Куди Cudy GS105D V5.0](https://www.cudy.com/products/gs105d-5-0). 7 характеристик, включая назначение.
+- `switches-38` — [Куди Cudy GS108D](https://www.cudy.com/products/gs108d-4-0). 7 характеристик, включая назначение.
+- `switches-39` — [Куди Cudy GS2008PS2](https://www.cudy.com/products/gs2008ps2-1-0). 9 характеристик, включая назначение.
+- `switches-40` — [Куди Cudy GS2028PS4-300W](https://www.cudy.com/products/gs2028ps4-1-0). 9 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

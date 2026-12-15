@@ -23737,7 +23737,38 @@
     "image": "images/products/switches-31/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "5V⎓",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "8 × 100 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 1.6,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 1.1904,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 512,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001057"
     },
@@ -23746,7 +23777,10 @@
     ],
     "code_1c": "НФ-00001057",
     "stock": 39,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/fs108d-5-0"
+    ]
   },
   {
     "id": "switches-32",
@@ -23759,7 +23793,48 @@
     "image": "images/products/switches-32/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарт PoE",
+        "value": "The PoE ports comply with IEEE 802.3at/af standards.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "10 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 20,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 14.88,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Мощность блока питания, Вт",
+        "value": 120,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001132"
     },
@@ -23768,7 +23843,10 @@
     ],
     "code_1c": "НФ-00001132",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs1010pe-1-0"
+    ]
   },
   {
     "id": "switches-33",
@@ -23781,7 +23859,43 @@
     "image": "images/products/switches-33/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "90-260V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "16 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 32,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 23.808,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001060"
     },
@@ -23791,7 +23905,10 @@
     ],
     "code_1c": "НФ-00001060",
     "stock": 3,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs1016-2-0"
+    ]
   },
   {
     "id": "switches-34",
@@ -23804,7 +23921,53 @@
     "image": "images/products/switches-34/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарт PoE",
+        "value": "PoE ports support 802.3at/af standards.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "16 × 1000 Мбит/с, 2 × SFP",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 36,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 26.78,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Мощность блока питания, Вт",
+        "value": 200,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001135"
     },
@@ -23814,7 +23977,10 @@
     ],
     "code_1c": "НФ-00001135",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs1016eps2-1-0"
+    ]
   },
   {
     "id": "switches-35",
@@ -23827,7 +23993,43 @@
     "image": "images/products/switches-35/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "90-260V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "24 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 48,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 35.712,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001055"
     },
@@ -23837,7 +24039,10 @@
     ],
     "code_1c": "НФ-00001055",
     "stock": 5,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs1024-2-0"
+    ]
   },
   {
     "id": "switches-36",
@@ -23850,7 +24055,43 @@
     "image": "images/products/switches-36/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "2 × Gigabit combo, 26 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 56,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 41.664,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001056"
     },
@@ -23860,7 +24101,10 @@
     ],
     "code_1c": "НФ-00001056",
     "stock": 5,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs1028es2-1-0"
+    ]
   },
   {
     "id": "switches-37",
@@ -23873,7 +24117,43 @@
     "image": "images/products/switches-37/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "5V⎓0.55A",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "5 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 10,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 7.44,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001058"
     },
@@ -23883,7 +24163,10 @@
     ],
     "code_1c": "НФ-00001058",
     "stock": 56,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs105d-5-0"
+    ]
   },
   {
     "id": "switches-38",
@@ -23896,7 +24179,43 @@
     "image": "images/products/switches-38/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "5V⎓0.55A",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "8 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 16,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 11.904,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001059"
     },
@@ -23906,7 +24225,10 @@
     ],
     "code_1c": "НФ-00001059",
     "stock": 14,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs108d-4-0"
+    ]
   },
   {
     "id": "switches-39",
@@ -23919,7 +24241,53 @@
     "image": "images/products/switches-39/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарт PoE",
+        "value": "PoE ports support 802.3at/af standards.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "8 × 1000 Мбит/с, 2 × SFP",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 20,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 14.88,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Мощность блока питания, Вт",
+        "value": 130,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001133"
     },
@@ -23929,7 +24297,10 @@
     ],
     "code_1c": "НФ-00001133",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs2008ps2-1-0"
+    ]
   },
   {
     "id": "switches-40",
@@ -23942,7 +24313,53 @@
     "image": "images/products/switches-40/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарт PoE",
+        "value": "PoE ports support 802.3at/af standards.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "4 × Gigabit combo",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 56,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 41.664,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Мощность блока питания, Вт",
+        "value": 300,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 4096,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001134"
     },
@@ -23952,7 +24369,10 @@
     ],
     "code_1c": "НФ-00001134",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/gs2028ps4-1-0"
+    ]
   },
   {
     "id": "wifi-17",

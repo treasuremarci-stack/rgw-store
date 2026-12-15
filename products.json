@@ -10057,19 +10057,40 @@
         "label": "Производитель",
         "value": "toshiba",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "2 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD, 2,5″",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 2000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      },
+      {
+        "label": "Совместимость",
+        "value": "USB 3.0 / USB 2.0",
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-1/main.webp"
@@ -10095,19 +10116,40 @@
         "label": "Производитель",
         "value": "toshiba",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "1 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD, 2,5″",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 1000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      },
+      {
+        "label": "Совместимость",
+        "value": "USB 3.0 / USB 2.0",
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-2/main.webp"
@@ -10133,19 +10175,45 @@
         "label": "Производитель",
         "value": "wd",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "8 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Настольный HDD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 8000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1, Micro-B",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "Внешний адаптер",
+        "group": "Питание"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "139,3 × 49 × 170,6",
+        "group": "Габариты"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows, macOS",
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-3/main.webp"
@@ -10171,19 +10239,35 @@
         "label": "Производитель",
         "value": "seagate",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "1 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD, 2,5″",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 1000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-4/main.webp"
@@ -10209,19 +10293,35 @@
         "label": "Производитель",
         "value": "seagate",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "2 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD, 2,5″",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 2000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-5/main.webp"
@@ -10247,19 +10347,35 @@
         "label": "Производитель",
         "value": "seagate",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "4 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD, 2,5″",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 4000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-6/main.webp"
@@ -10285,19 +10401,35 @@
         "label": "Производитель",
         "value": "wd",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "HDD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "2 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний HDD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 2000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 3.2 Gen 1",
+        "group": "Подключения"
+      },
+      {
+        "label": "Пропускная способность интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "USB",
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-7/main.webp"
@@ -10323,19 +10455,25 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "SSD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "512 ГБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний SSD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 512,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB Type-C",
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-8/main.webp"
@@ -10361,19 +10499,25 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "SSD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "1 ТБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Внешний SSD",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 1000,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB Type-C",
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-external_storage-9/main.webp"
@@ -13409,19 +13553,40 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "microSD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "64 ГБ",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "microSDXC",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 64,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "UHS-I",
+        "group": "Подключения"
+      },
+      {
+        "label": "Класс скорости",
+        "value": "Class 10",
+        "group": "Производительность"
+      },
+      {
+        "label": "Скорость чтения, МБ/с",
+        "value": 100,
+        "group": "Производительность"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "15 × 11 × 1",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-memory_cards-3/main.webp"
@@ -13447,24 +13612,50 @@
         "label": "Производитель",
         "value": "lexar",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Тип",
-        "value": "microSD",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "256 ГБ",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Стандарт",
-        "value": "sdxc",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "microSDXC",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 256,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "UHS-I",
+        "group": "Подключения"
+      },
+      {
+        "label": "Класс скорости",
+        "value": "V30, A2",
+        "group": "Производительность"
+      },
+      {
+        "label": "Скорость чтения, МБ/с",
+        "value": 160,
+        "group": "Производительность"
+      },
+      {
+        "label": "Скорость записи, МБ/с",
+        "value": 120,
+        "group": "Производительность"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "15 × 11 × 1",
+        "group": "Габариты"
+      },
+      {
+        "label": "Защита",
+        "value": "IPX7",
+        "group": "Конструкция"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-memory_cards-4/main.webp"
@@ -22846,7 +23037,38 @@
     "image": "images/products/acc-memory_cards-5/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "microSDXC",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Объём, ГБ",
+        "value": 256,
+        "group": "Память"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "UHS-I",
+        "group": "Подключения"
+      },
+      {
+        "label": "Класс скорости",
+        "value": "Class 10",
+        "group": "Производительность"
+      },
+      {
+        "label": "Скорость чтения, МБ/с",
+        "value": 100,
+        "group": "Производительность"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "15 × 11 × 1",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001107"
     },

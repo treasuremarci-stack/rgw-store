@@ -50,3 +50,20 @@
 - `routers-42` — [Кинетик Sprinter SE <KN-3712>](https://keenetic.com/en/keenetic-sprinter-se). 13 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 4
+
+- `mesh-1` — [Роутер TP-LINK Deco M4 ( 3Pack )AC1200 Gigabit Whole Home Mesh Wi-Fi System](https://www.tp-link.com/en/home-networking/deco/deco-m4/). 11 характеристик, включая назначение.
+- `mesh-2` — [Роутер TP-LINK AX55 Dual Band Gigabit AX3000 Wi-Fi 6 OneMesh Router](https://www.tp-link.com/en/home-networking/wifi-router/archer-ax55/). 13 характеристик, включая назначение.
+- `mesh-3` — [Роутер TP LINK AX1500 Wi-Fi 6 OneMesh Broadband Archer AX10](https://www.tp-link.com/en/home-networking/wifi-router/archer-ax10/). 12 характеристик, включая назначение.
+- `mesh-4` — [Роутер TP-LINK Deco X50-4G(1-pack) 4G+ AX3000 Whole Home Mesh Wi-Fi 6](https://www.tp-link.com/en/home-networking/deco/deco-x50-4g/). 11 характеристик, включая назначение.
+- `mesh-6` — [Роутер TP-LINK Deco X50 Poe (3-pack) AX3000 Mesh WiFi 6 System](https://www.tp-link.com/en/home-networking/deco/deco-x50-poe/). 12 характеристик, включая назначение.
+- `mesh-7` — [Роутер TP-LINK DECO X50 5G ROUTER AX3000 ( 1 PACK )](https://www.tp-link.com/en/home-networking/deco/deco-x50-5g/). 10 характеристик, включая назначение.
+- `mesh-8` — [Куди Cudy M1200(3-Pack) AC1200 Wi-Fi Mesh Solution](https://www.cudy.com/products/m1200-1-0). 10 характеристик, включая назначение.
+- `mesh-9` — [Куди Cudy M1300(3-Pack)AC1200 Wi-Fi Gigabit Mesh Solution](https://www.cudy.com/products/m1300-1-0). 10 характеристик, включая назначение.
+- `mesh-10` — [Куди Cudy M1500(3-Pack) AX1500 Gigabit Wi-Fi 6 Mesh Solution](https://www.cudy.com/products/m1500-1-0). 9 характеристик, включая назначение.
+- `mesh-11` — [Куди Cudy M3000(3-Pack) AX3000 Wi-Fi 6 Mesh 2.5G Solution](https://www.cudy.com/products/m3000-1-0). 11 характеристик, включая назначение.
+- `mesh-14` — [Netcraze Challenger SE (NC-3911) Мультигигабитный интернет-центр с Mesh Wi-Fi 6 AX3000, 2 портами 2.](https://keenetic.com/en/keenetic-challenger-se). 13 характеристик, включая назначение.
+- `mesh-17` — [Куди Cudy M3000S(3-Pack) AX3000 Wi-Fi 6 Mesh Solution](https://www.cudy.com/products/m3000s-1-0). 11 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

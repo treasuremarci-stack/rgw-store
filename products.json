@@ -20,18 +20,18 @@
       },
       {
         "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\"",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "AMD Radeon Graphics (встроенная)",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -39,51 +39,126 @@
         "group": "Экран"
       },
       {
+        "label": "Графика",
+        "value": "AMD Radeon Graphics",
+        "group": "Графика"
+      },
+      {
         "label": "ОС",
-        "value": "Windows 11",
+        "value": "Windows 11 Home",
         "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "TN",
+        "group": "Экран"
       }
     ],
     "verifiedSpecs": [
       {
-        "label": "Платформа",
-        "value": "Aspire Go 15 AG15-42P-R917; part number NX.JJHAA.003",
-        "group": "Общие параметры"
+        "label": "Процессор",
+        "value": "AMD Ryzen 7 7730U",
+        "group": "Процессор"
       },
       {
-        "label": "Экран",
-        "value": "1920×1080, TN, ComfyView, 60 Гц, без сенсора",
-        "group": "Экран"
+        "label": "Ядра процессора",
+        "value": "8 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "16 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,5 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
       },
       {
         "label": "Накопитель",
-        "value": "512 ГБ PCIe NVMe 4.0 M.2",
+        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
         "group": "Накопители"
       },
       {
-        "label": "Сеть",
-        "value": "Wi‑Fi 6, Gigabit Ethernet, Bluetooth 5.1+",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "AMD Radeon Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "32 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "TN",
+        "group": "Экран"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6",
         "group": "Интерфейсы"
       },
       {
-        "label": "Порты",
-        "value": "HDMI, 3× USB (A/C)",
+        "label": "Bluetooth",
+        "value": "5.1 или выше",
         "group": "Интерфейсы"
       },
       {
-        "label": "Клавиатура",
-        "value": "Цифровой блок; без подсветки",
-        "group": "Клавиатура"
-      },
-      {
-        "label": "Аккумулятор",
-        "value": "53 Вт·ч; адаптер 65 Вт",
+        "label": "Ёмкость аккумулятора",
+        "value": "53 Вт·ч",
         "group": "Питание"
       },
       {
-        "label": "Цвет и вес",
-        "value": "Pure Silver; 3.92 lb (≈1.78 кг)",
-        "group": "Общие параметры"
+        "label": "Разъёмы",
+        "value": "3× USB-A, USB-C, HDMI, RJ-45, аудио 3,5 мм",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Вес",
+        "value": "1,78 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "363×241×20 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Мощность адаптера",
+        "value": "65 Вт",
+        "group": "Питание"
       }
     ],
     "identifiers": {
@@ -92,6 +167,11 @@
     },
     "images": [
       "assets/products/laptop-001/main.webp"
+    ],
+    "description": "Ноутбук Acer Aspire Go 15 AG15-42P-R917. В каталоге указан процессор AMD Ryzen 7 7730U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.acer.com/us-en/laptops/aspire/aspire-go-amd/pdp/NX.JJHAA.003",
+      "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-7-7730u.html"
     ]
   },
   {
@@ -260,18 +340,18 @@
       },
       {
         "label": "Накопитель",
-        "value": "1 ТБ SSD",
+        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2 2242",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "16\" WQXGA, 500 нит",
+        "label": "Диагональ экрана",
+        "value": "16″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060 8 ГБ",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "2560×1600",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -279,26 +359,41 @@
         "group": "Экран"
       },
       {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5060 Laptop",
+        "group": "Графика"
+      },
+      {
         "label": "ОС",
-        "value": "Windows 11",
+        "value": "Windows 11 Home",
         "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
       }
     ],
     "verifiedSpecs": [
-      {
-        "label": "Модель",
-        "value": "Legion 5 16IAX10, machine type 83NX0000US",
-        "group": "Общие параметры"
-      },
       {
         "label": "Процессор",
         "value": "Intel Core Ultra 9 275HX",
         "group": "Процессор"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060 Laptop GPU, 8 ГБ",
-        "group": "Графика"
+        "label": "Ядра процессора",
+        "value": "24 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "24 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,4 ГГц",
+        "group": "Процессор"
       },
       {
         "label": "Оперативная память",
@@ -307,13 +402,103 @@
       },
       {
         "label": "Накопитель",
-        "value": "1 ТБ SSD",
+        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2 2242",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "16\" WQXGA, 500 нит, 240 Гц",
+        "label": "Диагональ экрана",
+        "value": "16″",
         "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "2560×1600",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "240 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5060 Laptop",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "5600 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "32 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "500 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип видеопамяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ёмкость аккумулятора",
+        "value": "80 Вт·ч",
+        "group": "Питание"
+      },
+      {
+        "label": "Вес",
+        "value": "2,45 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "364,38×268,06×21,69–25,95 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Мощность адаптера",
+        "value": "245 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "3× USB-A, USB-C, Thunderbolt 4, HDMI 2.1, RJ-45, аудио 3,5 мм",
+        "group": "Интерфейсы"
       }
     ],
     "identifiers": {
@@ -323,6 +508,11 @@
     "images": [
       "assets/products/laptop-004/main.webp",
       "assets/products/laptop-004/back.webp"
+    ],
+    "description": "Ноутбук Lenovo Legion 5i 16IAX10. В каталоге указан процессор Intel Core Ultra 9 275HX. Объём оперативной памяти — 32 ГБ.",
+    "sourceUrls": [
+      "https://psref.lenovo.com/Detail/Legion_5_16IAX10?M=83NX0000US",
+      "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html"
     ]
   },
   {
@@ -440,18 +630,18 @@
       },
       {
         "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" FHD IPS",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5050 8 ГБ",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -459,51 +649,141 @@
         "group": "Экран"
       },
       {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5050 Laptop",
+        "group": "Графика"
+      },
+      {
         "label": "ОС",
-        "value": "Windows 11",
+        "value": "FreeDOS 3.0",
         "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
       }
     ],
     "verifiedSpecs": [
-      {
-        "label": "Модель",
-        "value": "Victus 15-fa2120nia; product family D15FCEA",
-        "group": "Общие параметры"
-      },
       {
         "label": "Процессор",
         "value": "Intel Core 7 240H",
         "group": "Процессор"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5050 Laptop GPU, 8 ГБ GDDR7",
-        "group": "Графика"
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "16 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,2 ГГц",
+        "group": "Процессор"
       },
       {
         "label": "Оперативная память",
-        "value": "16 ГБ DDR5-5600",
+        "value": "16 ГБ",
         "group": "Оперативная память"
       },
       {
         "label": "Накопитель",
-        "value": "512 ГБ PCIe Gen4 NVMe M.2 SSD",
+        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" FHD IPS, 144 Гц, 300 нит, 62.5% sRGB, без сенсора",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
       },
       {
-        "label": "Габариты и вес",
-        "value": "35.79 × 25.5 × 2.35 см; 2.29 кг",
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "144 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5050 Laptop",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "FreeDOS 3.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "5600 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип видеопамяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ёмкость аккумулятора",
+        "value": "70 Вт·ч",
+        "group": "Питание"
+      },
+      {
+        "label": "Вес",
+        "value": "2,29 кг",
         "group": "Габариты"
       },
       {
-        "label": "Аккумулятор",
-        "value": "70 Вт·ч",
+        "label": "Габариты",
+        "value": "357,9×255×23,5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Мощность адаптера",
+        "value": "150 Вт",
         "group": "Питание"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× USB-A, USB-C, HDMI 2.1, RJ-45, аудио 3,5 мм",
+        "group": "Интерфейсы"
       }
     ],
     "identifiers": {
@@ -512,6 +792,11 @@
     },
     "images": [
       "assets/products/laptop-006/main.webp"
+    ],
+    "description": "Ноутбук HP Victus 15-fa2120nia. В каталоге указан процессор Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.hp.com/emea_middle_east-en/products/laptops/product-details/product-specifications/2103606996",
+      "https://www.intel.com/content/www/us/en/products/sku/241653/intel-core-7-processor-240h-24m-cache-up-to-5-20-ghz/specifications.html"
     ]
   },
   {
@@ -591,7 +876,7 @@
     "catalogFacts": [
       {
         "label": "Процессор",
-        "value": "Intel Core i7-1355U",
+        "value": "Intel Core 7 150U",
         "group": "Процессор"
       },
       {
@@ -601,41 +886,137 @@
       },
       {
         "label": "Накопитель",
-        "value": "1 ТБ SSD",
+        "value": "1 ТБ SSD PCIe NVMe M.2",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" FHD IPS",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
         "group": "Экран"
       },
       {
         "label": "Графика",
-        "value": "Интегрированная",
+        "value": "Intel Iris Xe Graphics",
         "group": "Графика"
       },
       {
-        "label": "Частота экрана",
-        "value": "60 Гц",
-        "group": "Экран"
-      },
-      {
         "label": "ОС",
-        "value": "Windows 11",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Особенности",
-        "value": "Сканер отпечатка; Silver",
+        "value": "Windows 11 Home",
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core 7 150U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "12 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,4 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "1 ТБ SSD PCIe NVMe M.2",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Iris Xe Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "5200 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ёмкость аккумулятора",
+        "value": "41 Вт·ч",
+        "group": "Питание"
+      },
+      {
+        "label": "Вес",
+        "value": "1,6 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "360×236×19 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Мощность адаптера",
+        "value": "45 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× USB-A, USB-C, HDMI 1.4b, аудио 3,5 мм",
+        "group": "Интерфейсы"
+      }
+    ],
     "identifiers": {
       "modelNumber": "15-FD0183WM"
     },
     "images": [
       "assets/products/laptop-008/main-official.webp"
+    ],
+    "description": "Ноутбук HP 15-fd0183wm. В каталоге указан процессор Intel Core 7 150U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://support.hp.com/us-en/product/product-specs/hp-15.6-inch-laptop-pc-15-fd0000/model/2102764698?sku=B4GZ5UA",
+      "https://www.intel.com/content/www/us/en/products/sku/236795/intel-core-7-processor-150u-12m-cache-up-to-5-40-ghz/specifications.html"
     ]
   },
   {
@@ -721,14 +1102,14 @@
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "15.6\" FHD",
+        "label": "Диагональ экрана",
+        "value": "15,6″",
         "group": "Экран"
       },
       {
-        "label": "Графика",
-        "value": "AMD Radeon Graphics (встроенная)",
-        "group": "Графика"
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
       },
       {
         "label": "Частота экрана",
@@ -736,36 +1117,61 @@
         "group": "Экран"
       },
       {
-        "label": "ОС",
-        "value": "Windows 11",
-        "group": "Общие параметры"
+        "label": "Графика",
+        "value": "AMD Radeon Graphics",
+        "group": "Графика"
       },
       {
-        "label": "Цвет",
-        "value": "Mixed Black",
+        "label": "ОС",
+        "value": "Windows 11 Home",
         "group": "Общие параметры"
       }
     ],
     "verifiedSpecs": [
-      {
-        "label": "Модель",
-        "value": "Vivobook Go 15 E1504FA-AS52; part number 90NB0ZR2-M00FE0",
-        "group": "Общие параметры"
-      },
       {
         "label": "Процессор",
         "value": "AMD Ryzen 5 7520U",
         "group": "Процессор"
       },
       {
-        "label": "Память",
-        "value": "8 ГБ LPDDR5",
+        "label": "Ядра процессора",
+        "value": "4 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "8 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,3 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "8 ГБ",
         "group": "Оперативная память"
       },
       {
         "label": "Накопитель",
-        "value": "512 ГБ M.2 NVMe PCIe 3.0",
+        "value": "512 ГБ SSD",
         "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
       },
       {
         "label": "Графика",
@@ -773,9 +1179,14 @@
         "group": "Графика"
       },
       {
-        "label": "Цвет",
-        "value": "Mixed Black",
+        "label": "ОС",
+        "value": "Windows 11 Home",
         "group": "Общие параметры"
+      },
+      {
+        "label": "Яркость",
+        "value": "250 кд/м²",
+        "group": "Экран"
       }
     ],
     "identifiers": {
@@ -786,6 +1197,11 @@
       "assets/products/laptop-010/main.webp",
       "assets/products/laptop-010/angle.webp",
       "assets/products/laptop-010/back.webp"
+    ],
+    "description": "Ноутбук ASUS Vivobook Go 15 E1504FA-AS52. В каталоге указан процессор AMD Ryzen 5 7520U. Объём оперативной памяти — 8 ГБ.",
+    "sourceUrls": [
+      "https://www.asus.com/us/laptops/for-home/vivobook/vivobook-go-15-oled-e1504f/where-to-buy/",
+      "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7520u.html"
     ]
   },
   {
@@ -1014,7 +1430,7 @@
     "catalogFacts": [
       {
         "label": "Процессор",
-        "value": "Intel Core i5",
+        "value": "Intel Core i5-1334U",
         "group": "Процессор"
       },
       {
@@ -1024,20 +1440,140 @@
       },
       {
         "label": "Накопитель",
-        "value": "512 ГБ",
+        "value": "512 ГБ SSD PCIe NVMe M.2",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "27\"",
+        "label": "Диагональ экрана",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Iris Xe Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "FreeDOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
         "group": "Экран"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core i5-1334U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "12 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,6 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "512 ГБ SSD PCIe NVMe M.2",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Iris Xe Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "FreeDOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "3200 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Вес",
+        "value": "6,42 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "612,5×186,2×440,9 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "Gigabit Ethernet, HDMI",
+        "group": "Интерфейсы"
+      }
+    ],
     "images": [
       "assets/products/mono-003/main.webp",
       "assets/products/mono-003/angle.webp",
       "assets/products/mono-003/back.webp"
+    ],
+    "description": "Моноблок HP 27-cr0008l. В каталоге указан процессор Intel Core i5-1334U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.hp.com/lk-en/products/desktops/product-details/product-specifications/2102883702"
     ]
   },
   {
@@ -6680,12 +7216,93 @@
     "catalogFacts": [
       {
         "label": "Диагональ",
-        "value": "19 дюймов",
+        "value": "19,5″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1600×900",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "TN",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-3/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "19,5″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1600×900",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "TN",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "200 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "600:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "5 мс",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI, VGA",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "есть",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "2,2 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "468×284×41 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Максимальная частота экрана",
+        "value": "75 Гц",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор Dahua DHI-LM19-A200. Разрешение экрана — 1600×900. Частота обновления — 60 Гц.",
+    "sourceUrls": [
+      "https://material.dahuasecurity.com/uploads/soft/20221129/DHI-LM19-A200_Datasheet_2022.11.29.pdf"
     ]
   },
   {
@@ -6701,12 +7318,73 @@
     "catalogFacts": [
       {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-4/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "1500:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "5 мс GtG с разгоном",
+        "group": "Экран"
+      },
+      {
+        "label": "Вес",
+        "value": "2,5 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "535,8×177,2×396,8 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Наклон",
+        "group": "Конструкция"
+      }
+    ],
+    "description": "Монитор HP 524sw. Разрешение экрана — 1920×1080.",
+    "sourceUrls": [
+      "https://pcb.inc.hp.com/dc/api/productsheet/ae-en/2102046759/pdf/94C21AS.pdf"
     ]
   },
   {
@@ -6722,12 +7400,73 @@
     "catalogFacts": [
       {
         "label": "Диагональ",
-        "value": "24 дюймов",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-5/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "23,8″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "250 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "5 мс GtG с разгоном",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI 1.4, VGA",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Наклон",
+        "group": "Конструкция"
+      }
+    ],
+    "description": "Монитор HP V24v G5. Разрешение экрана — 1920×1080. Частота обновления — 60 Гц.",
+    "sourceUrls": [
+      "https://support.hp.com/emea_middle_east-en/product/product-specs/model/2101242632"
     ]
   },
   {
@@ -6743,12 +7482,48 @@
     "catalogFacts": [
       {
         "label": "Диагональ",
-        "value": "22 дюймов",
+        "value": "21,5″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-6/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "21,5″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "1000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "5 мс GtG с разгоном",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор HP M22f. Разрешение экрана — 1920×1080.",
+    "sourceUrls": [
+      "https://support.hp.com/us-en/product/product-specs/hp/2100644765"
     ]
   },
   {
@@ -6764,12 +7539,93 @@
     "catalogFacts": [
       {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-7/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "27″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "120 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "250 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "1000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "4 мс GtG",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "HDMI",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Наклон −5…20°",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Вес",
+        "value": "3,06 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "614×200×457 мм",
+        "group": "Габариты"
+      }
+    ],
+    "description": "Монитор Philips 27E2N1100. Разрешение экрана — 1920×1080. Частота обновления — 120 Гц.",
+    "sourceUrls": [
+      "https://www.documents.philips.com/assets/20250305/9e0dfead03f64a0e81d4b2970133c749.pdf"
     ]
   },
   {
@@ -21525,8 +22381,120 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-17/01.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 7 256V",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 7 256V",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "8 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "8 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,8 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "LPDDR5x",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "8533 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6E",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ёмкость аккумулятора",
+        "value": "68 Вт·ч",
+        "group": "Питание"
+      },
+      {
+        "label": "Мощность адаптера",
+        "value": "65 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× USB-A, Thunderbolt 4, USB-C, HDMI 2.1, аудио 3,5 мм",
+        "group": "Интерфейсы"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001092"
     },
@@ -21536,7 +22504,12 @@
     ],
     "code_1c": "НФ-00001092",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук HP OmniBook X Flip 16-as0023dx. В каталоге указан процессор Intel Core Ultra 7 256V. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://support.hp.com/lamerica_nsc_carib-en/product/product-specs/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-16-as0000/model/2102686849?sku=B5UH1UA",
+      "https://www.intel.com/content/www/us/en/products/sku/240954/intel-core-ultra-7-processor-256v-12m-cache-up-to-4-80-ghz/specifications.html"
+    ]
   },
   {
     "id": "laptop-18",
@@ -21572,8 +22545,125 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-19/01.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 5 225U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "8 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 5 225U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "12 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "14 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,8 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "8 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "Intel Graphics",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "LPDDR5x",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "7467 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "6.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ёмкость аккумулятора",
+        "value": "41 Вт·ч",
+        "group": "Питание"
+      },
+      {
+        "label": "Вес",
+        "value": "1,64 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Мощность адаптера",
+        "value": "45 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× USB-A, 2× USB-C, HDMI 2.1, аудио 3,5 мм",
+        "group": "Интерфейсы"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001094"
     },
@@ -21585,7 +22675,12 @@
     ],
     "code_1c": "НФ-00001094",
     "stock": 7,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук HP OmniBook 3 16-bu0305dx. В каталоге указан процессор Intel Core Ultra 5 225U. Объём оперативной памяти — 8 ГБ.",
+    "sourceUrls": [
+      "https://support.hp.com/us-en/product/product-specs/hp-omnibook-3-16-inch-laptop-pc-16-bu0000/model/2103632455?sku=D7NF1UA",
+      "https://www.intel.com/content/www/us/en/products/sku/241861/intel-core-ultra-5-processor-225u-12m-cache-up-to-4-80-ghz/specifications.html"
+    ]
   },
   {
     "id": "laptop-20",
@@ -21642,8 +22737,155 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-22/02.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core 7 240H",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "1 ТБ SSD PCIe NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "144 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5060 Laptop",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "FreeDOS 3.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Процессор",
+        "value": "Intel Core 7 240H",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "16 ",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,2 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Накопитель",
+        "value": "1 ТБ SSD PCIe NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "144 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5060 Laptop",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "FreeDOS 3.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Скорость памяти",
+        "value": "5600 МТ/с",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип видеопамяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Ёмкость аккумулятора",
+        "value": "70 Вт·ч",
+        "group": "Питание"
+      },
+      {
+        "label": "Вес",
+        "value": "2,29 кг",
+        "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "357,9×255×23,5 мм",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000906"
     },
@@ -21653,7 +22895,12 @@
     ],
     "code_1c": "НФ-00000906",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук HP Victus 15-fa2115nia. В каталоге указан процессор Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.hp.com/emea_middle_east-en/products/laptops/product-details/product-specifications/2103606985",
+      "https://www.intel.com/content/www/us/en/products/sku/241653/intel-core-7-processor-240h-24m-cache-up-to-5-20-ghz/specifications.html"
+    ]
   },
   {
     "id": "ram-12",

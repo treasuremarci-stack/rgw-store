@@ -37,6 +37,7 @@
       const opt=document.createElement("option");opt.value=opt.textContent=value;select.appendChild(opt);
     });
   }
+  const accessoryCategories=new Set(["Клавиатуры","Мыши","Наушники","Колонки","Веб-камеры","Флешки","Карты памяти","Внешние HDD/SSD","USB-хабы","Переходники","Сумки и рюкзаки","Кабели","Прочие аксессуары"]);
   function render(){
     const products=window.AKSCatalogData.products;
     options(category,products.map(p=>p.category));options(brand,products.map(p=>p.brand));
@@ -45,7 +46,11 @@
       const card=document.createElement("article");card.className="product-card";
       Object.assign(card.dataset,{productId:p.id,category:p.category||"",brand:p.brand||"",name:p.name||"",price:""});
       const href="product.html?id="+encodeURIComponent(p.id);
-      const facts=(p.catalogFacts||[]).slice(0,3).map(f=>`<span class="spec">${escape(f.value)}</span>`).join("");
+      const cardFacts=accessoryCategories.has(p.category)&&p.verifiedSpecs?.length ? p.verifiedSpecs : (p.catalogFacts||[]);
+      const facts=cardFacts.slice(0,3).map(f=>{
+        const unit=typeof f.value==="number" && f.label?.match(/, ([^,]+)$/);
+        return `<span class="spec">${escape(f.value+(unit ? " "+unit[1] : ""))}</span>`;
+      }).join("");
       card.innerHTML=`<div class="product-image"><a class="product-page-link" href="${href}"><span class="product-badge">${escape(p.category)}</span><img src="${escape(p.image||"")}" alt="${escape(p.name)}" loading="lazy" decoding="async"></a></div>
         <div class="product-body"><h3 class="product-title"><a class="product-title-link" href="${href}">${escape(p.name)}</a></h3><div class="product-id">SKU: ${escape(p.sku||p.code_1c||"")}</div><div class="specs">${facts}</div>
         <div class="product-foot"><div><div class="product-price" hidden></div><div class="product-stock"></div></div><a class="btn btn-dark product-action" href="${href}">Подробнее</a></div></div>`;

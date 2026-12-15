@@ -227,6 +227,26 @@
     return "pilot-v3";
   }
 
+  function renderAccessoryDescription(product) {
+    const node = $("#productDescriptionText");
+    const categories = new Set(["Клавиатуры","Мыши","Наушники","Колонки","Веб-камеры",
+      "Флешки","Карты памяти","Внешние HDD/SSD","USB-хабы","Переходники",
+      "Сумки и рюкзаки","Кабели","Прочие аксессуары"]);
+    if (!node || !categories.has(product.category) || !product.verifiedSpecs?.length) return false;
+    const preferred = ["Тип","Подключение","Интерфейс","Объём, ГБ","Разрешение сенсора, DPI",
+      "Разрешение видео","Диаметр динамика, мм","Частотный диапазон","Количество портов",
+      "Диагональ ноутбука, дюйм","Вместимость, л"];
+    const facts = preferred.map(label => product.verifiedSpecs.find(item => item.label === label)).filter(Boolean).slice(0, 4);
+    if (!facts.length) return false;
+    const paragraphs = [product.name + "."];
+    facts.forEach(item => {
+      const match = item.label.match(/^(.*), (ГБ|DPI|мм|дюйм|л)$/);
+      paragraphs.push((match ? match[1] : item.label) + " — " + item.value + (match ? " " + match[2] : "") + ".");
+    });
+    node.textContent = paragraphs.join(" ");
+    return true;
+  }
+
   function renderLaptopPilotDescription(product, copy) {
     const descriptionText = $("#productDescriptionText");
     if (!descriptionText) return;
@@ -852,7 +872,7 @@
       categoryLink.textContent = copy.label;
       categoryLink.href = product.categoryUrl || copy.url;
     }
-    renderLaptopPilotDescription(product, copy);
+    if (!renderAccessoryDescription(product)) renderLaptopPilotDescription(product, copy);
 
     const identifiers = product.identifiers || {};
     const modelParts = [identifiers.modelNumber, identifiers.machineType, identifiers.partNumber, identifiers.family].filter(Boolean);

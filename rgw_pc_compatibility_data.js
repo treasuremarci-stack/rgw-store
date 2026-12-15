@@ -42,7 +42,7 @@
   // manufacturer publishes it, not the nominal TDP/base power.
   set(['cpu-001'], {
     kind: 'cpu', socket: 'LGA1700', platform: 'intel-mainstream', generation: 14,
-    maxPowerW: 110, memoryStandards: ['DDR4', 'DDR5'], maxMemoryMTs: 5600,
+    maxPowerW: 110, memoryStandards: ['DDR4', 'DDR5'], maxMemoryMTs: 4800,
     source: ['intelArk']
   });
   set(['cpu-002', 'cpu-004', 'cpu-012', 'cpu-015'], {
@@ -54,7 +54,7 @@
     kind: 'cpu', socket: 'LGA1150', platform: 'intel-mainstream', generation: 4,
     maxPowerW: 84, memoryStandards: ['DDR3'], maxMemoryMTs: 1600, source: ['intelArk']
   });
-  set(['cpu-005', 'cpu-013'], {
+  set(['cpu-013'], {
     kind: 'cpu', socket: 'LGA1155', platform: 'intel-mainstream', generation: 3,
     maxPowerW: 77, memoryStandards: ['DDR3'], maxMemoryMTs: 1600, source: ['intelArk']
   });
@@ -83,13 +83,14 @@
     kind: 'cpu', socket: 'LGA1150', platform: 'intel-mainstream', generation: 4,
     maxPowerW: 54, memoryStandards: ['DDR3'], maxMemoryMTs: 1600, source: ['intelArk']
   });
-  set(['cpu-017', 'cpu-19'], {
+  set(['cpu-017'], {
     kind: 'cpu', socket: 'LGA1851', platform: 'intel-ultra-200s', generation: '200S',
-    maxPowerW: 159, memoryStandards: ['DDR5'], maxMemoryMTs: 6400, source: ['intelUltra']
+    maxPowerW: 121, memoryStandards: ['DDR5'], maxMemoryMTs: 6400, source: ['intelUltra']
   });
+  set(['cpu-20'], { kind: 'cpu', socket: 'LGA1851', platform: 'intel-ultra-200s', generation: '200S', maxPowerW: 250, memoryStandards: ['DDR5'], maxMemoryMTs: 7200, source: ['intelUltra'] });
   set(['cpu-18'], {
     kind: 'cpu', socket: 'LGA1700', platform: 'intel-mainstream', generation: 14,
-    maxPowerW: 154, memoryStandards: ['DDR4', 'DDR5'], maxMemoryMTs: 4800, source: ['intelArk']
+    maxPowerW: 148, memoryStandards: ['DDR4', 'DDR5'], maxMemoryMTs: 4800, source: ['intelArk']
   });
   // cpu-20 is intentionally not guessed: the catalog name is not enough to
   // identify a confirmed retail model and its power limit.

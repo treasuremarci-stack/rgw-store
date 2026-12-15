@@ -13793,14 +13793,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Bluetooth LE / Logi Bolt",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": "400–4000",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 5,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 24,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-5/main.webp"
@@ -13826,14 +13857,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Трекбол",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Bluetooth / Logi Bolt",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": "100–2000",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 5,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 18,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-6/main.webp"
@@ -13859,14 +13921,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Радиоканал 2,4 ГГц, Logitech Unifying",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Лазерный",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 1000,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 7,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "2 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 36,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-7/main.webp"
@@ -13892,14 +13985,20 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная мини-мышь",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Радиоканал 2,4 ГГц, USB-приёмник",
+        "group": "Подключения"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-8/main.webp"
@@ -13948,14 +14047,45 @@
         "label": "Модель",
         "value": "Мышка GALAX SLIDER-03, Gaming mouse, Optical, 7 buttons, 3325",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Игровая",
-        "value": "Да",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Проводная",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 7200,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 7,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подсветка",
+        "value": "RGB",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 1.5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Вес, г",
+        "value": 121.7,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/mice-10/main.webp"
@@ -13981,14 +14111,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Радиоканал 2,4 ГГц, USB-приёмник",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 1000,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 3,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 12,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-11/main.webp"
@@ -14016,7 +14177,43 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "Bluetooth LE / радиоканал 2,4 ГГц",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 1000,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 3,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 18,
+        "group": "Питание"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/mice-12/main.webp"
@@ -14042,14 +14239,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Радиоканал 2,4 ГГц, USB-приёмник",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 1000,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 3,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 12,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-13/main.webp"
@@ -14075,14 +14303,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Радиоканал 2,4 ГГц, USB-приёмник",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 1000,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 3,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 12,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-14/main.webp"
@@ -14108,14 +14367,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Bluetooth LE / Logi Bolt",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": "400–4000",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 5,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 24,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-15/main.webp"
@@ -14141,14 +14431,45 @@
         "label": "Производитель",
         "value": "LOGITECH",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Беспроводная",
+        "group": "Основные параметры"
       },
       {
         "label": "Подключение",
-        "value": "Беспроводное",
-        "group": "Дополнительно"
+        "value": "Радиоканал 2,4 ГГц, USB-приёмник",
+        "group": "Подключения"
+      },
+      {
+        "label": "Тип сенсора",
+        "value": "Оптический",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разрешение сенсора, DPI",
+        "value": 1000,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Количество кнопок",
+        "value": 3,
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "1 × AA",
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность, мес.",
+        "value": 12,
+        "group": "Питание"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/mice-16/main.webp"

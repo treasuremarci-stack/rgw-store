@@ -8246,11 +8246,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "K6",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Воздушное",
         "group": "Охлаждение"
@@ -8262,6 +8257,13 @@
       "images/products/cooling-001/01.webp",
       "images/products/cooling-001/02.webp",
       "images/products/cooling-001/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения Segotep cooler К6. тип охлаждения: Воздушное.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -8279,11 +8281,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "240S RGB",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Жидкостное",
         "group": "Охлаждение"
@@ -8292,11 +8289,6 @@
         "label": "Размер радиатора",
         "value": "240 мм",
         "group": "Охлаждение"
-      },
-      {
-        "label": "Подсветка",
-        "value": "RGB",
-        "group": "Охлаждение"
       }
     ],
     "images": [
@@ -8304,6 +8296,13 @@
       "images/products/cooling-002/01.webp",
       "images/products/cooling-002/02.webp",
       "images/products/cooling-002/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения Segotep water cooler 240S RGB. тип охлаждения: Жидкостное, размер радиатора: 240 мм.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -8321,11 +8320,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "360S RGB",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Жидкостное",
         "group": "Охлаждение"
@@ -8333,11 +8327,6 @@
       {
         "label": "Размер радиатора",
         "value": "360 мм",
-        "group": "Охлаждение"
-      },
-      {
-        "label": "Подсветка",
-        "value": "RGB",
         "group": "Охлаждение"
       }
     ],
@@ -8347,6 +8336,13 @@
       "images/products/cooling-003/02.webp",
       "images/products/cooling-003/03.webp",
       "images/products/cooling-003/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения Segotep water cooler 360S RGB. тип охлаждения: Жидкостное, размер радиатора: 360 мм.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -8364,17 +8360,19 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "INTELL 1700",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Воздушное",
         "group": "Охлаждение"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения INTELL 1700. тип охлаждения: Воздушное.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cooling-005",
@@ -8391,9 +8389,9 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "120S",
-        "group": "Общие параметры"
+        "label": "Тип охлаждения",
+        "value": "Жидкостное",
+        "group": "Охлаждение"
       },
       {
         "label": "Размер радиатора",
@@ -8406,6 +8404,13 @@
       "images/products/cooling-005/01.webp",
       "images/products/cooling-005/02.webp",
       "images/products/cooling-005/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения Segotep 120S Водиной 1 куллера. тип охлаждения: Жидкостное, размер радиатора: 120 мм.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -8422,11 +8427,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "360",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Жидкостное",
         "group": "Охлаждение"
@@ -8437,7 +8437,14 @@
         "group": "Охлаждение"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения 360 водянка. тип охлаждения: Жидкостное, размер радиатора: 360 мм.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cooling-007",
@@ -8451,14 +8458,15 @@
     "identifiers": {
       "family": "Вал Валак"
     },
-    "catalogFacts": [
+    "catalogFacts": [],
+    "images": [],
+    "verifiedSpecs": [
       {
-        "label": "Серия",
-        "value": "Вал Валак",
-        "group": "Общие параметры"
+        "label": "Описание",
+        "value": "Система охлаждения Вал Валак.",
+        "group": "Дополнительно"
       }
-    ],
-    "images": []
+    ]
   },
   {
     "id": "cooling-008",
@@ -8474,17 +8482,19 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "C20 1700",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Воздушное",
         "group": "Охлаждение"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения С20 1700. тип охлаждения: Воздушное.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cooling-009",
@@ -8500,11 +8510,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "240",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Жидкостное",
         "group": "Охлаждение"
@@ -8515,7 +8520,14 @@
         "group": "Охлаждение"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения 240 водянка китай. тип охлаждения: Жидкостное, размер радиатора: 240 мм.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cooling-010",
@@ -8532,17 +8544,19 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "INTELL 775",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Воздушное",
         "group": "Охлаждение"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения INTELL 775. тип охлаждения: Воздушное.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cooling-011",
@@ -8559,14 +8573,64 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "LQ240",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип охлаждения",
         "value": "Жидкостное",
         "group": "Охлаждение"
+      },
+      {
+        "label": "Размер радиатора",
+        "value": "240 мм",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Размеры радиатора",
+        "value": "282×120×27 mm(L×W×H)",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Размеры помпы",
+        "value": "89×76×64 mm(L×W×H)",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Обороты помпы",
+        "value": "3400 RPM±10%",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Размер вентилятора",
+        "value": "120×120×25 mm(L×W×H)",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Обороты вентилятора",
+        "value": "600~2400 RPM±10%",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Воздушный поток",
+        "value": "72.04 CFM",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Шум",
+        "value": "≤38.71 dB(A)",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Разъём вентилятора",
+        "value": "4-pin PWM",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Подсветка",
+        "value": "Addressable RGB LED",
+        "group": "Охлаждение"
+      },
+      {
+        "label": "Поддерживаемые сокеты",
+        "value": "LGA1851/1700/1200/1151/1150/1155",
+        "group": "Совместимость"
       }
     ],
     "images": [
@@ -8574,6 +8638,13 @@
       "images/products/cooling-011/01.webp",
       "images/products/cooling-011/02.webp",
       "images/products/cooling-011/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Система охлаждения LIQUID COOLER LQ240. тип охлаждения: Жидкостное, размер радиатора: 240 мм.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -23631,7 +23702,13 @@
     "image": null,
     "placeholder": "🖥️",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус мини китай.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001129"
     },

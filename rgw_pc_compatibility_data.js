@@ -386,6 +386,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -503,6 +504,18 @@
   set(["cases-016"], {"kind": "case","boardFormFactors": ["ATX","Micro-ATX","Mini-ITX"],"maxCpuCoolerHeightMm": 165,"maxGpuLengthMm": 370,"psuFormFactors": ["ATX"]});
   set(["cases-017"], {"kind": "case","boardFormFactors": ["Micro-ATX","Mini-ITX"]});
   set(["cases-18"], {"kind": "case"});
+  set(["cases-19"], {"kind": "case"});
+  set(["cooling-001"], {"kind": "cooling","coolingType": "air"});
+  set(["cooling-002"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240});
+  set(["cooling-003"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 360});
+  set(["cooling-004"], {"kind": "cooling","coolingType": "air"});
+  set(["cooling-005"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 120});
+  set(["cooling-006"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 360});
+  set(["cooling-007"], {"kind": "cooling"});
+  set(["cooling-008"], {"kind": "cooling","coolingType": "air"});
+  set(["cooling-009"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240});
+  set(["cooling-010"], {"kind": "cooling","coolingType": "air"});
+  set(["cooling-011"], {"kind": "cooling","coolingType": "liquid","radiatorMm": 240,"socketSupport": ["LGA1851","AM4","AM5"]});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

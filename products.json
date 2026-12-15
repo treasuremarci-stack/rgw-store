@@ -16784,12 +16784,81 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 4",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Усиление антенны 2,4 ГГц, дБи",
+        "value": 1.5,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet 100 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Количество USB",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "PoE выход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Порты PoE выхода",
+        "value": "Ether5",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 5,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "113 x 89 x 28mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-18/main.webp",
       "images/products/routers-18/02.webp",
       "images/products/routers-18/03.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/RB951Ui-2nD"
     ]
   },
   {
@@ -16814,12 +16883,51 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Количество USB",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 10,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "113x89x28mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-19/main.webp",
       "images/products/routers-19/02.webp",
       "images/products/routers-19/03.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/RB750Gr3"
     ]
   },
   {
@@ -16844,10 +16952,59 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 10,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP+",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "PoE выход",
+        "value": "Passive PoE up to 57V",
+        "group": "Питание"
+      },
+      {
+        "label": "Порты PoE выхода",
+        "value": "Ether10",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS v7",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 33,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "228 x 120 x 30 mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-20/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/rb4011igs_rm"
     ]
   },
   {
@@ -16872,10 +17029,59 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты Ethernet 100 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Количество USB",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "PoE выход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Порты PoE выхода",
+        "value": "Ether2-Ether5",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 51,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "113x89x28mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-21/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/RB750UPr2"
     ]
   },
   {
@@ -16905,10 +17111,89 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Усиление антенны 2,4 ГГц, дБи",
+        "value": 5.5,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2400,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Усиление антенны 5 ГГц, дБи",
+        "value": 6.5,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Количество USB",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "PoE выход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Порты PoE выхода",
+        "value": "Ether5",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS v7",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 34,
+        "group": "Питание"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-22/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/hap_ax_s"
     ]
   },
   {
@@ -16933,11 +17218,55 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 7,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP+",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Количество USB",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "802.3af/at",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS v7",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 25,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "220 x 125 x 22 mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-23/main.webp",
       "images/products/routers-23/02.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/rb5009ug_s_in"
     ]
   },
   {
@@ -16962,12 +17291,91 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 4",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Усиление антенны 2,4 ГГц, дБи",
+        "value": 1.5,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 433,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Усиление антенны 5 ГГц, дБи",
+        "value": 2,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet 100 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Количество USB",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "PoE выход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Порты PoE выхода",
+        "value": "Ether5",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 20,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "113 x 89 x 28mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-24/main.webp",
       "images/products/routers-24/02.webp",
       "images/products/routers-24/03.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/RB952Ui-5ac2nD"
     ]
   },
   {
@@ -20413,7 +20821,68 @@
     "image": "images/products/routers-25/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2.4 + 5 GHz dual-band: 2 external",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "3 × 100 Mbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "USB",
+        "value": "1 × USB 2.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Адаптер питания",
+        "value": "12 V 1 A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA-PSK; WPA2-PSK, WPA2-Enterprise; WPA3-PSK, WPA3-Enterprise, OWE",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000820"
     },
@@ -20423,7 +20892,10 @@
     ],
     "code_1c": "НФ-00000820",
     "stock": 3,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://keenetic.com/en/keenetic-carrier"
+    ]
   },
   {
     "id": "routers-26",
@@ -20436,7 +20908,78 @@
     "image": "images/products/routers-26/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2402,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2.4 GHz: 2 internal5 GHz: 3 internal",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "4 × 1 Gbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "USB",
+        "value": "1 × USB 3.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "170 mm × 170 mm × 42 mm",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Адаптер питания",
+        "value": "12 V 1.5 A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA-PSK; WPA2-PSK, WPA2-Enterprise; WPA3-PSK, WPA3-Enterprise, OWE",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000823"
     },
@@ -20446,7 +20989,10 @@
     ],
     "code_1c": "НФ-00000823",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://keenetic.com/en/keenetic-hopper-se"
+    ]
   },
   {
     "id": "routers-27",
@@ -20952,7 +21498,63 @@
     "image": "images/products/routers-41/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2.4 GHz: 2 external5 GHz: 2 external",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "4 × 1 Gbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Адаптер питания",
+        "value": "12 V 1 A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA-PSK; WPA2-PSK, WPA2-Enterprise; WPA3-PSK, WPA3-Enterprise, OWE",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000259"
     },
@@ -20961,7 +21563,10 @@
     ],
     "code_1c": "НФ-00000259",
     "stock": 6,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://keenetic.com/en/keenetic-speedster"
+    ]
   },
   {
     "id": "routers-42",
@@ -20974,7 +21579,73 @@
     "image": "images/products/routers-42/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2402,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2.4 GHz: 2 internal5 GHz: 3 internal",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "4 × 1 Gbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "170 mm × 170 mm × 42 mm",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Адаптер питания",
+        "value": "12 V 1 A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA-PSK; WPA2-PSK, WPA2-Enterprise; WPA3-PSK, WPA3-Enterprise, OWE",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000260"
     },
@@ -20983,7 +21654,10 @@
     ],
     "code_1c": "НФ-00000260",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://keenetic.com/en/keenetic-sprinter-se"
+    ]
   },
   {
     "id": "routers-43",

@@ -34,3 +34,19 @@
 - `routers-38` — [TP-LINK WA855RE 300Mbps Wi-Fi Range Extender](https://www.tp-link.com/en/home-networking/range-extender/tl-wa855re/). 4 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 3
+
+- `routers-18` — [MikroTik hAP RB951Ui-2nD](https://mikrotik.com/product/RB951Ui-2nD). 13 характеристик, включая назначение.
+- `routers-19` — [MikroTik Hex RB750Gr3](https://mikrotik.com/product/RB750Gr3). 7 характеристик, включая назначение.
+- `routers-20` — [MikroTik RB4011iGS+RM](https://mikrotik.com/product/rb4011igs_rm). 9 характеристик, включая назначение.
+- `routers-21` — [MikroTik hEx PoE Lite](https://mikrotik.com/product/RB750UPr2). 9 характеристик, включая назначение.
+- `routers-22` — [MikroTik hAP ax S](https://mikrotik.com/product/hap_ax_s). 15 характеристик, включая назначение.
+- `routers-23` — [MikroTik RB5009UG+S+IN](https://mikrotik.com/product/rb5009ug_s_in). 8 характеристик, включая назначение.
+- `routers-24` — [MikroTik hAP ac Lite RB952](https://mikrotik.com/product/RB952Ui-5ac2nD). 15 характеристик, включая назначение.
+- `routers-25` — [Keenetic Carrier KN-1721](https://keenetic.com/en/keenetic-carrier). 12 характеристик, включая назначение.
+- `routers-26` — [Keenetic Hopper SE KN-3812](https://keenetic.com/en/keenetic-hopper-se). 14 характеристик, включая назначение.
+- `routers-41` — [Кинетик Speedster (KN-3013)](https://keenetic.com/en/keenetic-speedster). 11 характеристик, включая назначение.
+- `routers-42` — [Кинетик Sprinter SE <KN-3712>](https://keenetic.com/en/keenetic-sprinter-se). 13 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

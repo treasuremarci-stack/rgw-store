@@ -231,19 +231,38 @@
     const descriptionText = $("#productDescriptionText");
     if (!descriptionText) return;
     const specCategories = new Set(["Принтеры и МФУ", "Картриджи", "Расходные материалы", "Проекторы и экраны", "Аналоговые камеры", "IP-камеры", "Видеорегистраторы", "Домофоны"]);
-    if (specCategories.has(product.category) && product.sourceUrls?.length && product.verifiedSpecs?.length) {
+    if (specCategories.has(product.category) && product.verifiedSpecs?.length) {
       const values = new Map(product.verifiedSpecs.map(item => [item.label, item.value]));
-      const sentences = [
-        ["Технология печати", "Технология печати"],
-        ["Скорость ч/б печати", "Скорость чёрно-белой печати"],
-        ["Нативное разрешение", "Нативное разрешение"],
-        ["Световой поток", "Световой поток"],
-        ["Разрешение камеры", "Разрешение камеры"],
-        ["Тип устройства", "Тип устройства"],
-        ["Код расходника", "Код расходника"],
-        ["Совместимые устройства", "Совместимые устройства"]
-      ].filter(([key]) => values.has(key)).slice(0, 3)
-        .map(([key, title]) => title + " — " + String(values.get(key)).replace(/[.]$/, "") + ".");
+      const sentences = [];
+      const add = (label, key) => {
+        if (values.has(key)) sentences.push(label + " — " + String(values.get(key)).replace(/[.]$/, "") + ".");
+      };
+      if (product.category === "Принтеры и МФУ") {
+        const technology = values.get("Технология печати");
+        const color = values.get("Цветность");
+        if (technology === "Лазерная" || technology === "Струйная" || technology === "Светодиодная") {
+          const adjective = {"Лазерная":"Лазерное","Струйная":"Струйное","Светодиодная":"Светодиодное"}[technology];
+          const purpose = values.has("Тип сканера") ? " с функцией сканирования" : "";
+          const printType = color === "Цветная" ? " для цветной печати" : color === "Монохромная" ? " для чёрно-белой печати" : " печати";
+          sentences.push(adjective + " устройство" + printType + purpose + ".");
+        }
+        add("Скорость чёрно-белой печати", "Скорость ч/б печати");
+        add("Формат бумаги", "Формат бумаги");
+      } else if (product.category === "Проекторы и экраны") {
+        add("Нативное разрешение проектора", "Нативное разрешение");
+        add("Световой поток", "Световой поток");
+        add("Размер полотна экрана", "Размер полотна");
+        add("Механизм управления", "Механизм управления");
+      } else if (["Аналоговые камеры", "IP-камеры"].includes(product.category)) {
+        add("Разрешение камеры", "Разрешение камеры");
+        add("Фокусное расстояние объектива", "Фокусное расстояние");
+        add("Ночная подсветка", "Ночная подсветка");
+      } else {
+        add("Тип устройства", "Тип устройства");
+        add("Код расходника", "Код расходника");
+        add("Совместимые устройства", "Совместимые устройства");
+        add("Количество каналов", "Количество каналов");
+      }
       if (sentences.length) {
         descriptionText.textContent = sentences.join(" ");
         return;

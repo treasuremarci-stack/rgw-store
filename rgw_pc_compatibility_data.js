@@ -380,6 +380,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -413,6 +414,20 @@
   set(["mb-17"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR4","memorySlots": 4,"maxMemoryGB": 128,"m2Slots": 3,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
   set(["mb-18"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR4","memorySlots": 4,"maxMemoryGB": 128,"m2Slots": 3,"sataPorts": 6,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
   set(["mb-19"], {"kind": "motherboard","platform": "intel-ultra-200s","memoryFormFactor": "DIMM","socket": "LGA1851","formFactor": "ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 256,"m2Slots": 4,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": ["200S"]});
+  set(["ram-001"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16,"speedMTs": 3200});
+  set(["ram-002"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16,"speedMTs": 3200,"formFactor": "SO-DIMM"});
+  set(["ram-003"], {"kind": "memory","memoryType": "DDR4","capacityGB": 8,"speedMTs": 3200,"formFactor": "SO-DIMM"});
+  set(["ram-004"], {"kind": "memory","memoryType": "DDR3","capacityGB": 8});
+  set(["ram-005"], {"kind": "memory","memoryType": "DDR5","capacityGB": 32,"speedMTs": 5200,"formFactor": "DIMM","moduleCount": 1,"heightMm": 34.9});
+  set(["ram-006"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16,"speedMTs": 3200});
+  set(["ram-007"], {"kind": "memory","memoryType": "DDR3","capacityGB": 4});
+  set(["ram-008"], {"kind": "memory","memoryType": "DDR5","capacityGB": 8,"speedMTs": 6000,"formFactor": "DIMM"});
+  set(["ram-009"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16,"speedMTs": 3200});
+  set(["ram-010"], {"kind": "memory","memoryType": "DDR4","capacityGB": 8,"speedMTs": 2666});
+  set(["ram-011"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16,"speedMTs": 5200,"formFactor": "DIMM"});
+  set(["ram-12"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16});
+  set(["ram-13"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16});
+  set(["ram-14"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16,"speedMTs": 6000});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

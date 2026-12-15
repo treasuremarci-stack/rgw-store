@@ -5784,21 +5784,33 @@
       {
         "label": "Тип памяти",
         "value": "DDR4",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "16 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "Радиатор",
+        "value": "Есть",
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-001/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4 3200 16 Gb Радиатор. тип памяти: DDR4, объём: 16 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5815,26 +5827,33 @@
       {
         "label": "Тип памяти",
         "value": "DDR4",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "16 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
+        "group": "Память"
       },
       {
         "label": "Форм-фактор",
         "value": "SO-DIMM",
-        "group": "Оперативная память"
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-002/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4 3200 16 Gb Ноутбук. тип памяти: DDR4, объём: 16 ГБ, форм-фактор: SO-DIMM.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5851,26 +5870,33 @@
       {
         "label": "Тип памяти",
         "value": "DDR4",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "8 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
+        "group": "Память"
       },
       {
         "label": "Форм-фактор",
         "value": "SO-DIMM",
-        "group": "Оперативная память"
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-003/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4 3200 8 Gb Ноутбук. тип памяти: DDR4, объём: 8 ГБ, форм-фактор: SO-DIMM.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5886,16 +5912,23 @@
       {
         "label": "Тип памяти",
         "value": "DDR3",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "8 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-004/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Китай DDR3 8 Gb. тип памяти: DDR3, объём: 8 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5913,34 +5946,69 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "Kingston FURY Beast KF552C40BB-32",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип памяти",
         "value": "DDR5",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "32 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "5200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "5200 МТ/с",
+        "group": "Память"
       },
       {
         "label": "Форм-фактор",
-        "value": "UDIMM",
-        "group": "Оперативная память"
+        "value": "DIMM",
+        "group": "Память"
       },
       {
-        "label": "Задержка",
+        "label": "Тайминги",
         "value": "CL40",
-        "group": "Оперативная память"
+        "group": "Память"
+      },
+      {
+        "label": "Артикул производителя",
+        "value": "KF552C40BB-32",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость JEDEC",
+        "value": "4800 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "Профиль XMP",
+        "value": "3.0, 5200 МТ/с CL40-40-40, 1.25 В",
+        "group": "Память"
+      },
+      {
+        "label": "Напряжение JEDEC",
+        "value": "1.1 В",
+        "group": "Память"
+      },
+      {
+        "label": "ECC",
+        "value": "On-die ECC",
+        "group": "Память"
+      },
+      {
+        "label": "Радиатор",
+        "value": "Есть",
+        "group": "Память"
+      },
+      {
+        "label": "Высота",
+        "value": "34.9 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Количество модулей",
+        "value": "1",
+        "group": "Память"
       }
     ],
     "images": [
@@ -5948,6 +6016,13 @@
       "images/products/ram-005/01.webp",
       "images/products/ram-005/02.webp",
       "images/products/ram-005/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Kingston FURY Beast 32 ГБ DDR5 5200. тип памяти: DDR5, объём: 32 ГБ, форм-фактор: DIMM.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5964,21 +6039,28 @@
       {
         "label": "Тип памяти",
         "value": "DDR4",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "16 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-006/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4 3200 16 Gb. тип памяти: DDR4, объём: 16 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5994,16 +6076,23 @@
       {
         "label": "Тип памяти",
         "value": "DDR3",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "4 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-007/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Китай DDR3 4 Gb. тип памяти: DDR3, объём: 4 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6018,24 +6107,24 @@
     "placeholder": null,
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "Lexar THOR",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип памяти",
         "value": "DDR5",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "8 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "6000 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "6000 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "DIMM",
+        "group": "Память"
       }
     ],
     "images": [
@@ -6043,6 +6132,13 @@
       "images/products/ram-008/01.webp",
       "images/products/ram-008/02.webp",
       "images/products/ram-008/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar Thor DDR5 6000 8 Gb. тип памяти: DDR5, объём: 8 ГБ, форм-фактор: DIMM.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6059,21 +6155,28 @@
       {
         "label": "Тип памяти",
         "value": "DDR4",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "16 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-009/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Kingston 16 ГБ DDR4 3200. тип памяти: DDR4, объём: 16 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6090,21 +6193,28 @@
       {
         "label": "Тип памяти",
         "value": "DDR4",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "8 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "2666 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "2666 МТ/с",
+        "group": "Память"
       }
     ],
     "images": [
       "images/products/ram-010/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Kingston 8 ГБ DDR4 2666. тип памяти: DDR4, объём: 8 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6119,24 +6229,24 @@
     "placeholder": null,
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "Kingston FURY Beast",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип памяти",
         "value": "DDR5",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
         "label": "Объём",
         "value": "16 ГБ",
-        "group": "Оперативная память"
+        "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "5200 МГц",
-        "group": "Оперативная память"
+        "label": "Скорость передачи данных",
+        "value": "5200 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "DIMM",
+        "group": "Память"
       }
     ],
     "images": [
@@ -6144,6 +6254,13 @@
       "images/products/ram-011/01.webp",
       "images/products/ram-011/02.webp",
       "images/products/ram-011/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Kingston FURY Beast 16 ГБ DDR5 5200. тип памяти: DDR5, объём: 16 ГБ, форм-фактор: DIMM.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -23779,8 +23896,25 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": null,
     "placeholder": "🧠",
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "16 ГБ",
+        "group": "Память"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Corsair Vengeance DDR4 16 Gb 3200. тип памяти: DDR4, объём: 16 ГБ.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001144"
     },
@@ -23799,8 +23933,25 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": "images/products/ram-13/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Память"
+      },
+      {
+        "label": "Объём",
+        "value": "16 ГБ",
+        "group": "Память"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Corsair Vengeance DDR5 16 Gb 6000. тип памяти: DDR5, объём: 16 ГБ.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001165"
     },
@@ -23821,23 +23972,7 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": "images/products/ram-14/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [
-      {
-        "label": "Производитель",
-        "value": "Kingston",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Модель",
-        "value": "FURY Beast KF560C36BBE2-16",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Артикул производителя",
-        "value": "KF560C36BBE2-16",
-        "group": "Общие параметры"
-      },
+    "catalogFacts": [
       {
         "label": "Тип памяти",
         "value": "DDR5",
@@ -23849,34 +23984,16 @@
         "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "6000 МГц",
+        "label": "Скорость передачи данных",
+        "value": "6000 МТ/с",
         "group": "Память"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
-        "label": "Форм-фактор",
-        "value": "DIMM (UDIMM), 288-pin",
-        "group": "Память"
-      },
-      {
-        "label": "Комплект",
-        "value": "1 модуль (1×16 ГБ)",
-        "group": "Память"
-      },
-      {
-        "label": "Тайминги",
-        "value": "CL36-44-44",
-        "group": "Память"
-      },
-      {
-        "label": "Напряжение",
-        "value": "1.35 В (профиль DDR5-6000)",
-        "group": "Питание"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "288-pin DIMM",
-        "group": "Память"
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Kingston FURY Beast 16 ГБ DDR5 6000. тип памяти: DDR5, объём: 16 ГБ.",
+        "group": "Дополнительно"
       }
     ],
     "identifiers": {

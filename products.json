@@ -29,8 +29,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -71,13 +91,23 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Ryzen 7000",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота процессора",
+        "value": "2 ГГц",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "8 ",
+        "value": "8",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "16 ",
+        "value": "16",
         "group": "Процессор"
       },
       {
@@ -91,8 +121,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -209,13 +259,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "24 ",
+        "value": "24",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "24 ",
+        "value": "24",
         "group": "Процессор"
       },
       {
@@ -229,8 +284,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -307,8 +367,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -372,8 +437,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2 2242",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2 2242",
         "group": "Накопители"
       },
       {
@@ -414,13 +499,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "24 ",
+        "value": "24",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "24 ",
+        "value": "24",
         "group": "Процессор"
       },
       {
@@ -434,8 +524,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2 2242",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2 2242",
         "group": "Накопители"
       },
       {
@@ -574,12 +684,12 @@
       },
       {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "16 ",
+        "value": "16",
         "group": "Процессор"
       },
       {
@@ -593,8 +703,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -655,8 +770,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -697,13 +832,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "16 ",
+        "value": "16",
         "group": "Процессор"
       },
       {
@@ -717,8 +857,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -850,13 +1010,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "13-е поколение",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "12 ",
+        "value": "12",
         "group": "Процессор"
       },
       {
@@ -870,8 +1035,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -955,8 +1125,23 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -987,13 +1172,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Series 1",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "12 ",
+        "value": "12",
         "group": "Процессор"
       },
       {
@@ -1007,8 +1197,23 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -1114,13 +1319,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "13-е поколение",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "12 ",
+        "value": "12",
         "group": "Процессор"
       },
       {
@@ -1134,8 +1344,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -1197,8 +1412,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -1234,13 +1454,23 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Ryzen 7000",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота процессора",
+        "value": "2,8 ГГц",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "4 ",
+        "value": "4",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "8 ",
+        "value": "8",
         "group": "Процессор"
       },
       {
@@ -1254,8 +1484,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -1335,13 +1570,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "24 ",
+        "value": "24",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "24 ",
+        "value": "24",
         "group": "Процессор"
       },
       {
@@ -1355,8 +1595,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "2 ТБ SSD",
+        "label": "Объём накопителя",
+        "value": "2 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -1424,13 +1669,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "13-е поколение",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "12 ",
+        "value": "12",
         "group": "Процессор"
       },
       {
@@ -1444,8 +1694,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       },
       {
@@ -1492,6 +1747,16 @@
     },
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP 200 G4 22 AIO",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i3",
         "group": "Процессор"
@@ -1502,13 +1767,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
+        "label": "Объём накопителя",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "21.5\"",
+        "label": "Диагональ экрана",
+        "value": "21,5″",
         "group": "Экран"
       },
       {
@@ -1525,6 +1790,10 @@
       "assets/products/mono-001/detail.webp",
       "assets/products/mono-001/side.webp",
       "assets/products/mono-001/rear.webp"
+    ],
+    "description": "Моноблок HP 200 G4 22 AIO. В каталоге указан процессор Intel Core i3. Объём оперативной памяти — 4 ГБ.",
+    "sourceUrls": [
+      "https://support.hp.com/rs-en/document/ish_1869137-1537860-16"
     ]
   },
   {
@@ -1541,6 +1810,16 @@
     },
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP 290",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i5",
         "group": "Процессор"
@@ -1551,12 +1830,18 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
         "group": "Накопители"
       }
     ],
-    "verifiedSpecs": []
+    "verifiedSpecs": [],
+    "description": "Моноблок HP 290. В каталоге указан процессор Intel Core i5. Объём оперативной памяти — 8 ГБ."
   },
   {
     "id": "mono-003",
@@ -1592,8 +1877,23 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -1629,13 +1929,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "13-е поколение",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "12 ",
+        "value": "12",
         "group": "Процессор"
       },
       {
@@ -1649,8 +1954,23 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -1743,6 +2063,16 @@
     },
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Lenovo",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo IdeaCentre AIO 27IRH9",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i7",
         "group": "Процессор"
@@ -1753,13 +2083,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
+        "label": "Объём накопителя",
         "value": "512 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "27\"",
+        "label": "Диагональ экрана",
+        "value": "27″",
         "group": "Экран"
       },
       {
@@ -1774,6 +2104,10 @@
       "assets/products/mono-004/angle.webp",
       "assets/products/mono-004/back.webp",
       "assets/products/mono-004/detail.webp"
+    ],
+    "description": "Моноблок Lenovo IdeaCentre AIO 27IRH9. В каталоге указан процессор Intel Core i7. Объём оперативной памяти — 8 ГБ.",
+    "sourceUrls": [
+      "https://psref.lenovo.com/Product/IdeaCentre/IdeaCentre_AIO_27IRH9"
     ]
   },
   {
@@ -1790,6 +2124,16 @@
     },
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "Lenovo",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Lenovo IdeaCentre AIO 27IRH9",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i5",
         "group": "Процессор"
@@ -1800,13 +2144,13 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
+        "label": "Объём накопителя",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "27\"",
+        "label": "Диагональ экрана",
+        "value": "27″",
         "group": "Экран"
       },
       {
@@ -1822,6 +2166,10 @@
       "assets/products/mono-005/back.webp",
       "assets/products/mono-005/detail.webp",
       "assets/products/mono-005/side.webp"
+    ],
+    "description": "Моноблок Lenovo IdeaCentre AIO 27IRH9. В каталоге указан процессор Intel Core i5. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://psref.lenovo.com/Product/IdeaCentre/IdeaCentre_AIO_27IRH9"
     ]
   },
   {
@@ -1838,6 +2186,16 @@
     },
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "MSI",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "MSI PRO AP272P",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Процессор",
         "value": "Intel Core i5",
         "group": "Процессор"
@@ -1848,13 +2206,18 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
+        "label": "Объём накопителя",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Экран",
-        "value": "27\"",
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "27″",
         "group": "Экран"
       },
       {
@@ -1870,6 +2233,10 @@
       "assets/products/mono-006/back.webp",
       "assets/products/mono-006/detail.webp",
       "assets/products/mono-006/side.webp"
+    ],
+    "description": "Моноблок MSI PRO AP272P. В каталоге указан процессор Intel Core i5. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.msi.com/Business-Productivity-PC/PRO-AP272P-14M"
     ]
   },
   {
@@ -7329,13 +7696,99 @@
     "placeholder": null,
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "AOC",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "AOC CU34G10X",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "34 дюймов",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3440×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "165 Гц",
         "group": "Экран"
       }
     ],
     "images": [
       "images/products/monitors-1/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Диагональ",
+        "value": "34″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "3440×1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "VA",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "165 Гц",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость",
+        "value": "300 кд/м²",
+        "group": "Экран"
+      },
+      {
+        "label": "Контрастность",
+        "value": "3000:1",
+        "group": "Экран"
+      },
+      {
+        "label": "Время отклика",
+        "value": "1 мс MPRT, 4 мс GtG",
+        "group": "Экран"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "2× HDMI 2.0, 2× DisplayPort 1.4, аудио 3,5 мм",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "VESA",
+        "value": "75×75 мм",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Регулировки подставки",
+        "value": "Высота, наклон, поворот",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Изогнутый экран",
+        "value": "1500R",
+        "group": "Экран"
+      }
+    ],
+    "description": "Монитор AOC CU34G10X. Разрешение экрана — 3440×1440. Частота обновления — 165 Гц.",
+    "sourceUrls": [
+      "https://www.aocmonitor.com.cn/product-14867.html?type=download"
     ]
   },
   {
@@ -7350,10 +7803,25 @@
     "placeholder": "🖥️",
     "catalogFacts": [
       {
+        "label": "Производитель",
+        "value": "ASUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "ASUS TUF Gaming",
+        "group": "Общие параметры"
+      },
+      {
         "label": "Диагональ",
-        "value": "27 дюймов",
+        "value": "27″",
         "group": "Экран"
       }
+    ],
+    "verifiedSpecs": [],
+    "description": "Монитор ASUS TUF Gaming.",
+    "sourceUrls": [
+      "https://www.asus.com/displays-desktops/monitors/tuf-gaming/"
     ]
   },
   {
@@ -7503,6 +7971,11 @@
         "label": "Тип матрицы",
         "value": "IPS",
         "group": "Экран"
+      },
+      {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
       }
     ],
     "images": [
@@ -7525,6 +7998,11 @@
         "group": "Экран"
       },
       {
+        "label": "Частота экрана",
+        "value": "60 Гц",
+        "group": "Экран"
+      },
+      {
         "label": "Яркость",
         "value": "300 кд/м²",
         "group": "Экран"
@@ -7540,6 +8018,11 @@
         "group": "Экран"
       },
       {
+        "label": "Разъёмы",
+        "value": "HDMI 1.4, VGA",
+        "group": "Интерфейсы"
+      },
+      {
         "label": "Вес",
         "value": "2,5 кг",
         "group": "Габариты"
@@ -7553,9 +8036,14 @@
         "label": "Регулировки подставки",
         "value": "Наклон",
         "group": "Конструкция"
+      },
+      {
+        "label": "Максимальная частота экрана",
+        "value": "100 Гц",
+        "group": "Экран"
       }
     ],
-    "description": "Монитор HP 524sw. Разрешение экрана — 1920×1080.",
+    "description": "Монитор HP 524sw. Разрешение экрана — 1920×1080. Частота обновления — 60 Гц.",
     "sourceUrls": [
       "https://pcb.inc.hp.com/dc/api/productsheet/ae-en/2102046759/pdf/94C21AS.pdf"
     ]
@@ -8156,11 +8644,17 @@
         "label": "Вес",
         "value": "10,51 кг",
         "group": "Габариты"
+      },
+      {
+        "label": "Габариты",
+        "value": "809,4×234,9×518 мм",
+        "group": "Габариты"
       }
     ],
     "description": "Монитор HP P34hc G4. Разрешение экрана — 3440×1440. Частота обновления — 100 Гц.",
     "sourceUrls": [
-      "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c06973545"
+      "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c06973545",
+      "https://www.hp.com/ph-en/products/monitors/product-details/product-specifications/2100185175"
     ]
   },
   {
@@ -23141,7 +23635,83 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-13/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "ASUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "ASUS TUF Gaming A16 FA608UP-A16.R95070",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "AMD Ryzen 9 270",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "Ryzen 200",
+        "group": "Процессор"
+      },
+      {
+        "label": "Базовая частота процессора",
+        "value": "4 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "8",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "16",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,2 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "32 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 5070 Laptop",
+        "group": "Графика"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11 Home",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001100"
@@ -23151,7 +23721,12 @@
     ],
     "code_1c": "НФ-00001100",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук ASUS TUF Gaming A16 FA608UP-A16.R95070. В каталоге указан процессор AMD Ryzen 9 270. Объём оперативной памяти — 32 ГБ.",
+    "sourceUrls": [
+      "https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-9-270.html",
+      "https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a16-2025/techspec/"
+    ]
   },
   {
     "id": "laptop-14",
@@ -23163,7 +23738,73 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-14/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "Dell",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Dell Alienware LDA15260-7823BLK-PUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "Intel Core 7 240H",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "Core Series 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "16",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,2 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce RTX 4050 Laptop",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "6 ГБ",
+        "group": "Графика"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001098"
@@ -23173,7 +23814,12 @@
     ],
     "code_1c": "НФ-00001098",
     "stock": 4,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук Dell Alienware LDA15260-7823BLK-PUS. В каталоге указан процессор Intel Core 7 240H. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/241653/intel-core-7-processor-240h-24m-cache-up-to-5-20-ghz/specifications.html",
+      "https://www.dell.com/en-us/shop/dell-laptop/alienware-15-gaming-laptop/spd/alienware-15-laptop"
+    ]
   },
   {
     "id": "laptop-15",
@@ -23185,7 +23831,73 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-15/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "Dell",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Dell 16 Plus 2-in-1 LDB06250-7144BLU-PUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 7 256V",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "8",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "8",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,8 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Сенсорный экран",
+        "value": "Да",
+        "group": "Экран"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001090"
@@ -23195,7 +23907,12 @@
     ],
     "code_1c": "НФ-00001090",
     "stock": 13,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук Dell 16 Plus 2-in-1 LDB06250-7144BLU-PUS. В каталоге указан процессор Intel Core Ultra 7 256V. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/240954/intel-core-ultra-7-processor-256v-12m-cache-up-to-4-80-ghz/specifications.html",
+      "https://www.dell.com/support/product-details/en-us/product/dell-16-plus-2-in-1-laptop-db06250/docs"
+    ]
   },
   {
     "id": "laptop-16",
@@ -23207,7 +23924,73 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-16/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "Dell",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "Dell 15 LDC15250-7427BLK-PUS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "Intel Core i7-1355U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "13-е поколение",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "10",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "12",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "15,6″",
+        "group": "Экран"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Сенсорный экран",
+        "value": "Да",
+        "group": "Экран"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001089"
@@ -23217,7 +24000,12 @@
     ],
     "code_1c": "НФ-00001089",
     "stock": 3,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук Dell 15 LDC15250-7427BLK-PUS. В каталоге указан процессор Intel Core i7-1355U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/232160/intel-core-i71355u-processor-12m-cache-up-to-5-00-ghz/specifications.html?wapkw=1355u",
+      "https://www.dell.com/en-us/shop/cty/pdp/spd/dell15laptopdc15250"
+    ]
   },
   {
     "id": "laptop-17",
@@ -23251,8 +24039,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -23278,13 +24086,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "8 ",
+        "value": "8",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "8 ",
+        "value": "8",
         "group": "Процессор"
       },
       {
@@ -23298,8 +24111,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -23384,7 +24217,68 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-18/01.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP OmniBook 3 16-bu007dx",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 7 255U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "12",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "14",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,2 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001096"
@@ -23396,7 +24290,11 @@
     ],
     "code_1c": "НФ-00001096",
     "stock": 5,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук HP OmniBook 3 16-bu007dx. В каталоге указан процессор Intel Core Ultra 7 255U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/241860/intel-core-ultra-7-processor-255u-12m-cache-up-to-5-20-ghz/specifications.html"
+    ]
   },
   {
     "id": "laptop-19",
@@ -23430,8 +24328,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -23457,13 +24375,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "12 ",
+        "value": "12",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "14 ",
+        "value": "14",
         "group": "Процессор"
       },
       {
@@ -23477,8 +24400,28 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "512 ГБ SSD PCIe 4.0 NVMe M.2",
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс накопителя",
+        "value": "PCIe 4.0",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
+        "group": "Накопители"
+      },
+      {
+        "label": "Форм-фактор накопителя",
+        "value": "M.2",
         "group": "Накопители"
       },
       {
@@ -23575,7 +24518,83 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-20/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP OmniBook 3 16-bu0315dx",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 5 225U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "12",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "14",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "4,8 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "16″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1200",
+        "group": "Экран"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Сенсорный экран",
+        "value": "Да",
+        "group": "Экран"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001093"
@@ -23586,7 +24605,11 @@
     ],
     "code_1c": "НФ-00001093",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук HP OmniBook 3 16-bu0315dx. В каталоге указан процессор Intel Core Ultra 5 225U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/241861/intel-core-ultra-5-processor-225u-12m-cache-up-to-4-80-ghz/specifications.html"
+    ]
   },
   {
     "id": "laptop-21",
@@ -23598,7 +24621,78 @@
     "categoryUrl": "rgw_page_laptops.html",
     "image": "images/products/laptop-21/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
+    "catalogFacts": [
+      {
+        "label": "Производитель",
+        "value": "HP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Модель",
+        "value": "HP OmniBook 3 17-dg0107dx",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Процессор",
+        "value": "Intel Core Ultra 7 255U",
+        "group": "Процессор"
+      },
+      {
+        "label": "Поколение процессора",
+        "value": "Core Ultra Series 2",
+        "group": "Процессор"
+      },
+      {
+        "label": "Ядра процессора",
+        "value": "12",
+        "group": "Процессор"
+      },
+      {
+        "label": "Потоки процессора",
+        "value": "14",
+        "group": "Процессор"
+      },
+      {
+        "label": "Максимальная частота процессора",
+        "value": "5,2 ГГц",
+        "group": "Процессор"
+      },
+      {
+        "label": "Оперативная память",
+        "value": "16 ГБ",
+        "group": "Оперативная память"
+      },
+      {
+        "label": "Объём накопителя",
+        "value": "512 ГБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Диагональ экрана",
+        "value": "17,3″",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1920×1080",
+        "group": "Экран"
+      },
+      {
+        "label": "ОС",
+        "value": "Windows 11",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      }
+    ],
     "verifiedSpecs": [],
     "identifiers": {
       "code_1c": "НФ-00001097"
@@ -23608,7 +24702,11 @@
     ],
     "code_1c": "НФ-00001097",
     "stock": 3,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "description": "Ноутбук HP OmniBook 3 17-dg0107dx. В каталоге указан процессор Intel Core Ultra 7 255U. Объём оперативной памяти — 16 ГБ.",
+    "sourceUrls": [
+      "https://www.intel.com/content/www/us/en/products/sku/241860/intel-core-ultra-7-processor-255u-12m-cache-up-to-5-20-ghz/specifications.html"
+    ]
   },
   {
     "id": "laptop-22",
@@ -23642,8 +24740,18 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe NVMe",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
         "group": "Накопители"
       },
       {
@@ -23684,13 +24792,18 @@
         "group": "Процессор"
       },
       {
+        "label": "Поколение процессора",
+        "value": "Core Series 2",
+        "group": "Процессор"
+      },
+      {
         "label": "Ядра процессора",
-        "value": "10 ",
+        "value": "10",
         "group": "Процессор"
       },
       {
         "label": "Потоки процессора",
-        "value": "16 ",
+        "value": "16",
         "group": "Процессор"
       },
       {
@@ -23704,8 +24817,18 @@
         "group": "Оперативная память"
       },
       {
-        "label": "Накопитель",
-        "value": "1 ТБ SSD PCIe NVMe",
+        "label": "Объём накопителя",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Тип накопителя",
+        "value": "SSD",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол накопителя",
+        "value": "NVMe",
         "group": "Накопители"
       },
       {

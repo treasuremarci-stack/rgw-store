@@ -2,7 +2,7 @@
 
 Источники приведены для каждой позиции. Указанные в примечаниях расхождения требуют проверки маркировки. Значения из документации оригинального изделия нельзя считать ресурсом стороннего аналога.
 
-Проверено позиций 59 из 111. С подтверждёнными параметрами 57. Позиций с открытыми вопросами 42.
+Проверено позиций 71 из 111. С подтверждёнными параметрами 66. Позиций с открытыми вопросами 53.
 
 ## Распределение категорий
 
@@ -124,14 +124,26 @@
 | cartridges-2 · Картридж Canon cartridge CRG-051D | Тип устройства — Фотобарабан; Код расходника — Canon 051; Совместимые устройства — Canon LBP162dw, MF264dw, MF267dw, MF269dw | [1](https://www.usa.canon.com/shop/p/051-black-drum-cartridge) | В каталоге обозначение 051D. Сверить маркировку барабана, ресурс не подтверждён. |
 | cartridges-3 · Картридж CF219A | Тип устройства — Фотобарабан; Код расходника — HP CF219A (19A); Ресурс оригинала — 12 000 стр. (заявлено HP) | [1](https://www.hp.com/us-en/shop/pdp/hp-19a-original-laserjet-imaging-drum?printer=HP+LaserJet+Ultra+M134a) | — |
 | cartridges-4 · Картридж Xerox 3130 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox Phaser 3130 | [1](https://www.office.xerox.com/latest/XOGPL-08) | Точный код и ёмкость не указаны. |
-| cartridges-5 · Картридж Xerox 3140 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox Phaser 3140 | [1](https://www.office.xerox.com/latest/314BR-014.PDF) | Уточнить стандартный 108R00908 или увеличенный 108R00909. |
-| cartridges-6 · Картридж Xerox 3345 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox WorkCentre 3345 | [1](https://www.shop.xerox.com/catalog/legacy/view/sku/workcentre-3345/) | Уточнить код и ёмкость картриджа. |
+| cartridges-5 · Картридж Xerox 3140 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox Phaser 3140 | [1](https://www.office.xerox.com/latest/314BR-012.PDF) | Уточнить стандартный 108R00908 или увеличенный 108R00909. |
+| cartridges-6 · Картридж Xerox 3345 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox WorkCentre 3345 | [1](https://www.shop.xerox.com/3345-config) | Уточнить код и ёмкость картриджа. |
 | cartridges-7 · Картридж 703A FX-10/12 | Не подтверждены | — | 703A и FX-10/FX-12 требуют проверки фактического кода. |
 | cartridges-8 · Картридж Canon ЕР 27 | Тип устройства — Тонер-картридж; Код расходника — Canon EP-27 | [1](https://www.dns-shop.ru/product/9a59dc6fbba252d7/kartridz-lazernyj-canon-ep-27-cernyj/) | Совместимые устройства и ресурс уточнить по региональному паспорту. |
 | cartridges-9 · Картридж hp 53A | Тип устройства — Тонер-картридж; Код расходника — HP Q7553A (53A); Ресурс оригинала — 3000 стр. (ISO/IEC 19752) | [1](https://www.hp.com/us-en/shop/pdp/hp-53a-black-original-laserjet-toner-cartridge) | — |
 | cartridges-10 · Картридж SAMSUNG MLT-D101S | Тип устройства — Тонер-картридж; Код расходника — Samsung MLT-D101S; Совместимые устройства — Samsung ML-2160, ML-2165, SCX-3400, SCX-3405; Ресурс оригинала — 1500 стр. (ISO/IEC 19752) | [1](https://www.hp.com/gb-en/shop/products/supplies/hp-mlt-d101s-black-original-toner-cartridge-su696a) | — |
 | cartridges-11 · Картридж SAMSUNG MLT-D111S | Тип устройства — Тонер-картридж; Код расходника — Samsung MLT-D111S; Совместимые устройства — Samsung Xpress M2020, M2022, M2070; Ресурс оригинала — 1000 стр. (заявлено HP) | [1](https://www.hp.com/emea_middle_east-en/products/samsung-toner/product-details/17403136) | — |
 | cartridges-12 · Картридж CB435A Asta | Тип устройства — Тонер-картридж; Код расходника — CB435A; Совместимые устройства — HP LaserJet P1002, P1003, P1004, P1005, P1006, P1009; Ресурс по заявлению ASTA — 1500 стр. (стандарт не указан) | [1](https://www.astaoffice.com/product/asta-factory-wholesale-compatible-cb435a-35a-toner-cartridge-for-hp-laser-printer.html) | — |
+| cartridges-13 · Картридж CE505A Asta | Тип устройства — Тонер-картридж; Код расходника — CE505A; Совместимые устройства — HP LaserJet P2030, P2033, P2034, P2035, P2036, P2037, P2050, P2053, P2054, P2055, P2056, P2057 | [1](https://www.astaoffice.com/product/asta-factory-wholesale-compatible-ce505a-05a-toner-cartridge-for-hp-laser-printer.html) | ASTA заявляет 2300 стр., стандарт не указан. |
+| cartridges-14 · Картридж CF217A Asta | Тип устройства — Тонер-картридж; Код расходника — CF217A; Совместимые устройства — HP LaserJet Pro M102, M130; Ресурс оригинала — 1600 стр. (ISO/IEC 19752) | [1](https://www.hp.com/us-en/shop/pdp/hp-17a-black-original-laserjet-toner-cartridge) | Ресурс относится к оригиналу HP, ресурс ASTA не подтверждён. |
+| cartridges-15 · Картридж CF226A 052 Asta | Не подтверждены | — | CF226A и Canon 052 имеют разные коды. Нужна маркировка ASTA. |
+| cartridges-16 · Картридж CRG-047/CF217A | Не подтверждены | — | CRG-047 и CF217A относятся к разным маркам. Уточнить код и исполнение. |
+| cartridges-17 · Картридж CRG-057 Asta | Тип устройства — Тонер-картридж; Код расходника — CRG-057; Совместимые устройства — Canon LBP223dw, LBP226dw, MF443dw, MF445dw | [1](https://www.usa.canon.com/shop/p/057-black-toner-cartridge) | Совместимость и ресурс конкретного аналога ASTA уточнить по упаковке. |
+| cartridges-18 · Картридж HP CF232A | Тип устройства — Фотобарабан; Код расходника — HP CF232A (32A); Совместимые устройства — HP LaserJet Pro M203, M118, M148, M227; Ресурс оригинала — 23 000 стр. (заявлено HP) | [1](https://www.hp.com/us-en/shop/pdp/hp-32a-original-laserjet-imaging-drum) | — |
+| cartridges-19 · Картридж NPG-59 | Тип устройства — Тонер; Код расходника — NPG-59 | [1](https://hk.canon/media/safety-information/pdf/copier/NPG-59-Toner%28Black%29-%28iss4Mar13%29.pdf) | Ресурс и полный список совместимости уточнить по региональному паспорту. |
+| cartridges-20 · Картридж Toner Canon IR2202 | Тип устройства — Тонер; Совместимые устройства — Canon iR2202 | [1](https://files.canon-europe.com/files/soft03-48823/Manual/iR2202_Quick_Guide_RU.pdf) | Код тонера и ресурс не указаны. |
+| cartridges-21 · Картридж Toner Cartridge HP W1500A 150A | Тип устройства — Тонер-картридж; Код расходника — HP W1500A (150A); Совместимые устройства — HP LaserJet M110w, M111a, M111w, MFP M140w, M141w | [1](https://www.hp.com/sg-en/shop/hp-150a-black-original-laserjet-toner-cartridge-w1500a.html) | Коды зависят от региона. Ресурс конкретного изделия не подтверждён. |
+| cartridges-22 · Картридж Toner Cartridge HP 281A | Не подтверждены | — | Обозначение HP 281A не подтверждено. Нужен полный код CF/W с этикетки. |
+| cartridges-23 · Картридж Xerox 106R01531 for WC 3550 | Тип устройства — Тонер-картридж; Код расходника — 106R01531; Совместимые устройства — Xerox WorkCentre 3550 | [1](https://www.dns-shop.ru/product/characteristics/5af4e8daba102ff4/kartridz-lazernyj-sakura-printing-106r01531-cernyj/) | DNS описывает совместимый Sakura Printing. Ресурс и производитель товара АКС не установлены. |
+| cartridges-24 · Картридж Xerox 3325 (106R02312) | Тип устройства — Тонер-картридж; Код расходника — 106R02312; Совместимые устройства — Xerox WorkCentre 3315, 3325 | [1](https://www.dns-shop.ru/product/characteristics/5af4e8f6ba102ff4/kartridz-lazernyj-sakura-printing-106r02312-cernyj-s-cipom/) | DNS описывает совместимый Sakura Printing. Ресурс конкретного изделия не подтверждён. |
 
 ## Проверки интерфейса
 

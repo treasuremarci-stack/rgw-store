@@ -8762,7 +8762,7 @@
       "images/products/cartridges-5/main.webp"
     ],
     "sourceUrls": [
-      "https://www.office.xerox.com/latest/314BR-014.PDF"
+      "https://www.office.xerox.com/latest/314BR-012.PDF"
     ]
   },
   {
@@ -8804,7 +8804,7 @@
       "images/products/cartridges-6/main.webp"
     ],
     "sourceUrls": [
-      "https://www.shop.xerox.com/catalog/legacy/view/sku/workcentre-3345/"
+      "https://www.shop.xerox.com/3345-config"
     ]
   },
   {
@@ -9087,10 +9087,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CE505A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet P2030, P2033, P2034, P2035, P2036, P2037, P2050, P2053, P2054, P2055, P2056, P2057",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-13/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/product/asta-factory-wholesale-compatible-ce505a-05a-toner-cartridge-for-hp-laser-printer.html"
     ]
   },
   {
@@ -9115,10 +9134,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CF217A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet Pro M102, M130",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "1600 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-14/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/us-en/shop/pdp/hp-17a-black-original-laserjet-toner-cartridge"
     ]
   },
   {
@@ -9199,10 +9242,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CRG-057",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP223dw, LBP226dw, MF443dw, MF445dw",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-17/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.usa.canon.com/shop/p/057-black-toner-cartridge"
     ]
   },
   {
@@ -9227,10 +9289,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Фотобарабан",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP CF232A (32A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet Pro M203, M118, M148, M227",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "23 000 стр. (заявлено HP)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-18/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/us-en/shop/pdp/hp-32a-original-laserjet-imaging-drum"
     ]
   },
   {
@@ -9250,10 +9336,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "NPG-59",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-19/main.webp"
+    ],
+    "sourceUrls": [
+      "https://hk.canon/media/safety-information/pdf/copier/NPG-59-Toner%28Black%29-%28iss4Mar13%29.pdf"
     ]
   },
   {
@@ -9278,10 +9378,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon iR2202",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-20/main.webp"
+    ],
+    "sourceUrls": [
+      "https://files.canon-europe.com/files/soft03-48823/Manual/iR2202_Quick_Guide_RU.pdf"
     ]
   },
   {
@@ -9306,10 +9420,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP W1500A (150A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet M110w, M111a, M111w, MFP M140w, M141w",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-21/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/sg-en/shop/hp-150a-black-original-laserjet-toner-cartridge-w1500a.html"
     ]
   },
   {
@@ -9362,10 +9495,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R01531",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox WorkCentre 3550",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-23/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/characteristics/5af4e8daba102ff4/kartridz-lazernyj-sakura-printing-106r01531-cernyj/"
     ]
   },
   {
@@ -9390,10 +9542,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R02312",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox WorkCentre 3315, 3325",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-24/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/characteristics/5af4e8f6ba102ff4/kartridz-lazernyj-sakura-printing-106r02312-cernyj-s-cipom/"
     ]
   },
   {

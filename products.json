@@ -7187,10 +7187,59 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 4",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "5.15~5.85GHz",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet 100 Мбит/с",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Питание",
+        "value": "Пассивное PoE, 16–27 В",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "224 x 79 x 60 mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Усиление антенны, дБи",
+        "value": 13,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Исполнение",
+        "value": "Уличное",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Точка доступа для подключения беспроводных клиентов к сети Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/access-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/pharos-cpe/cpe510/"
     ]
   },
   {
@@ -14659,7 +14708,28 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI Express, 1 × 10/100/1000 Mbps RJ45 Port, Auto-Negotiation, Auto MDI/MDIX",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows 11/10/8.1/8/7",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "3.1 × 4.8 × 0.8 in (78.5 × 120.8 × 21.5mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевая карта для подключения компьютера к проводной сети Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000046"
     },
@@ -14669,7 +14739,10 @@
     ],
     "code_1c": "НФ-00000046",
     "stock": 5,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/pci-adapter/tg-3468/"
+    ]
   },
   {
     "id": "acc-other_accessories-1",
@@ -23015,7 +23088,38 @@
     "image": "images/products/network_accessories-8/main.webp",
     "placeholder": "🧰",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость линии",
+        "value": "1.25 Gbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Оптический разъём",
+        "value": "LC Duplex",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Питание",
+        "value": "3.3 V",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "2.1×0.5×0.5 in（55.4×13.7×12.9 mm）",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип модуля",
+        "value": "1000Base-LX",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Оптический SFP-модуль для подключения совместимого сетевого оборудования к волоконной линии.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000042"
     },
@@ -23024,7 +23128,10 @@
     ],
     "code_1c": "НФ-00000042",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm311ls/"
+    ]
   },
   {
     "id": "network_accessories-9",
@@ -23037,7 +23144,38 @@
     "image": "images/products/network_accessories-9/main.webp",
     "placeholder": "🧰",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость линии",
+        "value": "1.25 Gbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Оптический разъём",
+        "value": "LC Simplex",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Питание",
+        "value": "3.3 V",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "2.1×0.5×0.5 in（55.4×13.7×12.9 mm）",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип модуля",
+        "value": "1000Base-BX",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Оптический SFP-модуль для подключения совместимого сетевого оборудования к волоконной линии.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000043"
     },
@@ -23046,7 +23184,10 @@
     ],
     "code_1c": "НФ-00000043",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm321a/"
+    ]
   },
   {
     "id": "network_accessories-10",
@@ -23059,7 +23200,38 @@
     "image": "images/products/network_accessories-10/main.webp",
     "placeholder": "🧰",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость линии",
+        "value": "1.25 Gbps",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Оптический разъём",
+        "value": "LC Simplex",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Питание",
+        "value": "3.3 V",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "2.1×0.5×0.5 in（55.4×13.7×12.9 mm）",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип модуля",
+        "value": "1000Base-BX",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Оптический SFP-модуль для подключения совместимого сетевого оборудования к волоконной линии.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000044"
     },
@@ -23068,7 +23240,10 @@
     ],
     "code_1c": "НФ-00000044",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm321b/"
+    ]
   },
   {
     "id": "network_accessories-11",
@@ -23143,7 +23318,38 @@
     "image": "images/products/cards-3/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI Express",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Скорость Ethernet, Мбит/с",
+        "value": 1000,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарты Ethernet",
+        "value": "IEEE 802.3, 802.3u, 802.3ab, PCI local bus 2.2, 2.3, ANSI/IEEE 802.3, NWay auto-negotiation, Universal Bus Support 3.3 V / 5 V, IEEE 802.3x Flow Control",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "120 x 120 x 18 mm (4.7 x 4.7 x 0.7 inches)",
+        "group": "Габариты"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Microsoft Windows XP/Vista/7/8/8.1/10, Microsoft Windows Server 2000/2003/2008/2012, Linux for Kernel 2.4.x/2.6.x/3.16, Free BSD 7.x/8.x,NDIS 2 for DOS, Novell client for DOS,Novell client for server 5.x/6.x,Mac OS X 10.4/10.5/10.6",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевая карта для подключения компьютера к проводной сети Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000024"
     },
@@ -23152,7 +23358,10 @@
     ],
     "code_1c": "НФ-00000024",
     "stock": 6,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.dlink.com/middle-east/en/products/dge-560t-gigabit-desktop-pci-express-adapter"
+    ]
   },
   {
     "id": "cards-4",
@@ -23165,7 +23374,23 @@
     "image": "images/products/cards-4/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Операционные системы",
+        "value": "Windows XP/7/8/8.1/10/11 WindowsServer 2003/2008/2012/2022 Linux",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевая карта для подключения компьютера к проводной сети Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001047"
     },
@@ -23174,7 +23399,10 @@
     ],
     "code_1c": "НФ-00001047",
     "stock": 19,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/pe10-2-0"
+    ]
   },
   {
     "id": "cards-5",
@@ -23187,7 +23415,23 @@
     "image": "images/products/cards-5/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Операционные системы",
+        "value": "Windows 10/11 64Bit WindowsServer 2022 Linux",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × 10 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевая карта для подключения компьютера к проводной сети Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001048"
     },
@@ -23196,7 +23440,10 @@
     ],
     "code_1c": "НФ-00001048",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/pe10g-1-0"
+    ]
   },
   {
     "id": "routers-25",
@@ -24318,7 +24565,48 @@
     "image": "images/products/routers-43/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 4",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2× Internal",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2/WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Питание",
+        "value": "12V⎓1A",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "2 × 100 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001066"
     },
@@ -24327,7 +24615,10 @@
     ],
     "code_1c": "НФ-00001066",
     "stock": 13,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/lt300-2-0"
+    ]
   },
   {
     "id": "routers-44",
@@ -24362,7 +24653,58 @@
     "image": "images/products/routers-45/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "4× Fixed",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Питание",
+        "value": "12V⎓1A",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "5 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001062"
     },
@@ -24371,7 +24713,10 @@
     ],
     "code_1c": "НФ-00001062",
     "stock": 5,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/wr1300-5-0"
+    ]
   },
   {
     "id": "routers-46",
@@ -24384,7 +24729,63 @@
     "image": "images/products/routers-46/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2402,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "4× Fixed",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2/WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Питание",
+        "value": "12V⎓1A",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "4 × 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевое устройство для организации маршрутизации и подключения устройств к сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001070"
     },
@@ -24393,7 +24794,10 @@
     ],
     "code_1c": "НФ-00001070",
     "stock": 4,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/wr3000-1-0"
+    ]
   },
   {
     "id": "mesh-13",

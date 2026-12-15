@@ -163,3 +163,19 @@
 - `wifi-21` — [Куди Cudy WU1400 AC1300 Wi-Fi High Gain USB 3.0 Adapter](https://www.cudy.com/products/wu1400-1-0). 7 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 11
+
+- `routers-43` — [Кули Cudy LT300](https://www.cudy.com/products/lt300-2-0). 8 характеристик, включая назначение.
+- `routers-45` — [Куди Cudy WR1300 V5.0](https://www.cudy.com/products/wr1300-5-0). 10 характеристик, включая назначение.
+- `routers-46` — [Куди Cudy WR3000](https://www.cudy.com/products/wr3000-1-0). 11 характеристик, включая назначение.
+- `access-2` — [CPE510 5GHz 300Mbps 13dBi Outdoor CPE](https://www.tp-link.com/en/business-networking/pharos-cpe/cpe510/). 9 характеристик, включая назначение.
+- `cards-1` — [TP-LINK TG-3468 Gigabit PCI Express Network Adapter](https://www.tp-link.com/en/home-networking/pci-adapter/tg-3468/). 4 характеристик, включая назначение.
+- `cards-3` — [D Link Сетевая карта D Link 100-1000 DGE-560 T](https://www.dlink.com/middle-east/en/products/dge-560t-gigabit-desktop-pci-express-adapter). 6 характеристик, включая назначение.
+- `cards-4` — [Куди Cudy PE10 Gigabit PCI Express Adapter](https://www.cudy.com/products/pe10-2-0). 3 характеристик, включая назначение.
+- `cards-5` — [Куди Cudy PE10G 10G PCI Express Adapter(Marvell AQC113](https://www.cudy.com/products/pe10g-1-0). 3 характеристик, включая назначение.
+- `network_accessories-8` — [TL-SM311LS MiniGBIC Module](https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm311ls/). 6 характеристик, включая назначение.
+- `network_accessories-9` — [TL-SM321A 1000Base-BX WDM Bi-Directional SFP Module](https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm321a/). 6 характеристик, включая назначение.
+- `network_accessories-10` — [TL-SM321B 1000Base-BX WDM Bi-Directional SFP Module](https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm321b/). 6 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

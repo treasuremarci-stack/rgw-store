@@ -321,3 +321,122 @@
 ### Повторная сверка моделей и единиц
 
 Исправлены данные уличного MR100 по паспорту Outdoor, поколение Wi-Fi у BE220 и hAP ac lite, порт 2,5 Гбит/с у RB5009, порты и питание Cudy. Уточнены значения скорости адаптеров и ограничения по вариантам ИБП. Для Elite 1200 Pro использована [страница Mercury](https://mercury-me.com/product/1023).
+
+## Итоговая инвентаризация
+
+Просмотрено и обновлено 232 товаров в 19 категориях, включая отсутствующие в наличии. У 165 позиций указаны внешние источники, у 67 данные ограничены маркировкой из названия. Наличие ссылки на семейство не подтверждает аппаратную ревизию. Приведённые значения скоростей Wi-Fi являются заявленными скоростями соединения.
+
+| Группа | Товаров |
+|---|---:|
+| access | 13 |
+| batteries | 3 |
+| bridges | 7 |
+| cards | 4 |
+| connectors | 8 |
+| inverters | 2 |
+| ip_telephony | 10 |
+| mesh | 15 |
+| mini_pbx | 1 |
+| network_accessories | 13 |
+| network_cables | 10 |
+| patch_panels | 3 |
+| routers | 45 |
+| server_racks | 14 |
+| stabilizers | 6 |
+| strips | 5 |
+| switches | 40 |
+| ups | 17 |
+| wifi | 16 |
+
+### Неподтверждённые данные
+
+Для позиций ниже точный паспорт или исполнение не установлены. Числа, если есть, перенесены из названия и требуют проверки по маркировке. Для остальных позиций также не установлены аппаратные ревизии. Функции, зависящие от региона и прошивки, требуют проверки на конкретном устройстве.
+
+- `access-3` — Netis WF-2301 150Mbps Wireless N Outdoor Access Point
+- `connectors-1` — Зажим RJ45 HT 546 Зард
+- `connectors-2` — Зажим RJ45 Прастой
+- `connectors-3` — Зажим RJ45
+- `inverters-1` — Инвертор Mercury Inverter 1200 with LCD PANE
+- `inverters-2` — Инвертор Mercury MC-33024E Radiant Inverter 3kva/24V
+- `network_accessories-1` — Кабель канал Metal cable manager 1U 19inch
+- `network_accessories-2` — РЕЛЬС Sliding shelf for 600*1000mm cabinets
+- `network_accessories-3` — Тестер Lan
+- `network_accessories-4` — Полка серверный шкаф калон
+- `network_accessories-5` — Полка серверный шкаф майда
+- `network_cables-1` — Кабель SFTP MERCURY CAT 6 SFTP 305M Cable
+- `network_cables-2` — Кабель UTP MERCURY CAT 6 UTP 305M Cable — Китай
+- `network_cables-10` — Кабель UTP MERCURY CAT 6 UTP 305M Cable — Дубай
+- `network_cables-3` — Кабель SFTP Cat6 305M Бабина Сафед Китай
+- `network_cables-4` — Кабель SFTP Cat6 Сиех Бабина арзон
+- `network_cables-5` — Кабель SFTP Cat6 0.56mm Copper, 80*0.12AL-MGbraiding PVC+PEdouble Jacket Outdoor
+- `network_cables-6` — Кабель SFTP AMPXL 6668 Сat 6 24AVG
+- `network_cables-7` — OM3-150M indoor fiber cable , PVC jacket 4 cores
+- `network_cables-8` — Кабель SFTP Cat6 0.56mm Copper, 80*0.12 AL-MG braiding Indoor
+- `patch_panels-1` — Network patch panel CAT6 UTP 24port
+- `patch_panels-2` — Network patch panel CAT6 UTP 48port
+- `strips-2` — Пилот MERCURY 8240U-SCK 3m
+- `strips-3` — Пилот Китай 3m
+- `strips-4` — Пилот Стоичный 8 Портов
+- `server_racks-1` — Шкаф 15 U 600x1000mm standing type server rack
+- `server_racks-2` — Шкаф 18 U 600x1000mm standing type server rack
+- `server_racks-3` — Шкаф 22 U 600x1000mm standing type server rack
+- `server_racks-4` — Шкаф 32U 600x1000mm standing type server rack
+- `server_racks-5` — Шкаф 37 U 600x1000 mm wall mounted type
+- `server_racks-6` — Шкаф 4 U 600x450mm Китай
+- `server_racks-7` — Шкаф 42U 800x1000mm standing type server rack
+- `server_racks-8` — Шкаф 6 U 600x450mm Китай
+- `server_racks-9` — Шкаф 9 U 600x450mm Китай
+- `server_racks-10` — Шкаф 42U 600x1200mm standing type server rack
+- `server_racks-11` — Шкаф 27U 600x1000mm standing type server rack
+- `server_racks-12` — Шкаф 22 U 600x600mm standing type server rack
+- `server_racks-13` — Шкаф 12 U 600x450mm Китай
+- `server_racks-14` — Шкаф 42U 600x1000mm standing type server rack
+- `stabilizers-1` — Стабилизатор Automatic Voltage Regulator 1000VA
+- `stabilizers-2` — Стабилизатор Automatic Voltage Regulator 3000VA
+- `stabilizers-3` — Стабилизатор Automatic Voltage Regulator 5000VA
+- `stabilizers-6` — Стабилизатор AVR ANDELI 500va
+- `stabilizers-7` — Стабилизатор Automatic Voltage Regulator 2000VA
+- `switches-16` — Коммутатор FS328GP 28 Port Gigabit Smart PoE 24 PoE+ Port 4 x SFP Slots
+- `ups-1` — APC Easy UPS RAIL KIT. 700mm for SRV1. SRV2. SRV3kVA
+- `ups-2` — UPS MERCURY MAVERICK 750
+- `batteries-1` — Батарейка MERCURY SEALED LEADED BATTERY 8.2AH/12V
+- `batteries-2` — Батарейка 12 В 5 Ампер
+- `batteries-3` — Батарейка MERCURY SEALED LEADED BATTERY 9AH/12V
+- `wifi-5` — WF2150 N600 Wireless Dual Band USB Adapter
+- `wifi-11` — Ubiquiti adapter 24v 1a Poe
+- `wifi-12` — Ubiquiti adapter 48v Poe
+- `network_accessories-6` — D Link Медиаконвертор 10/100 Прастой
+- `network_accessories-7` — D Link Медиаконвертор 10/100/1000 Гигабайт
+- `network_accessories-11` — Блок Питани для гранстрим телефон
+- `network_accessories-13` — Шкаф 5 Pairs Punch Down Tool
+- `routers-39` — XPON Dual Band ONU WL 8421-B
+- `routers-40` — XPON Single Band ONU WL 8411-A
+- `network_cables-9` — Кабель Baseus High Speed CAT5 Gigabit (Round Cable)10m Cluster Black
+- `patch_panels-3` — Зажим Пач Панель
+- `connectors-4` — Конектор RJ45 ( 100 донага )
+- `connectors-5` — Конектор RJ45 Железный сквозной
+- `connectors-6` — Розетка RJ45 Кришка
+- `connectors-7` — Розетка RJ45 Сат 6 1 Выход
+- `connectors-8` — Розетка RJ45 Сат 6 2 Выход
+- `stabilizers-8` — Стабилизатор Automatic Voltage Regulator 1500VA
+
+### Расхождения и исполнения
+
+- routers-9: в названии AC1350, в опубликованной спецификации Archer C6 указан AC1200. Проверить ревизию и маркировку.
+- routers-27: справочник Keenetic подтверждает класс N300 для KN-1221, суффикс -01 требует проверки.
+- routers-39 и routers-40: тип PON, режимы и порты требуют паспорта конкретного исполнения.
+- switches-10: в названии LS-SF 1005D, в паспорте TL-SF1005D. Проверить префикс.
+- switches-16: производитель и паспорт FS328GP не установлены.
+- switches-25: для GWN7801P указан бюджет 130 Вт по новой документации; в старых версиях встречается 120 Вт. Проверить аппаратную ревизию.
+- access-5: U7 Pro Max является точкой доступа, в названии указан адаптер. Подтвердить физическое изделие.
+- bridges-4: в названии SXT sq Lite 5 ax, источник описывает SXTsq 5 ax. Проверить маркировку.
+- ups-4, ups-14, ups-15, ups-16: значения приведены для семейства SRV из документации, точный суффикс и исполнение не указаны. Выходы и автономность требуют уточнения.
+- ups-8 и ups-9: характеристики приведены для исполнений BV650I-MSX и BV1000I-MSX. Проверить суффикс на корпусе.
+- network_accessories-12: в названии два обозначения Dahua. Параметры 12 В и 50 Вт общие для приведённых источников, ток и габариты зависят от исполнения.
+- wifi-11 и wifi-12: адаптеры питания PoE, точная модель и распиновка не установлены.
+
+### Проверки
+
+В Chromium локально проверены карточки девяти товаров сетевых и силовых групп, фильтрация и сброс на странице роутеров, выбор двух товаров и таблица сравнения при ширине 1366 и 390 px. Ошибок JavaScript не обнаружено. Внешние запросы при браузерном тесте отключены, поэтому работа живого Supabase этим тестом не проверялась. Проверены JSON, неизменность порядка и ID товаров и отсутствие изменений полей кроме verifiedSpecs и sourceUrls.
+
+Для позиций без точного паспорта остаются неизвестными параметры, отсутствующие в карточке. В частности, у ИБП и стабилизаторов нужны тип сигнала, диапазоны и нагрузочные кривые, у кабелей — материал и подтверждённая категория, у сетевых адаптеров — ревизия, диапазоны и интерфейсы. Значения, зависящие от нагрузки, не подставлялись без данных.

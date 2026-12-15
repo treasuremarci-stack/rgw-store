@@ -7990,19 +7990,30 @@
         "label": "Производитель",
         "value": "90fen",
         "group": "Общие параметры"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
         "label": "Тип",
         "value": "Рюкзак",
-        "group": "Дополнительно"
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Вместимость, л",
+        "value": 13,
+        "group": "Конструкция"
+      },
+      {
+        "label": "Диагональ ноутбука, дюйм",
+        "value": 15.6,
+        "group": "Совместимость"
       },
       {
         "label": "Цвет",
         "value": "Красный",
-        "group": "Дополнительно"
+        "group": "Конструкция"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-bags-6/main.webp"
@@ -8028,19 +8039,30 @@
         "label": "Производитель",
         "value": "90fen",
         "group": "Общие параметры"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
         "label": "Тип",
         "value": "Рюкзак",
-        "group": "Дополнительно"
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Вместимость, л",
+        "value": 13,
+        "group": "Конструкция"
+      },
+      {
+        "label": "Диагональ ноутбука, дюйм",
+        "value": 15.6,
+        "group": "Совместимость"
       },
       {
         "label": "Цвет",
         "value": "Бежевый",
-        "group": "Дополнительно"
+        "group": "Конструкция"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-bags-7/main.webp"
@@ -8066,19 +8088,30 @@
         "label": "Производитель",
         "value": "90fen",
         "group": "Общие параметры"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
         "label": "Тип",
         "value": "Рюкзак",
-        "group": "Дополнительно"
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Вместимость, л",
+        "value": 13,
+        "group": "Конструкция"
+      },
+      {
+        "label": "Диагональ ноутбука, дюйм",
+        "value": 15.6,
+        "group": "Совместимость"
       },
       {
         "label": "Цвет",
         "value": "Жёлтый",
-        "group": "Дополнительно"
+        "group": "Конструкция"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-bags-8/main.webp"
@@ -8104,14 +8137,40 @@
         "label": "Производитель",
         "value": "90fen",
         "group": "Общие параметры"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
         "label": "Тип",
         "value": "Рюкзак",
-        "group": "Дополнительно"
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Вместимость, л",
+        "value": 18.6,
+        "group": "Конструкция"
+      },
+      {
+        "label": "Диагональ ноутбука, дюйм",
+        "value": 15,
+        "group": "Совместимость"
+      },
+      {
+        "label": "Материал",
+        "value": "Полиэстер",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "400 × 320 × 150",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 1200,
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-bags-9/main.webp"

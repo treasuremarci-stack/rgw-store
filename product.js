@@ -230,6 +230,11 @@
   function renderLaptopPilotDescription(product, copy) {
     const descriptionText = $("#productDescriptionText");
     if (!descriptionText) return;
+    const purpose = (product.verifiedSpecs || []).find((item) => item?.label === "Назначение")?.value;
+    if (typeof purpose === "string" && purpose.trim()) {
+      descriptionText.textContent = purpose;
+      return;
+    }
     const presentation = laptopSpecPresentation(product);
     if (presentation !== "pilot-v3" || product.id !== "laptop-001") {
       descriptionText.textContent = "Здесь собраны основные характеристики конкретной конфигурации " + copy.genitive + ".";

@@ -1,0 +1,23 @@
+.aks-price-filter{border-bottom:1px solid var(--line,#e8ebf2)}
+.aks-price-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;padding:15px 17px;border:0;background:#fff;color:var(--ink,#0b1020);font:inherit;font-size:13px;font-weight:850;text-align:left;cursor:pointer}
+.aks-price-toggle span:last-child{color:#9299aa;transition:transform .18s}
+.aks-price-toggle[aria-expanded="false"] span:last-child{transform:rotate(-90deg)}
+.aks-price-body{padding:0 17px 16px;min-width:0}
+.aks-price-body[hidden],.aks-price-reset[hidden]{display:none!important}
+.aks-price-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.aks-price-fields label{display:grid;gap:4px;color:#687084;font-size:11px}
+.aks-price-fields input{box-sizing:border-box;width:100%;min-width:0;border:1px solid #dfe3ed;border-radius:9px;padding:8px 6px;color:var(--ink,#0b1020);font:inherit;font-size:13px;background:#fff}
+.aks-price-fields input:focus-visible,.aks-price-track input:focus-visible{outline:2px solid #635bff;outline-offset:2px}
+.aks-price-track{position:relative;height:28px;margin:10px 8px 4px;isolation:isolate}
+.aks-price-rail,.aks-price-fill{position:absolute;top:12px;height:4px;border-radius:4px;pointer-events:none}
+.aks-price-rail{left:0;right:0;background:#e4e6ee}
+.aks-price-fill{background:#635bff}
+.aks-price-track input[type=range]{position:absolute;left:-9px;top:0;width:calc(100% + 18px);height:28px;margin:0;appearance:none;-webkit-appearance:none;background:transparent;pointer-events:none;outline:none}
+.aks-price-track input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:2px solid #635bff;border-radius:50%;background:#fff;box-shadow:0 2px 5px #24205630;pointer-events:auto;cursor:ew-resize;transition:box-shadow .18s}
+.aks-price-track input[type=range]::-moz-range-thumb{width:14px;height:14px;border:2px solid #635bff;border-radius:50%;background:#fff;box-shadow:0 2px 5px #24205630;pointer-events:auto;cursor:ew-resize;transition:box-shadow .18s}
+.aks-price-track input[type=range]:focus-visible::-webkit-slider-thumb,.aks-price-track input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 4px #635bff25}
+.aks-price-reset{border:0;background:none;padding:2px 0;color:#635bff;font-size:12px;cursor:pointer}
+.aks-price-message{color:#687084;font-size:12px;line-height:1.4}
+.aks-price-fields[hidden],.aks-price-track[hidden],.aks-price-message[hidden]{display:none!important}
+
+.aks-price-track{touch-action:none}

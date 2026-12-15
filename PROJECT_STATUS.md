@@ -1,3 +1,16 @@
+## АКС — восстановление фильтра цен (2026-12-15)
+
+- Общий компонент `rgw_price_filter.js` и стили `rgw_price_filter.css` добавлены на 53 страницы категорий. Создана отсутствовавшая страница `rgw_catalog_all.html` с `rgw_all_catalog.js` для ссылки «Все товары».
+- Диапазон рассчитывается по доступным товарам с актуальной ценой через `AKSCatalogData`. При активном диапазоне товары без цены исключаются. Поля, два бегунка, сброс, счётчики и остальные фильтры работают совместно. Для категории без цен показано сообщение об отсутствии доступных цен.
+- Цены, остатки, характеристики, фотографии, коды 1С и синхронизация Supabase не изменялись.
+- Проверка Chromium на 1366 и 390 px прошла на 54 страницах, включая общий каталог. Использован снимок актуального storefront Supabase. Проверены границы, ручной ввод, перетаскивание обоих бегунков, сброс, отсутствие горизонтальной прокрутки и ошибки JavaScript. Для DVD-приводов в снимке нет доступных цен, проверено пустое состояние.
+- Дополнительно проверены совместная фильтрация с производителем, сортировка по цене и пересчёт диапазона при выборе категории в общем каталоге.
+- Резервная ветка `backup/main-before-price-filter-2026-12-15` сохранена на исходном состоянии.
+
+### Изменённые страницы категорий
+
+`rgw_page_access_points.html`, `rgw_page_adapters.html`, `rgw_page_analog_cameras.html`, `rgw_page_bags.html`, `rgw_page_cables.html`, `rgw_page_cartridges.html`, `rgw_page_cases.html`, `rgw_page_connectors_outlets.html`, `rgw_page_cooling.html`, `rgw_page_dvd_drives.html`, `rgw_page_external_storage.html`, `rgw_page_flash_drives.html`, `rgw_page_gpus.html`, `rgw_page_hdd.html`, `rgw_page_headphones.html`, `rgw_page_intercoms.html`, `rgw_page_inverters.html`, `rgw_page_ip_cameras.html`, `rgw_page_ip_telephony.html`, `rgw_page_keyboards.html`, `rgw_page_laptops.html`, `rgw_page_memory_cards.html`, `rgw_page_mesh.html`, `rgw_page_mice.html`, `rgw_page_mini_pbx.html`, `rgw_page_monitors.html`, `rgw_page_monoblocks.html`, `rgw_page_motherboards.html`, `rgw_page_network_accessories.html`, `rgw_page_network_cables.html`, `rgw_page_network_cards.html`, `rgw_page_other_accessories.html`, `rgw_page_patch_panels.html`, `rgw_page_power_strips.html`, `rgw_page_power_supplies.html`, `rgw_page_print_consumables.html`, `rgw_page_printers.html`, `rgw_page_processors.html`, `rgw_page_projectors_screens.html`, `rgw_page_ram.html`, `rgw_page_routers.html`, `rgw_page_server_racks.html`, `rgw_page_speakers.html`, `rgw_page_ssd.html`, `rgw_page_stabilizers.html`, `rgw_page_switches.html`, `rgw_page_ups.html`, `rgw_page_ups_batteries.html`, `rgw_page_usb_hubs.html`, `rgw_page_video_recorders.html`, `rgw_page_webcams.html`, `rgw_page_wifi_adapters.html`, `rgw_page_wireless_bridges.html`
+
 ## АКС — добавление видеокарты GALAX из 1С (2026-12-15)
 
 - Добавлена GALAX GeForce GT 730 4GB DDR3 128-bit, код 1С `НФ-00000668`, ID Supabase `1c-00000668`. Пять прозрачных фотографий и характеристики подготовлены по [странице GALAX](https://galax.com/en/product/galax-geforce-gt-730-4gb-ddr3/). Цена и остаток берутся из существующего storefront-представления Supabase.

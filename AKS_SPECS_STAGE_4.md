@@ -130,3 +130,20 @@
 - `mesh-16` — [Netcraze Ultra (NC-1812) Мультигигабитный интернет-центр с Mesh Wi-Fi 7 BE7200](https://netcraze.ru/ru/netcraze-ultra). 12 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 9
+
+- `access-4` — [Ubiquiti U6 PLUS](https://techspecs.ui.com/unifi/wifi/u6-plus). 13 характеристик, включая назначение.
+- `access-6` — [Ubiquiti точка доступа потолочный U7 Pro](https://techspecs.ui.com/unifi/wifi/u7-pro). 15 характеристик, включая назначение.
+- `access-7` — [Ubiquiti точка доступа потолочный U7 Pro Max](https://techspecs.ui.com/unifi/wifi/u7-pro-max). 15 характеристик, включая назначение.
+- `access-8` — [MikroTik Wap ax](https://mikrotik.com/product/wap_ax). 11 характеристик, включая назначение.
+- `access-11` — [Куди Cudy AP1300 Indoor](https://www.cudy.com/products/ap1300-1-0). 10 характеристик, включая назначение.
+- `access-12` — [Куди Cudy AP1300 Outdoor](https://www.cudy.com/products/ap1300-outdoor-1-0). 10 характеристик, включая назначение.
+- `access-13` — [Куди Cudy AP3000 Outdoor](https://www.cudy.com/products/ap3000-outdoor-1-0). 11 характеристик, включая назначение.
+- `bridges-2` — [Mikrotik RBLHG5kit](https://mikrotik.com/product/RBLHG-5nD). 10 характеристик, включая назначение.
+- `bridges-3` — [Mikrotik SXTsq Lite5](https://mikrotik.com/product/RBSXTsq5nD). 10 характеристик, включая назначение.
+- `bridges-5` — [MikroTik mANTBox ax 15s](https://mikrotik.com/product/mantbox_ax_15s). 13 характеристик, включая назначение.
+- `bridges-6` — [MikroTik LHG-5axD](https://mikrotik.com/product/lhg_5_ax). 9 характеристик, включая назначение.
+- `bridges-7` — [MikroTik MANTBox 12S](https://mikrotik.com/product/mantbox_2_12s). 10 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

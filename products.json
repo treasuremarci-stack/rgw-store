@@ -8449,14 +8449,30 @@
         "label": "Производитель",
         "value": "90fen",
         "group": "Общие параметры"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
         "label": "Тип",
         "value": "Рюкзак",
-        "group": "Дополнительно"
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Материал",
+        "value": "Нейлон ripstop",
+        "group": "Конструкция"
+      },
+      {
+        "label": "Диагональ ноутбука, дюйм",
+        "value": 14.1,
+        "group": "Совместимость"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "460 × 300 × 180",
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-bags-18/main.webp"
@@ -8547,39 +8563,45 @@
         "label": "Производитель",
         "value": "baseus",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Вход",
-        "value": "USB-C",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Длина",
-        "value": "1m",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Мощность",
-        "value": "100 Вт",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "USB-C → USB-C",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 2",
-        "value": "1 м",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 3",
-        "value": "100 W",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Кабель",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-C / USB-C",
+        "group": "Подключения"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "USB 2.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Мощность зарядки, Вт",
+        "value": 100,
+        "group": "Питание"
+      },
+      {
+        "label": "Скорость передачи данных, Мбит/с",
+        "value": 480,
+        "group": "Подключения"
+      },
+      {
+        "label": "Материал",
+        "value": "Оплётка из нейлона",
+        "group": "Конструкция"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-cables-1/main.webp"
@@ -23046,7 +23068,48 @@
     "image": "images/products/acc-other_accessories-9/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Презентер",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "Радиоканал 2,4 ГГц",
+        "group": "Подключения"
+      },
+      {
+        "label": "Подсветка",
+        "value": "Зелёный лазер",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Ёмкость батареи, мА·ч",
+        "value": 250,
+        "group": "Питание"
+      },
+      {
+        "label": "Питание",
+        "value": "Аккумулятор, зарядка",
+        "group": "Питание"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "143 × 30 × 14",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 37.5,
+        "group": "Габариты"
+      },
+      {
+        "label": "Материал",
+        "value": "ABS + PC",
+        "group": "Конструкция"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000015"
     },
@@ -23108,7 +23171,33 @@
     "image": "images/products/acc-cables-2/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Кабель 3-в-1",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-C / Micro-USB, Lightning, USB-C",
+        "group": "Подключения"
+      },
+      {
+        "label": "Длина кабеля, м",
+        "value": 1.5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Мощность зарядки, Вт",
+        "value": 100,
+        "group": "Питание"
+      },
+      {
+        "label": "Скорость передачи данных, Мбит/с",
+        "value": 480,
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000014"
     },

@@ -15795,10 +15795,69 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проектор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Технология проекции",
+        "value": "DLP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Нативное разрешение",
+        "value": "1280 × 800",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Световой поток",
+        "value": "3800 ANSI лм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Контрастность",
+        "value": "25000:1",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Источник света",
+        "value": "Лампа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс лампы",
+        "value": "6000 ч (обычный), 15000 ч (Eco+)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Проекционное отношение",
+        "value": "1,55–1,73:1",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "HDMI, VGA, Composite, аудио 3,5 мм, USB (питание)",
+        "group": "Подключение"
+      },
+      {
+        "label": "Габариты",
+        "value": "316 × 244 × 108 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "3 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-projectors_screens-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.optoma.co.uk/ContentStorage/Documents/168a0ee8-07ac-4dac-ba4c-337cf92919ec.pdf"
     ]
   },
   {
@@ -15833,10 +15892,44 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проектор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Технология проекции",
+        "value": "3LCD",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Нативное разрешение",
+        "value": "1280 × 800",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Световой поток",
+        "value": "3000 лм (белый, ISO 21118)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Цветовой световой поток",
+        "value": "3000 лм (IDMS 15.4)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Источник света",
+        "value": "Лампа",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-projectors_screens-11/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.epson-africa.com/projectors/professional/business-education/co-wx02-v11ha86340"
     ]
   },
   {
@@ -15940,10 +16033,54 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проектор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Технология проекции",
+        "value": "3LCD",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Нативное разрешение",
+        "value": "1920 × 1080",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Световой поток",
+        "value": "1000 лм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Источник света",
+        "value": "Лазер",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс источника света",
+        "value": "20000 ч",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Проекционное отношение",
+        "value": "1:1",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "HDMI",
+        "group": "Подключение"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-projectors_screens-14/main.webp"
+    ],
+    "sourceUrls": [
+      "https://epson.com/For-Home/Projectors/Streaming-Entertainment/EpiqVision-Mini-EF12-Smart-Streaming-Laser-Projector/p/V11HA14020?msockid=01034598b629696c1422533bb743689c"
     ]
   },
   {
@@ -22817,7 +22954,23 @@
     "image": "images/products/printers-11/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000401"
     },
@@ -22827,7 +22980,10 @@
     ],
     "code_1c": "НФ-00000401",
     "stock": 25,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.canon.co.uk/store/canon-i-sensys-mf463dw-3-in-1-wireless-mono-laser-printer/5951C026/"
+    ]
   },
   {
     "id": "printers-12",
@@ -22840,7 +22996,93 @@
     "image": "images/products/printers-12/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "25 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "25 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "1200 × 1200 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "250 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "600 × 600 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Скорость копирования",
+        "value": "25 стр/мин (A4)",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Автоподатчик",
+        "value": "50 листов, односторонний",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Габариты",
+        "value": "425 × 461 × 397 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "20,8 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001103"
     },
@@ -22850,7 +23092,10 @@
     ],
     "code_1c": "НФ-00001103",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://canon.a.bigcontent.io/v1/static/i-sensys-mf664cdw_i-sensys-mf667cdw_datasheet_em_final_forweb_3d7403f9fd7649db89c2e6ac4941f0ee"
+    ]
   },
   {
     "id": "printers-13",
@@ -22863,7 +23108,93 @@
     "image": "images/products/printers-13/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "25 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "25 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "1200 × 1200 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "250 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "600 × 600 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Скорость копирования",
+        "value": "25 стр/мин (A4)",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с двусторонним автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Автоподатчик",
+        "value": "50 листов, двусторонний",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Габариты",
+        "value": "425 × 461 × 397 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "20,8 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001128"
     },
@@ -22873,7 +23204,10 @@
     ],
     "code_1c": "НФ-00001128",
     "stock": 9,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://canon.a.bigcontent.io/v1/static/i-sensys-mf664cdw_i-sensys-mf667cdw_datasheet_em_final_forweb_3d7403f9fd7649db89c2e6ac4941f0ee"
+    ]
   },
   {
     "id": "printers-14",
@@ -22886,7 +23220,93 @@
     "image": "images/products/printers-14/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Струйная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A3+",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "25 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "12 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "4800 × 2400 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да, A4/A3",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "250 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с двусторонним автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "2400 × 1200 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Автоподатчик",
+        "value": "50 листов",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Скорость сканирования",
+        "value": "26 стр/мин ч/б, 9 стр/мин цвет (A4)",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Габариты",
+        "value": "515 × 500 × 350 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "20,2 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000787"
     },
@@ -22895,7 +23315,10 @@
     ],
     "code_1c": "НФ-00000787",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.epson.eu/en_EU/products/printers/inkjet/consumer/ecotank-l15150-a3%2B-multifunction-wi-fi-ink-tank-printer-with-fax/p/27709"
+    ]
   },
   {
     "id": "printers-15",
@@ -22908,7 +23331,88 @@
     "image": "images/products/printers-15/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "33 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "33 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "1200 × 1200 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "300 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "600 × 600 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Скорость копирования",
+        "value": "25 стр/мин (A4)",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "50000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с двусторонним автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Автоподатчик",
+        "value": "50 листов",
+        "group": "Сканирование и копирование"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001142"
     },
@@ -22917,7 +23421,10 @@
     ],
     "code_1c": "НФ-00001142",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://h20195.www2.hp.com/v2/getpdf.aspx/c08638205.pdf"
+    ]
   },
   {
     "id": "printers-16",
@@ -22930,7 +23437,78 @@
     "image": "images/products/printers-16/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "40 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "1200 × 1200 dpi (улучшенное)",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да",
+        "group": "Печать"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "80000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "350 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Совместимые расходные материалы",
+        "value": "HP 151A (W1510A), 151X (W1510X)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "381 × 357 × 216 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "8,56 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001152"
     },
@@ -22939,7 +23517,10 @@
     ],
     "code_1c": "НФ-00001152",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://h20195.www2.hp.com/v2/getpdf.aspx/c08207059.pdf"
+    ]
   },
   {
     "id": "printers-17",
@@ -22952,7 +23533,83 @@
     "image": "images/products/printers-17/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "20 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "600 × 600 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "8000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "150 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "600 × 600 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Габариты",
+        "value": "360 × 264 × 197 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "5,39 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001153"
     },
@@ -22962,7 +23619,10 @@
     ],
     "code_1c": "НФ-00001153",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://h20195.www2.hp.com/v2/GetPDF.aspx/c08402163.pdf"
+    ]
   },
   {
     "id": "acc-projectors_screens-20",

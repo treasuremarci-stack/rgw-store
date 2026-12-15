@@ -2,7 +2,7 @@
 
 Источник данных для каждой позиции указан ниже. Сведения без точного артикула требуют уточнения. Неизвестные значения не заполнены нулями.
 
-Проверено в текущих партиях: 94 из 160.
+Проверено в текущих партиях: 108 из 160.
 
 | ID | Товар | Источник | Изменения и открытые вопросы |
 | --- | --- | --- | --- |
@@ -100,6 +100,20 @@
 | ssd-022 | SSD 2,5 Lexar 256 GB | Наименование каталога | Параметры: Ёмкость, Форм-фактор, Интерфейс. Скорости, TBW, тип NAND, RPM и кэш требуют точного артикула и ревизии. Параметры из названия каталога требуют сверки с маркировкой. |
 | ssd-23 | SSD 2,5 Lexar 1TB NM610 | Наименование каталога | Параметры: Ёмкость. Противоречие в названии: 2,5″ и NM610. Требуется точный артикул. Параметры из названия каталога требуют сверки с маркировкой. |
 | hdd-001 | HDD WD Purple 1 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-002 | HDD WD Purple 10 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-003 | HDD WD Purple 14 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-004 | HDD WD Purple 2 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-005 | HDD WD Purple 8 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-006 | HDD WD Purple 4 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-007 | HDD WD Purple 6 TB New | [Источник](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-hdd/data-sheet-wd-purple-surveillance-hdd-idk.pdf) | Параметры: Ёмкость, Интерфейс, Форм-фактор. Серия WD Purple содержит разные артикулы. RPM и кэш зависят от конкретной модели; уточнить маркировку. |
+| hdd-008 | HDD 1TB 2,5 Ноутбучный | Наименование каталога | Параметры: Ёмкость, Форм-фактор. Скорости, TBW, тип NAND, RPM и кэш требуют точного артикула и ревизии. Параметры из названия каталога требуют сверки с маркировкой. |
+| psu-001 | Блок Питания GALAX OMEGA GL650S, Power Supply | [Источник](https://galax.com/en/product/galax-omega-gl650s/) | Параметры: Мощность. Разъёмы, модульность и габариты требуют точной ревизии. |
+| psu-002 | Блок Питания Segotep Power Supply AN650W | [Источник](https://www.segotep.com/EN/home/product?id=373) | Параметры: Мощность. Разъёмы, модульность и габариты требуют точной ревизии. |
+| psu-003 | Блок Питания Segotep Power Supply GM1000W (ATX3.0 & PCIE 5.0) | [Источник](https://www.segotep.com/CN/home/product?id=642) | Параметры: Стандарт ATX, Мощность. Разъёмы, модульность и габариты требуют точной ревизии. |
+| psu-004 | Блок Питания Segotep Power Supply GM1250W | [Источник](https://www.segotep.com/EN/home/product?id=576) | Параметры: Мощность. Разъёмы, модульность и габариты требуют точной ревизии. |
+| psu-005 | Блок Питания Segotep Power Supply GM1250W (ATX3.0 & PCIE 5.0) | [Источник](https://www.segotep.com/CN/home/product?id=648) | Параметры: Стандарт ATX, Мощность. Разъёмы, модульность и габариты требуют точной ревизии. |
+| psu-006 | Блок Питания Vision 550wat | Наименование каталога | Параметры: Мощность. Разъёмы, модульность и габариты требуют точной ревизии. Параметры из названия каталога требуют сверки с маркировкой. |
+| psu-007 | Блок Питания Vision 550wat МИНИ | Наименование каталога | Параметры: Мощность. Разъёмы, модульность и габариты требуют точной ревизии. Параметры из названия каталога требуют сверки с маркировкой. |
 
 ## Проверка совместимости
 

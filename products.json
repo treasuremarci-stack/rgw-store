@@ -6513,13 +6513,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "10 TB",
+        "value": "10 ТБ",
         "group": "Накопители"
       },
       {
@@ -6528,13 +6523,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-002/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 10 TB New. ёмкость: 10 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6552,13 +6554,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "14 TB",
+        "value": "14 ТБ",
         "group": "Накопители"
       },
       {
@@ -6567,13 +6564,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-003/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 14 TB New. ёмкость: 14 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6591,13 +6595,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "2 TB",
+        "value": "2 ТБ",
         "group": "Накопители"
       },
       {
@@ -6606,13 +6605,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-004/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 2 TB New. ёмкость: 2 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6630,13 +6636,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "8 TB",
+        "value": "8 ТБ",
         "group": "Накопители"
       },
       {
@@ -6645,13 +6646,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-005/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 8 TB New. ёмкость: 8 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6669,13 +6677,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "4 TB",
+        "value": "4 ТБ",
         "group": "Накопители"
       },
       {
@@ -6684,13 +6687,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-006/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 4 TB New. ёмкость: 4 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6708,13 +6718,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "6 TB",
+        "value": "6 ТБ",
         "group": "Накопители"
       },
       {
@@ -6723,13 +6728,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-007/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 6 TB New. ёмкость: 6 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6752,11 +6764,18 @@
       },
       {
         "label": "Форм-фактор",
-        "value": "2.5\"",
+        "value": "2.5″",
         "group": "Накопители"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 1TB 2,5 Ноутбучный. ёмкость: 1 ТБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cases-001",
@@ -7468,14 +7487,21 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "OMEGA GL650S",
-        "group": "Общие параметры"
+        "label": "Мощность",
+        "value": "650 Вт",
+        "group": "Питание"
       }
     ],
     "images": [
       "images/products/psu-001/main.webp",
       "images/products/psu-001/01.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания GALAX OMEGA GL650S, Power Supply. мощность: 650 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7493,11 +7519,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "AN650W",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Мощность",
         "value": "650 Вт",
         "group": "Питание"
@@ -7509,6 +7530,13 @@
       "images/products/psu-002/02.webp",
       "images/products/psu-002/03.webp",
       "images/products/psu-002/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Segotep Power Supply AN650W. мощность: 650 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7526,18 +7554,13 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GM1000W",
-        "group": "Общие параметры"
+        "label": "Стандарт ATX",
+        "value": "ATX 3.0",
+        "group": "Питание"
       },
       {
         "label": "Мощность",
         "value": "1000 Вт",
-        "group": "Питание"
-      },
-      {
-        "label": "Стандарт",
-        "value": "ATX 3.0 / PCIe 5.0",
         "group": "Питание"
       }
     ],
@@ -7547,6 +7570,13 @@
       "images/products/psu-003/02.webp",
       "images/products/psu-003/03.webp",
       "images/products/psu-003/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Segotep Power Supply GM1000W (ATX3.0 & PCIE 5.0). мощность: 1000 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7564,11 +7594,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GM1250W",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Мощность",
         "value": "1250 Вт",
         "group": "Питание"
@@ -7580,6 +7605,13 @@
       "images/products/psu-004/02.webp",
       "images/products/psu-004/03.webp",
       "images/products/psu-004/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Segotep Power Supply GM1250W. мощность: 1250 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7597,18 +7629,13 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GM1250W",
-        "group": "Общие параметры"
+        "label": "Стандарт ATX",
+        "value": "ATX 3.0",
+        "group": "Питание"
       },
       {
         "label": "Мощность",
         "value": "1250 Вт",
-        "group": "Питание"
-      },
-      {
-        "label": "Стандарт",
-        "value": "ATX 3.0 / PCIe 5.0",
         "group": "Питание"
       }
     ],
@@ -7618,6 +7645,13 @@
       "images/products/psu-005/02.webp",
       "images/products/psu-005/03.webp",
       "images/products/psu-005/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Segotep Power Supply GM1250W (ATX3.0 & PCIE 5.0). мощность: 1250 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7642,6 +7676,13 @@
     ],
     "images": [
       "images/products/psu-006/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Vision 550wat. мощность: 550 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7664,7 +7705,14 @@
         "group": "Питание"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Vision 550wat МИНИ. мощность: 550 Вт.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "psu-008",

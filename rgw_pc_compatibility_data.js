@@ -383,6 +383,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -458,6 +459,20 @@
   set(["ssd-022"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
   set(["ssd-23"], {"kind": "storage"});
   set(["hdd-001"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-002"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-003"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-004"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-005"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-006"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-007"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
+  set(["hdd-008"], {"kind": "storage","formFactor": "2.5″","mountType": "2.5"});
+  set(["psu-001"], {"kind": "psu","wattage": 650});
+  set(["psu-002"], {"kind": "psu","wattage": 650});
+  set(["psu-003"], {"kind": "psu","wattage": 1000});
+  set(["psu-004"], {"kind": "psu","wattage": 1250});
+  set(["psu-005"], {"kind": "psu","wattage": 1250});
+  set(["psu-006"], {"kind": "psu","wattage": 550});
+  set(["psu-007"], {"kind": "psu","wattage": 550});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

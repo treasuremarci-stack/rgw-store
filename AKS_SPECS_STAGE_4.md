@@ -116,3 +116,17 @@
 - `switches-40` — [Куди Cudy GS2028PS4-300W](https://www.cudy.com/products/gs2028ps4-1-0). 9 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 8
+
+- `routers-28` — [Netcraze 4G (NC-1213) Интернет-центр для USB-модемов LTE/4G/3G](https://netcraze.ru/ru/netcraze-4g). 9 характеристик, включая назначение.
+- `routers-29` — [Netcraze Explorer 4G NC-4910](https://netcraze.ru/ru/netcraze-explorer-4g). 10 характеристик, включая назначение.
+- `routers-31` — [Netcraze Runner 4G (NC-2212)](https://netcraze.ru/ru/netcraze-runner-4g). 8 характеристик, включая назначение.
+- `routers-32` — [Netcraze Speedster NC-3013](https://netcraze.ru/ru/netcraze-speedster). 10 характеристик, включая назначение.
+- `routers-33` — [Netcraze Viva (NC-1913)](https://netcraze.ru/ru/netcraze-viva). 11 характеристик, включая назначение.
+- `mesh-13` — [Netcraze Air (NC-1613) Интернет-центр с Mesh Wi-Fi 5 AC1200, 4-портовым](https://netcraze.ru/ru/netcraze-air). 10 характеристик, включая назначение.
+- `mesh-14` — [Netcraze Challenger SE (NC-3911) Мультигигабитный интернет-центр с Mesh Wi-Fi 6 AX3000, 2 портами 2.](https://netcraze.ru/ru/netcraze-challenger-se). 11 характеристик, включая назначение.
+- `mesh-15` — [Netcraze Extra (NC-1714) Интернет-центр с Mesh Wi-Fi 5 AC1200, 4-портовым Smart-коммутатором и порто](https://netcraze.ru/ru/netcraze-extra). 11 характеристик, включая назначение.
+- `mesh-16` — [Netcraze Ultra (NC-1812) Мультигигабитный интернет-центр с Mesh Wi-Fi 7 BE7200](https://netcraze.ru/ru/netcraze-ultra). 12 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

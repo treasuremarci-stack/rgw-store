@@ -20628,7 +20628,23 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Длина, мм",
+        "value": 700,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "SRV 1/2/3 кВА",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Комплект направляющих для установки совместимого ИБП APC Easy UPS в стойку.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {}
   },
   {
@@ -20653,7 +20669,18 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 750,
+        "group": "Питание"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП серии Maverick для резервного питания подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-2/main.webp",
@@ -20682,10 +20709,59 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 850,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 510,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Аппроксимированная синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Входное напряжение, В",
+        "value": "140–300",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "1 × 12 В / 9 А·ч",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": "2–6, типичное",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты (Г × Ш × В), мм",
+        "value": "283 × 101 × 140",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП Maverick с автоматической стабилизацией напряжения.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-3/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.mercury-me.com/uploads/eflyer/Maverick%20UPS_e-flyer_Global_FA_1655364593.pdf"
     ]
   },
   {
@@ -20720,10 +20796,79 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 2000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 1600,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "On-line, двойное преобразование",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Чистая синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 0,
+        "group": "Питание"
+      },
+      {
+        "label": "Выходы",
+        "value": "4 × IEC C13",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Входное напряжение при 60% нагрузки, В",
+        "value": "110–285",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "Свинцово-кислотный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "Для стойки",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 50% нагрузки, мин",
+        "value": 12,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 100% нагрузки, мин",
+        "value": 4,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП двойного преобразования для защиты подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-4/main.webp"
+    ],
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog"
     ]
   },
   {
@@ -20748,10 +20893,59 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 1050,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 630,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Аппроксимированная синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Входное напряжение, В",
+        "value": "140–300",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "1 × 12 В / 9 А·ч",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": "2–6, типичное",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты (Г × Ш × В), мм",
+        "value": "283 × 101 × 140",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП Maverick с автоматической стабилизацией напряжения.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.mercury-me.com/uploads/eflyer/Maverick%20UPS_e-flyer_Global_FA_1655364593.pdf"
     ]
   },
   {
@@ -20781,10 +20975,24 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 1200,
+        "group": "Питание"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП серии Elite для резервного питания оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mercury-me.com/product/1023"
     ]
   },
   {
@@ -20809,10 +21017,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 1500,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Аппроксимированная синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": "220–240",
+        "group": "Питание"
+      },
+      {
+        "label": "Количество розеток",
+        "value": 4,
+        "group": "Питание"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": "4–8, типичное",
+        "group": "Питание"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП Elite 1500 Pro с резервным питанием и стабилизацией напряжения.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-7/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.mercury-me.com/uploads/eflyer/Elite1500Pro_e-flyer_2025_UAE_1770882703.pdf"
     ]
   },
   {
@@ -20842,10 +21089,54 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 650,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 375,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Количество розеток",
+        "value": 4,
+        "group": "Питание"
+      },
+      {
+        "label": "Розетки",
+        "value": "Универсальные",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стабилизация",
+        "value": "AVR",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП с автоматической стабилизацией напряжения для подключения бытового и компьютерного оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://shop.se.com/pro/ae/en/product/bv650i-msx-apc-easy-ups-650va-floor-wall-mount-230v-4x-universal-outlets-avr/"
     ]
   },
   {
@@ -20875,10 +21166,54 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 1000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 600,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Количество розеток",
+        "value": 4,
+        "group": "Питание"
+      },
+      {
+        "label": "Розетки",
+        "value": "Универсальные",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стабилизация",
+        "value": "AVR",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП с автоматической стабилизацией напряжения для подключения бытового и компьютерного оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://shop.se.com/pro/ae/en/product/bv1000i-msx-apc-easy-ups-1000va-floor-wall-mount-230v-4x-universal-outlets-avr/"
     ]
   },
   {
@@ -20908,10 +21243,74 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 1000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 800,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "On-line, двойное преобразование",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Чистая синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 0,
+        "group": "Питание"
+      },
+      {
+        "label": "Выходы",
+        "value": "3 × IEC C13",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Входное напряжение при 60% нагрузки, В",
+        "value": "110–285",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "2 × 12 В / 9 А·ч",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 50% нагрузки, мин",
+        "value": 11,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 100% нагрузки, мин",
+        "value": 4,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП двойного преобразования для защиты подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog"
     ]
   },
   {
@@ -20941,10 +21340,49 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 3200,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 2000,
+        "group": "Питание"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Аппроксимированная синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Входное напряжение, В",
+        "value": "140–300",
+        "group": "Питание"
+      },
+      {
+        "label": "Напряжение аккумулятора, В",
+        "value": 24,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты (Ш × В × Г), мм",
+        "value": "151 × 225 × 390",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП Elite Smart с дисплеем для резервного питания оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-11/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mercury-me.com/uploads/eflyer/Elite3200_Smart_eflyer_1667533425_1712037295.pdf"
     ]
   },
   {
@@ -20969,10 +21407,59 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 2200,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 1320,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Аппроксимированная синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Входное напряжение, В",
+        "value": "140–300",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "2 × 12 В / 9 А·ч",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 4,
+        "group": "Питание"
+      },
+      {
+        "label": "Количество розеток",
+        "value": 4,
+        "group": "Питание"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП Elite 2200U Smart с автоматической стабилизацией напряжения.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-12/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.mercury-me.com/uploads/eflyer/Elite2200U_Smart_eflyer_1655698991.pdf"
     ]
   },
   {
@@ -21007,10 +21494,74 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 10000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 10000,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "On-line, двойное преобразование",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Чистая синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 0,
+        "group": "Питание"
+      },
+      {
+        "label": "Выходы",
+        "value": "Клеммная колодка",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Автономность при 50% нагрузки, мин",
+        "value": 10,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 100% нагрузки, мин",
+        "value": 3,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты (Г × Ш × В), мм",
+        "value": "710 × 438 × 173",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, последовательный, слот карты",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП двойного преобразования для защиты подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ups-13/main.webp"
+    ],
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog"
     ]
   },
   {
@@ -22701,7 +23252,68 @@
     "image": "images/products/ups-14/main.webp",
     "placeholder": "🔌",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 3000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 2400,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "On-line, двойное преобразование",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Чистая синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 0,
+        "group": "Питание"
+      },
+      {
+        "label": "Выходы",
+        "value": "6 × IEC C13, 1 × IEC C19",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Входное напряжение при 60% нагрузки, В",
+        "value": "110–285",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "6 × 12 В / 9 А·ч",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 50% нагрузки, мин",
+        "value": 11,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 100% нагрузки, мин",
+        "value": 4,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП двойного преобразования для защиты подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000789"
     },
@@ -22711,7 +23323,10 @@
     ],
     "code_1c": "НФ-00000789",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog"
+    ]
   },
   {
     "id": "ups-15",
@@ -22724,7 +23339,73 @@
     "image": "images/products/ups-15/main.webp",
     "placeholder": "🔌",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 3000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 2400,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "On-line, двойное преобразование",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Чистая синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 0,
+        "group": "Питание"
+      },
+      {
+        "label": "Выходы",
+        "value": "6 × IEC C13, 1 × IEC C19",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Входное напряжение при 60% нагрузки, В",
+        "value": "110–285",
+        "group": "Питание"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "Свинцово-кислотный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "Для стойки",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 50% нагрузки, мин",
+        "value": 13,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 100% нагрузки, мин",
+        "value": 4,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП двойного преобразования для защиты подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000873"
     },
@@ -22734,7 +23415,10 @@
     ],
     "code_1c": "НФ-00000873",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog"
+    ]
   },
   {
     "id": "ups-16",
@@ -22747,7 +23431,63 @@
     "image": "images/products/ups-16/main.webp",
     "placeholder": "🔌",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 6000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 6000,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "On-line, двойное преобразование",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Чистая синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время переключения, мс",
+        "value": 0,
+        "group": "Питание"
+      },
+      {
+        "label": "Выходы",
+        "value": "Клеммная колодка",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Номинальное входное напряжение, В",
+        "value": 230,
+        "group": "Питание"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "Для стойки",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 50% нагрузки, мин",
+        "value": 12.2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Автономность при 100% нагрузки, мин",
+        "value": 4,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП двойного преобразования для защиты подключённого оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000843"
     },
@@ -22757,7 +23497,10 @@
     ],
     "code_1c": "НФ-00000843",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog"
+    ]
   },
   {
     "id": "ups-17",
@@ -22770,7 +23513,58 @@
     "image": "images/products/ups-17/main.webp",
     "placeholder": "🔌",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Полная мощность, ВА",
+        "value": 2000,
+        "group": "Питание"
+      },
+      {
+        "label": "Активная мощность, Вт",
+        "value": 1300,
+        "group": "Питание"
+      },
+      {
+        "label": "Тип ИБП",
+        "value": "Линейно-интерактивный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форма сигнала",
+        "value": "Синусоида",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Выходы",
+        "value": "6 × IEC C13, 1 × IEC C19",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, последовательный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Аккумулятор",
+        "value": "Внутренний свинцово-кислотный",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты (Ш × В × Г), мм",
+        "value": "170 × 216 × 440",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Входное напряжение, В",
+        "value": "170–300 (настраиваемое)",
+        "group": "Питание"
+      },
+      {
+        "label": "Назначение",
+        "value": "ИБП Smart-UPS C для защиты компьютерного оборудования.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001138"
     },
@@ -22780,7 +23574,10 @@
     ],
     "code_1c": "НФ-00001138",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://download.se.com/files?p_Doc_Ref=SMC2000I_DATASHEET&p_EnDocType=Product+Data+Sheet&p_File_Name=SMC2000I_DATASHEET_WW_en-GB.pdf"
+    ]
   },
   {
     "id": "access-10",

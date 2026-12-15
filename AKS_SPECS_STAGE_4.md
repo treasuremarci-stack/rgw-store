@@ -179,3 +179,18 @@
 - `network_accessories-10` — [TL-SM321B 1000Base-BX WDM Bi-Directional SFP Module](https://www.omadanetworks.com/en/business-networking/omada-accessory-module-cable/sm321b/). 6 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 12
+
+- `ups-1` — APC Easy UPS RAIL KIT. 700mm for SRV1. SRV2. SRV3kVA. Точная модель или паспорт не указаны. Точный артикул комплекта не указан. Не является ИБП.
+- `ups-2` — UPS MERCURY MAVERICK 750. Точная модель или паспорт не указаны. Maverick 750 не найден в паспорте 850/1050/1550; мощность в Вт и прочие параметры не подтверждены.
+- `ups-3` — UPS MERCURY MAVERICK 850. [Источник](https://www.mercury-me.com/uploads/eflyer/Maverick%20UPS_e-flyer_Global_FA_1655364593.pdf). 
+- `ups-4` — APC Easy UPS SRV RM 2000VA 230V ,with RailKit S. [Источник](https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog). Сверить полный артикул и региональный вариант перед применением паспортных параметров.
+- `ups-5` — UPS MERCURY MAVERICK 1050. [Источник](https://www.mercury-me.com/uploads/eflyer/Maverick%20UPS_e-flyer_Global_FA_1655364593.pdf). 
+- `ups-6` — UPS MERCURY ELITE 1200VA. [Источник](https://mercury-me.com/product/1023). Точный суффикс и мощность в Вт требуют проверки.
+- `ups-7` — UPS MERCURY ELITE 1500 PRO UPS, SCHUKO PLUG. [Источник](https://www.mercury-me.com/uploads/eflyer/Elite1500Pro_e-flyer_2025_UAE_1770882703.pdf). Паспорт региональной версии UAE, тип розеток и батарею сверить с Schuko.
+- `ups-8` — APC Easy UPS BV 650VA, AVR М. [Источник](https://shop.se.com/pro/ae/en/product/bv650i-msx-apc-easy-ups-650va-floor-wall-mount-230v-4x-universal-outlets-avr/). Точный суффикс в названии отсутствует. Параметры приведены для варианта BV650I-MSX.
+- `ups-9` — APC Easy UPS BV 1000VA, AVR, M. [Источник](https://shop.se.com/pro/ae/en/product/bv1000i-msx-apc-easy-ups-1000va-floor-wall-mount-230v-4x-universal-outlets-avr/). Точный суффикс в названии отсутствует. Параметры приведены для варианта BV1000I-MSX.
+- `ups-10` — APC UPS SRV 1 KI. [Источник](https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog). Сверить полный артикул и региональный вариант перед применением паспортных параметров.
+- `ups-11` — UPS MERCURY ELITE 3200VA SMART. [Источник](https://mercury-me.com/uploads/eflyer/Elite3200_Smart_eflyer_1667533425_1712037295.pdf). 
+- `ups-12` — UPS MERCURY ELITE 2200U SMART UPS, SCHUKO PLUG. [Источник](https://www.mercury-me.com/uploads/eflyer/Elite2200U_Smart_eflyer_1655698991.pdf). Тип розеток зависит от исполнения.

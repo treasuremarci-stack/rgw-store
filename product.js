@@ -270,13 +270,6 @@
       if (reviewsPanel) reviewsPanel.hidden = true;
     }
 
-    const buildBlock = $("#buildBlock");
-    if (buildBlock) {
-      buildBlock.hidden = isLaptop;
-      if (isLaptop) buildBlock.setAttribute("aria-hidden", "true");
-      else buildBlock.removeAttribute("aria-hidden");
-    }
-
     const purchaseButton = $("#purchaseButton");
     if (!purchaseButton) return;
     purchaseButton.classList.toggle("laptop-cart-button", isLaptop);
@@ -859,8 +852,6 @@
       categoryLink.textContent = copy.label;
       categoryLink.href = product.categoryUrl || copy.url;
     }
-    const buildDescription = $("#productBuildDescription");
-    if (buildDescription) buildDescription.textContent = "Сохраните " + copy.noun + " для будущего подбора комплектующих и сравнения конфигураций.";
     renderLaptopPilotDescription(product, copy);
 
     const identifiers = product.identifiers || {};
@@ -916,14 +907,6 @@
       activateTab("specs");
       const fullSpecs = $("#fullSpecs");
       if (fullSpecs) fullSpecs.scrollIntoView({behavior:"smooth", block:"start"});
-    });
-    const buildButton = $("#buildButton");
-    const buildBlock = $("#buildBlock");
-    if (buildButton && !(buildBlock && buildBlock.hidden)) buildButton.addEventListener("click", (event) => {
-      const button = event.currentTarget;
-      const added = button.getAttribute("aria-pressed") === "true";
-      button.setAttribute("aria-pressed", String(!added));
-      button.textContent = added ? "Добавить" : "Добавлено";
     });
     initGalleryInteractions();
   }

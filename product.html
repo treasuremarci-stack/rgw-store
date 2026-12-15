@@ -153,13 +153,6 @@
     .availability-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:15px}
     .availability-item{min-height:58px;padding:10px;border-radius:11px;background:#f7f8fb;color:#596276;font-size:11px;line-height:1.35}
     .availability-item strong{display:block;margin-bottom:3px;color:var(--product-ink);font-size:11px}
-    .build-block{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:25px;padding:20px 24px;border:1px solid #dcd9ff;border-radius:18px;background:linear-gradient(110deg,#f7f5ff,#fbfbff)}
-    .build-copy{display:flex;align-items:flex-start;gap:14px}
-    .build-icon{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:#ebe9ff;color:#564de2;font-size:21px}
-    .build-copy h2{margin:0 0 4px;font-size:18px;letter-spacing:-.025em}
-    .build-copy p{margin:0;color:var(--product-muted);font-size:12px}
-    .build-button{flex:0 0 auto;min-height:40px;border:1px solid var(--product-accent);border-radius:10px;background:#fff;color:var(--product-accent);padding:0 15px;font:inherit;font-size:12px;font-weight:850;cursor:pointer;transition:.18s}
-    .build-button:hover,.build-button[aria-pressed=true]{background:var(--product-accent);color:#fff}
     .product-tabs{display:flex;gap:26px;margin-top:42px;border-bottom:1px solid var(--product-border)}
     .product-tab{position:relative;border:0;background:none;padding:0 0 13px;color:var(--product-muted);font:inherit;font-size:14px;font-weight:800;cursor:pointer}
     .product-tab::after{content:"";position:absolute;right:0;bottom:-1px;left:0;height:2px;background:transparent}
@@ -202,7 +195,6 @@
     }
 
     /* Acer pilot: an alternative, reversible specification presentation. */
-    #productContent.laptop-product .build-block{display:none}
     #productContent.laptop-product .laptop-cart-button{gap:8px;min-width:140px;cursor:not-allowed}
     #productContent.laptop-product .laptop-cart-button svg{width:16px;height:16px;flex:0 0 16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
     #productContent.laptop-product .laptop-cart-button:disabled{transform:none}
@@ -294,8 +286,6 @@
       .product-placeholder-icon{width:190px;height:145px}
       .product-placeholder-icon svg{width:135px}
       .product-thumb{width:52px;height:50px}
-      .build-block{display:block;padding:19px}
-      .build-button{width:100%;margin-top:17px}
       .product-tabs{gap:18px;overflow-x:auto}
       .product-tab{white-space:nowrap;font-size:13px}
       .main-spec-row,.full-spec-row{grid-template-columns:1fr;gap:5px}
@@ -385,17 +375,6 @@
           </section>
         </div>
 
-        <section id="buildBlock" class="build-block" aria-label="Добавить товар в сборку">
-          <div class="build-copy">
-            <span class="build-icon" aria-hidden="true">🧩</span>
-            <div>
-              <h2>Добавить товар в сборку</h2>
-              <p id="productBuildDescription">Сохраните товар для будущего подбора комплектующих и сравнения конфигураций.</p>
-            </div>
-          </div>
-          <button id="buildButton" class="build-button" type="button" aria-pressed="false">Добавить</button>
-        </section>
-
         <nav class="product-tabs" aria-label="Разделы товара">
           <button class="product-tab active" type="button" data-tab="specs" aria-controls="tabSpecs" aria-selected="true">Характеристики</button>
           <button class="product-tab" type="button" data-tab="description" aria-controls="tabDescription" aria-selected="false">Описание</button>
@@ -450,6 +429,6 @@
   <footer class="footer"><div class="container footer-inner"><div class="footer-brand">АКС</div><div>Ноутбуки для работы, учёбы и игр • <a href="index.html#contacts">Связаться с АКС →</a></div></div></footer>
   <script src="rgw_catalog_data.js?v=20261210-stock-badge"></script>
   <script src="rgw_global_catalog.js?v=20261210-stock-badge"></script>
-  <script src="product.js?v=20261210-stock-badge"></script>
+  <script src="product.js?v=20261215-remove-builder-ui"></script>
 </body>
 </html>

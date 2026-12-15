@@ -194,3 +194,15 @@
 - `ups-10` — APC UPS SRV 1 KI. [Источник](https://download.se.com/files?p_Doc_Ref=EasyUPS1Ph_Brochure_EN&p_File_Name=Easy+UPS+1+Ph+Online+Long+Model+Family+Overview+1-10+kVA+Consolidated+Family+%28230V%29.pdf&p_enDocType=Catalog). Сверить полный артикул и региональный вариант перед применением паспортных параметров.
 - `ups-11` — UPS MERCURY ELITE 3200VA SMART. [Источник](https://mercury-me.com/uploads/eflyer/Elite3200_Smart_eflyer_1667533425_1712037295.pdf). 
 - `ups-12` — UPS MERCURY ELITE 2200U SMART UPS, SCHUKO PLUG. [Источник](https://www.mercury-me.com/uploads/eflyer/Elite2200U_Smart_eflyer_1655698991.pdf). Тип розеток зависит от исполнения.
+
+### Партия 13
+
+- `access-1` — CPE210 2.4GHz 300Mbps 9dBi Outdoor CPE. [Источник](https://static.tp-link.com/upload/product-overview/2025/202511/20251106/CPE%20series-Datasheet.pdf). 
+- `wifi-7` — TP-LINK Archer T3U Plus AC1300 High Gain Wireless Dual Band Adapter. [Источник](https://static.tp-link.com/2020/202001/20200121/Archer%20T3U%20Plus_1.0_Datasheet.pdf). Паспорт версии 1.0.
+- `wifi-8` — TP-LINK Archer T4U AC1300 Wireless Dual Band USB Adapter. [Источник](https://static.tp-link.com/resources/document/Archer_T4U_V1_Datasheet.pdf). Паспорт версии 1.0.
+- `access-9` — Grandstream GWN7605, WiFi Access Point,. [Источник](https://documentation.grandstream.com/knowledge-base/gwn7605-technical-specifications/). 
+- `bridges-1` — Ubiquiti радиомост M2 400. [Источник](https://store.ui.com/us/en/products/nsm2). 
+- `switches-24` — TP-Link LS1024G LiteWave 24-Port Gigabit Switch. [Источник](https://www.tp-link.com/pk/business-networking/soho-switch-unmanaged/ls1024g/). 
+- `switches-25` — Grandstream GWN7801P, Enterprise Layer 2+ Managed Network Switch, 8-ports Gigabit. [Источник](https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GWN7801%28P%29_GWN7802%28P%29_GWN7803%28P%29_Russian.pdf). 
+- `routers-44` — Куди Cudy WR1200. [Источник](https://www.cudy.com/products/wr1200-1-0). Сверить аппаратную ревизию.
+- `wifi-12` — Ubiquiti adapter 48v Poe. Точная модель или паспорт не указаны. Точный артикул и ток не указаны. Не подтверждён стандарт PoE.

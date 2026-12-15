@@ -381,6 +381,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -428,6 +429,20 @@
   set(["ram-12"], {"kind": "memory","memoryType": "DDR4","capacityGB": 16});
   set(["ram-13"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16});
   set(["ram-14"], {"kind": "memory","memoryType": "DDR5","capacityGB": 16,"speedMTs": 6000});
+  set(["ram-15"], {"kind": "memory","memoryType": "DDR4","capacityGB": 8,"speedMTs": 3200,"formFactor": "DIMM"});
+  set(["ram-16"], {"kind": "memory","memoryType": "DDR4","capacityGB": 32,"speedMTs": 3200,"formFactor": "DIMM"});
+  set(["ram-17"], {"kind": "memory","memoryType": "DDR4","capacityGB": 32,"speedMTs": 3200,"formFactor": "SO-DIMM"});
+  set(["ram-18"], {"kind": "memory","memoryType": "DDR5","capacityGB": 32,"speedMTs": 5600,"formFactor": "DIMM"});
+  set(["ssd-001"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
+  set(["ssd-002"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-003"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-004"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-005"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-006"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-007"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-008"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
+  set(["ssd-009"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-010"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

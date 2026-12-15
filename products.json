@@ -3719,28 +3719,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "2,5 Lexar 512 GB",
+        "label": "Ёмкость",
+        "value": "512 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Ёмкость",
-        "value": "512 ГБ",
+        "label": "Форм-фактор",
+        "value": "2.5″",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
         "value": "SATA",
         "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "2.5\"",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-001/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Lexar 512 GB. ёмкость: 512 ГБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3758,28 +3760,35 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar M.2 2280 NVMe SSD 1ТB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
-        "value": "NVMe",
-        "group": "Интерфейсы"
-      },
-      {
         "label": "Форм-фактор",
         "value": "M.2 2280",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
+        "value": "NVMe",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/ssd-002/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель Lexar M.2 2280 NVMe SSD 1ТB. ёмкость: 1 ТБ, форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3797,28 +3806,35 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar M.2 2280 NVMe SSD 512",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
+        "value": "NVMe",
+        "group": "Интерфейсы"
       },
       {
         "label": "Ёмкость",
         "value": "512 ГБ",
         "group": "Накопители"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "NVMe",
-        "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "M.2 2280",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-003/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель Lexar M.2 2280 NVMe SSD 512. форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3836,34 +3852,44 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Samsung 990 EVO Plus 1TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
         "label": "Скорость чтения",
-        "value": "до 7 250 МБ/с",
+        "value": "7150 МБ/с",
         "group": "Накопители"
       },
       {
         "label": "Скорость записи",
-        "value": "до 6 300 МБ/с",
+        "value": "6300 МБ/с",
         "group": "Накопители"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4 / 5.0 x2",
+        "label": "Ресурс TBW",
+        "value": "600 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4 / 5.0 x2",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "Samsung V-NAND TLC",
+        "group": "Накопители"
       }
     ],
     "images": [
@@ -3871,6 +3897,13 @@
       "images/products/ssd-004/01.webp",
       "images/products/ssd-004/02.webp",
       "images/products/ssd-004/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Samsung 990 Evo plus 1 TB. ёмкость: 1 ТБ, форм-фактор: M.2 2280, тип памяти: Samsung V-NAND TLC.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3888,38 +3921,55 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Samsung 990 EVO Plus 2TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "2 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
         "label": "Скорость чтения",
-        "value": "до 7 250 МБ/с",
+        "value": "7250 МБ/с",
         "group": "Накопители"
       },
       {
         "label": "Скорость записи",
-        "value": "до 6 300 МБ/с",
+        "value": "6300 МБ/с",
         "group": "Накопители"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4 / 5.0 x2",
+        "label": "Ресурс TBW",
+        "value": "1200 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4 / 5.0 x2",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "Samsung V-NAND TLC",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-005/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Samsung 990 Evo plus 2 TB. ёмкость: 2 ТБ, форм-фактор: M.2 2280, тип памяти: Samsung V-NAND TLC.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3937,33 +3987,55 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Samsung 990 PRO 1TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4",
+        "label": "Скорость чтения",
+        "value": "7450 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Скорость записи",
+        "value": "6900 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Ресурс TBW",
+        "value": "600 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4",
         "group": "Интерфейсы"
       },
       {
         "label": "Тип памяти",
-        "value": "V-NAND TLC",
+        "value": "Samsung V-NAND TLC",
         "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-006/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Samsung 990 Pro 1TB. ёмкость: 1 ТБ, форм-фактор: M.2 2280, тип памяти: Samsung V-NAND TLC.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -3981,34 +4053,56 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Samsung 990 PRO 2TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "2 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4",
+        "label": "Скорость чтения",
+        "value": "7450 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Скорость записи",
+        "value": "6900 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Ресурс TBW",
+        "value": "1200 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4",
         "group": "Интерфейсы"
       },
       {
         "label": "Тип памяти",
-        "value": "V-NAND TLC",
+        "value": "Samsung V-NAND TLC",
         "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-007/main.webp",
       "images/products/ssd-007/01.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Samsung 990 Pro 2TB. ёмкость: 2 ТБ, форм-фактор: M.2 2280, тип памяти: Samsung V-NAND TLC.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4026,28 +4120,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "2,5 Lexar 128 GB",
+        "label": "Ёмкость",
+        "value": "128 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Ёмкость",
-        "value": "128 ГБ",
+        "label": "Форм-фактор",
+        "value": "2.5″",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
         "value": "SATA",
         "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "2.5\"",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-008/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Lexar 128 GB. ёмкость: 128 ГБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4065,28 +4161,35 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar M.2 2280 NVMe SSD 2ТB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "2 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
-        "value": "NVMe",
-        "group": "Интерфейсы"
-      },
-      {
         "label": "Форм-фактор",
         "value": "M.2 2280",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
+        "value": "NVMe",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/ssd-009/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель Lexar M.2 2280 NVMe SSD 2ТB. ёмкость: 2 ТБ, форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4104,39 +4207,39 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar NM790 1TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4 NVMe",
-        "group": "Интерфейсы"
-      },
-      {
         "label": "Скорость чтения",
-        "value": "до 7 400 МБ/с",
+        "value": "7400 МБ/с",
         "group": "Накопители"
       },
       {
         "label": "Скорость записи",
-        "value": "до 6 500 МБ/с",
+        "value": "6500 МБ/с",
         "group": "Накопители"
       },
       {
-        "label": "Ресурс записи",
-        "value": "1 000 TBW",
+        "label": "Ресурс TBW",
+        "value": "1000 ТБ",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
@@ -4144,6 +4247,13 @@
       "images/products/ssd-010/01.webp",
       "images/products/ssd-010/02.webp",
       "images/products/ssd-010/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Lexar 1TB LNM 790. ёмкость: 1 ТБ, форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -24017,23 +24127,7 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": "images/products/ram-15/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [
-      {
-        "label": "Производитель",
-        "value": "Lexar",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Модель",
-        "value": "DDR4-3200 UDIMM LD4AU008G-B3200GSST",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Артикул производителя",
-        "value": "LD4AU008G-B3200GSST",
-        "group": "Общие параметры"
-      },
+    "catalogFacts": [
       {
         "label": "Тип памяти",
         "value": "DDR4",
@@ -24045,34 +24139,21 @@
         "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
         "group": "Память"
       },
       {
         "label": "Форм-фактор",
-        "value": "DIMM (UDIMM), 288-pin",
+        "value": "DIMM",
         "group": "Память"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
-        "label": "Комплект",
-        "value": "1 модуль (1×8 ГБ)",
-        "group": "Память"
-      },
-      {
-        "label": "Тайминги",
-        "value": "CL22",
-        "group": "Память"
-      },
-      {
-        "label": "Напряжение",
-        "value": "1.2 В",
-        "group": "Питание"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "288-pin UDIMM",
-        "group": "Память"
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4 3200 8 Gb. тип памяти: DDR4, объём: 8 ГБ, форм-фактор: DIMM.",
+        "group": "Дополнительно"
       }
     ],
     "identifiers": {
@@ -24096,23 +24177,7 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": "images/products/ram-16/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [
-      {
-        "label": "Производитель",
-        "value": "Lexar",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Модель",
-        "value": "DDR4-3200 UDIMM LD4AU032G-B3200GSST",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Артикул производителя",
-        "value": "LD4AU032G-B3200GSST",
-        "group": "Общие параметры"
-      },
+    "catalogFacts": [
       {
         "label": "Тип памяти",
         "value": "DDR4",
@@ -24124,34 +24189,21 @@
         "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
         "group": "Память"
       },
       {
         "label": "Форм-фактор",
-        "value": "DIMM (UDIMM), 288-pin",
+        "value": "DIMM",
         "group": "Память"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
-        "label": "Комплект",
-        "value": "1 модуль (1×32 ГБ)",
-        "group": "Память"
-      },
-      {
-        "label": "Тайминги",
-        "value": "CL22",
-        "group": "Память"
-      },
-      {
-        "label": "Напряжение",
-        "value": "1.2 В",
-        "group": "Питание"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "288-pin UDIMM",
-        "group": "Память"
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4 3200 32 Gb. тип памяти: DDR4, объём: 32 ГБ, форм-фактор: DIMM.",
+        "group": "Дополнительно"
       }
     ],
     "identifiers": {
@@ -24175,23 +24227,7 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": "images/products/ram-17/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [
-      {
-        "label": "Производитель",
-        "value": "Lexar",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Модель",
-        "value": "DDR4-3200 SODIMM LD4AS032G-B3200GSST",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Артикул производителя",
-        "value": "LD4AS032G-B3200GSST",
-        "group": "Общие параметры"
-      },
+    "catalogFacts": [
       {
         "label": "Тип памяти",
         "value": "DDR4",
@@ -24203,34 +24239,21 @@
         "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "3200 МГц",
+        "label": "Скорость передачи данных",
+        "value": "3200 МТ/с",
         "group": "Память"
       },
       {
         "label": "Форм-фактор",
-        "value": "SO-DIMM, 260-pin",
+        "value": "SO-DIMM",
         "group": "Память"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
-        "label": "Комплект",
-        "value": "1 модуль (1×32 ГБ)",
-        "group": "Память"
-      },
-      {
-        "label": "Тайминги",
-        "value": "CL22-22-22-52",
-        "group": "Память"
-      },
-      {
-        "label": "Напряжение",
-        "value": "1.2 В",
-        "group": "Питание"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "260-pin SODIMM",
-        "group": "Память"
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR4-3200 32GB Ноутбук. тип памяти: DDR4, объём: 32 ГБ, форм-фактор: SO-DIMM.",
+        "group": "Дополнительно"
       }
     ],
     "identifiers": {
@@ -24253,23 +24276,7 @@
     "categoryUrl": "rgw_page_ram.html",
     "image": "images/products/ram-18/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [
-      {
-        "label": "Производитель",
-        "value": "Lexar",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Модель",
-        "value": "DDR5-5600 UDIMM LD5U32G56C46ST-BGS",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Артикул производителя",
-        "value": "LD5U32G56C46ST-BGS",
-        "group": "Общие параметры"
-      },
+    "catalogFacts": [
       {
         "label": "Тип памяти",
         "value": "DDR5",
@@ -24281,34 +24288,21 @@
         "group": "Память"
       },
       {
-        "label": "Частота",
-        "value": "5600 МГц",
+        "label": "Скорость передачи данных",
+        "value": "5600 МТ/с",
         "group": "Память"
       },
       {
         "label": "Форм-фактор",
-        "value": "DIMM (UDIMM), 288-pin",
+        "value": "DIMM",
         "group": "Память"
-      },
+      }
+    ],
+    "verifiedSpecs": [
       {
-        "label": "Комплект",
-        "value": "1 модуль (1×32 ГБ)",
-        "group": "Память"
-      },
-      {
-        "label": "Тайминги",
-        "value": "CL46-45-45-90",
-        "group": "Память"
-      },
-      {
-        "label": "Напряжение",
-        "value": "1.1 В",
-        "group": "Питание"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "288-pin UDIMM",
-        "group": "Память"
+        "label": "Описание",
+        "value": "Модуль оперативной памяти Lexar DDR5-5600 32GB. тип памяти: DDR5, объём: 32 ГБ, форм-фактор: DIMM.",
+        "group": "Дополнительно"
       }
     ],
     "identifiers": {

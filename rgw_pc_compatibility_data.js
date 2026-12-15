@@ -385,6 +385,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -488,6 +489,20 @@
   set(["cases-002"], {"kind": "case"});
   set(["cases-003"], {"kind": "case"});
   set(["cases-004"], {"kind": "case"});
+  set(["cases-005"], {"kind": "case"});
+  set(["cases-006"], {"kind": "case"});
+  set(["cases-007"], {"kind": "case"});
+  set(["cases-008"], {"kind": "case"});
+  set(["cases-009"], {"kind": "case"});
+  set(["cases-010"], {"kind": "case","boardFormFactors": ["Micro-ATX","Mini-ITX"]});
+  set(["cases-011"], {"kind": "case","boardFormFactors": ["Micro-ATX","Mini-ITX"]});
+  set(["cases-012"], {"kind": "case","boardFormFactors": ["ATX","Micro-ATX","Mini-ITX"],"maxCpuCoolerHeightMm": 160,"maxGpuLengthMm": 410,"psuFormFactors": ["ATX"]});
+  set(["cases-013"], {"kind": "case","boardFormFactors": ["ATX","Micro-ATX","Mini-ITX"],"maxCpuCoolerHeightMm": 176,"maxGpuLengthMm": 410,"psuFormFactors": ["ATX"]});
+  set(["cases-014"], {"kind": "case","boardFormFactors": ["ATX","Micro-ATX","Mini-ITX"]});
+  set(["cases-015"], {"kind": "case","maxGpuLengthMm": null,"boardFormFactors": ["Mini-ITX"],"maxCpuCoolerHeightMm": 172,"psuFormFactors": ["ATX","SFX","SFX-L"]});
+  set(["cases-016"], {"kind": "case","boardFormFactors": ["ATX","Micro-ATX","Mini-ITX"],"maxCpuCoolerHeightMm": 165,"maxGpuLengthMm": 370,"psuFormFactors": ["ATX"]});
+  set(["cases-017"], {"kind": "case","boardFormFactors": ["Micro-ATX","Mini-ITX"]});
+  set(["cases-18"], {"kind": "case"});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

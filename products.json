@@ -6916,18 +6916,20 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "Hype-M",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Форм-фактор",
+        "label": "Заявленный формат",
         "value": "ATX",
-        "group": "Общие параметры"
+        "group": "Корпус"
       }
     ],
     "images": [
       "images/products/cases-005/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Gamemax Hype-M ATX BK WH.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6945,18 +6947,20 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "INFINITY PLUS",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Форм-фактор",
+        "label": "Заявленный формат",
         "value": "ATX",
-        "group": "Общие параметры"
+        "group": "Корпус"
       }
     ],
     "images": [
       "images/products/cases-006/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Gamemax ATX INFINITY PLUS WT BK.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6972,7 +6976,14 @@
       "family": "360"
     },
     "catalogFacts": [],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус 360.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cases-008",
@@ -6988,7 +6999,14 @@
       "family": "Vision USB 3.0"
     },
     "catalogFacts": [],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Vision USB 3.0.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cases-009",
@@ -7003,23 +7021,19 @@
     "identifiers": {
       "modelNumber": "C285M"
     },
-    "catalogFacts": [
-      {
-        "label": "Модель",
-        "value": "C285M",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "White",
-        "group": "Общие параметры"
-      }
-    ],
+    "catalogFacts": [],
     "images": [
       "images/products/cases-009/main.webp",
       "images/products/cases-009/front.webp",
       "images/products/cases-009/angle.webp",
       "images/products/cases-009/interior.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Aigo C285M Black White.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7038,44 +7052,34 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CH370",
+        "label": "Поддерживаемые платы",
+        "value": "Mini-ITX / Micro-ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Цвет",
-        "value": "White",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "413 × 215 × 431 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Тип корпуса",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
       },
       {
-        "label": "Поддержка радиатора",
-        "value": "до 360 мм",
-        "group": "Охлаждение"
+        "label": "Отсеки 2.5″",
+        "value": "2+1",
+        "group": "Корпус"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CH 370 WHITE",
-        "group": "Общие параметры"
+        "label": "Установленные вентиляторы",
+        "value": "Rear: 1×120mm",
+        "group": "Корпус"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "Белый",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "CH 370",
-        "group": "Дополнительно"
+        "label": "Передние разъёмы",
+        "value": "USB3.0×2、Audio×1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7090,7 +7094,13 @@
       "images/products/case-001/rear.webp",
       "images/products/case-001/top.webp"
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CH 370 WHITE.",
+        "group": "Дополнительно"
+      }
+    ],
     "code_1c": "НФ-00000597",
     "stock": 1,
     "availability": "В наличии"
@@ -7111,44 +7121,34 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CH370",
+        "label": "Поддерживаемые платы",
+        "value": "Mini-ITX / Micro-ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Цвет",
-        "value": "Black",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "413 × 215 × 431 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Тип корпуса",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
       },
       {
-        "label": "Поддержка радиатора",
-        "value": "до 360 мм",
-        "group": "Охлаждение"
+        "label": "Отсеки 2.5″",
+        "value": "2+1",
+        "group": "Корпус"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CH 370 BLACK",
-        "group": "Общие параметры"
+        "label": "Установленные вентиляторы",
+        "value": "Rear: 1×120mm",
+        "group": "Корпус"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "Чёрный",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "CH 370",
-        "group": "Дополнительно"
+        "label": "Передние разъёмы",
+        "value": "USB3.0×2、Audio×1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7163,7 +7163,13 @@
       "images/products/case-002/rear.webp",
       "images/products/case-002/top.webp"
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CH 370 BLACK.",
+        "group": "Дополнительно"
+      }
+    ],
     "code_1c": "НФ-00000598",
     "stock": 1,
     "availability": "В наличии"
@@ -7184,24 +7190,54 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CG530 4F",
+        "label": "Поддерживаемые платы",
+        "value": "ITX/Micro-ATX/ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CG530 4F",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "440 × 285 × 399 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
+        "label": "Форм-фактор БП",
+        "value": "ATX PS2（maximum length: 210mm）",
+        "group": "Питание"
       },
       {
-        "label": "Характеристика 1",
-        "value": "CG530 4F",
-        "group": "Дополнительно"
+        "label": "Максимальная длина видеокарты",
+        "value": "410 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Максимальная высота кулера",
+        "value": "160 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
+      },
+      {
+        "label": "Отсеки 2.5″",
+        "value": "2+1",
+        "group": "Корпус"
+      },
+      {
+        "label": "Установленные вентиляторы",
+        "value": "Side: 3×120mm(PWM+ARGB Reverse Blade)",
+        "group": "Корпус"
+      },
+      {
+        "label": "Поддержка радиаторов",
+        "value": "Front: NA",
+        "group": "Корпус"
+      },
+      {
+        "label": "Передние разъёмы",
+        "value": "USB3.0×2、Gen2 Type-C x1、Audio/Mic×1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7216,7 +7252,13 @@
       "images/products/case-003/rear.webp",
       "images/products/case-003/top.webp"
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CG530 4F.",
+        "group": "Дополнительно"
+      }
+    ],
     "code_1c": "НФ-00000777",
     "stock": 1,
     "availability": "В наличии"
@@ -7236,24 +7278,54 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CG580 4F V2",
+        "label": "Поддерживаемые платы",
+        "value": "ITX/Micro-ATX/ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CG580 4F V2",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "437 × 235 × 501 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
+        "label": "Форм-фактор БП",
+        "value": "ATX PS2(maximum length: 210mm)",
+        "group": "Питание"
       },
       {
-        "label": "Характеристика 1",
-        "value": "CG580 4F V2",
-        "group": "Дополнительно"
+        "label": "Максимальная длина видеокарты",
+        "value": "410 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Максимальная высота кулера",
+        "value": "176 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
+      },
+      {
+        "label": "Отсеки 2.5″",
+        "value": "2",
+        "group": "Корпус"
+      },
+      {
+        "label": "Установленные вентиляторы",
+        "value": "Side:3×120mm(PWM+ARGB Reverse Blade)",
+        "group": "Корпус"
+      },
+      {
+        "label": "Поддержка радиаторов",
+        "value": "Front: NA",
+        "group": "Корпус"
+      },
+      {
+        "label": "Передние разъёмы",
+        "value": "USB3.0×2/Gen2 Type-C×1/Audio&Mic×1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7264,7 +7336,13 @@
       "images/products/case-004/rear.webp",
       "images/products/case-004/top.webp"
     ],
-    "verifiedSpecs": []
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CG580 4F V2.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cases-014",
@@ -7282,24 +7360,29 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "MATREXX 50",
+        "label": "Поддерживаемые платы",
+        "value": "Mini-ITX/Micro-ATX/ATX/E-ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE MATREXX 50",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "442X210X479 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
       },
       {
-        "label": "Характеристика 1",
-        "value": "MATREXX 50",
-        "group": "Дополнительно"
+        "label": "Отсеки 2.5″",
+        "value": "4",
+        "group": "Корпус"
+      },
+      {
+        "label": "Передние разъёмы",
+        "value": "USB2.0×2、USB3.0×1、Audio×1、Mic×1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7314,7 +7397,13 @@
       "images/products/case-005/rear.webp",
       "images/products/case-005/top.webp"
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE MATREXX 50.",
+        "group": "Дополнительно"
+      }
+    ],
     "code_1c": "НФ-00000816",
     "stock": 1,
     "availability": "В наличии"
@@ -7335,34 +7424,54 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CH160",
+        "label": "Поддерживаемые платы",
+        "value": "Mini-ITX",
         "group": "Общие параметры"
       },
       {
-        "label": "Цвет",
-        "value": "White",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "336 × 200 × 283.5 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CH 160 WHITE",
-        "group": "Общие параметры"
+        "label": "Форм-фактор БП",
+        "value": "ATX PS2（maximum length: 140mm）/ SFX / SFX-L",
+        "group": "Питание"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
+        "label": "Максимальная высота кулера",
+        "value": "172 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Цвет",
-        "value": "Белый",
-        "group": "Дополнительно"
+        "label": "Отсеки 3.5″",
+        "value": "1",
+        "group": "Корпус"
       },
       {
-        "label": "Характеристика 1",
-        "value": "CH 160",
-        "group": "Дополнительно"
+        "label": "Отсеки 2.5″",
+        "value": "1",
+        "group": "Корпус"
+      },
+      {
+        "label": "Установленные вентиляторы",
+        "value": "None",
+        "group": "Корпус"
+      },
+      {
+        "label": "Поддержка радиаторов",
+        "value": "None",
+        "group": "Корпус"
+      },
+      {
+        "label": "Передние разъёмы",
+        "value": "USB3.0×2、Audio×1、Gen2 Type-C×1",
+        "group": "Корпус"
+      },
+      {
+        "label": "Максимальная длина видеокарты",
+        "value": "305 мм с SFX/SFX-L, 230 мм с ATX",
+        "group": "Габариты"
       }
     ],
     "images": [
@@ -7376,7 +7485,13 @@
       "images/products/case-006/rear.webp",
       "images/products/case-006/top.webp"
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CH 160 WHITE.",
+        "group": "Дополнительно"
+      }
+    ],
     "code_1c": "НФ-00000596",
     "stock": 1,
     "availability": "В наличии"
@@ -7396,24 +7511,54 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CC560 LIMITED V2",
+        "label": "Поддерживаемые платы",
+        "value": "Mini-ITX / Micro-ATX / ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CC560 LIMITED V2",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "432 × 215 × 483 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
+        "label": "Форм-фактор БП",
+        "value": "ATX PS2 （maximum length: 170mm）",
+        "group": "Питание"
       },
       {
-        "label": "Характеристика 1",
-        "value": "CC560 LIMITED V2",
-        "group": "Дополнительно"
+        "label": "Максимальная длина видеокарты",
+        "value": "370 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Максимальная высота кулера",
+        "value": "165 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
+      },
+      {
+        "label": "Отсеки 2.5″",
+        "value": "2+1",
+        "group": "Корпус"
+      },
+      {
+        "label": "Установленные вентиляторы",
+        "value": "None",
+        "group": "Корпус"
+      },
+      {
+        "label": "Поддержка радиаторов",
+        "value": "Front: 120/140/240/280/360mm",
+        "group": "Корпус"
+      },
+      {
+        "label": "Передние разъёмы",
+        "value": "USB3.0×1 / USB2.0×1 / Audio×1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7428,7 +7573,13 @@
       "images/products/case-007/rear.webp",
       "images/products/case-007/top.webp"
     ],
-    "verifiedSpecs": []
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CC560 LIMITED V2.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cases-017",
@@ -7445,24 +7596,34 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "CG380 3F",
+        "label": "Поддерживаемые платы",
+        "value": "ITX/Micro-ATX",
         "group": "Общие параметры"
       },
       {
-        "label": "Модель",
-        "value": "DeepCool CASE CG380 3F",
-        "group": "Общие параметры"
+        "label": "Размеры",
+        "value": "437 × 235 × 451 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Производитель",
-        "value": "deepcool",
-        "group": "Общие параметры"
+        "label": "Отсеки 3.5″",
+        "value": "2",
+        "group": "Корпус"
       },
       {
-        "label": "Характеристика 1",
-        "value": "CG380 3F",
-        "group": "Дополнительно"
+        "label": "Отсеки 2.5″",
+        "value": "3",
+        "group": "Корпус"
+      },
+      {
+        "label": "Установленные вентиляторы",
+        "value": "Side: 2×120mm",
+        "group": "Корпус"
+      },
+      {
+        "label": "Передние разъёмы",
+        "value": "USB3.0 x2/Gen2 Type-C x1/Audio/Mic x1",
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -7473,7 +7634,13 @@
       "images/products/case-008/rear.webp",
       "images/products/case-008/top.webp"
     ],
-    "verifiedSpecs": []
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус CASE CG380 3F.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "psu-001",
@@ -23431,8 +23598,20 @@
     "categoryUrl": "rgw_page_cases.html",
     "image": null,
     "placeholder": "🖥️",
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Заявленный формат",
+        "value": "ATX",
+        "group": "Корпус"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Gamemax Siega Pro ATX BK WH.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000895"
     },

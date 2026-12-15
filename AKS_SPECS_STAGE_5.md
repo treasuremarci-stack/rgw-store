@@ -2,7 +2,7 @@
 
 Источники приведены для каждой позиции. Указанные в примечаниях расхождения требуют проверки маркировки. Значения из документации оригинального изделия нельзя считать ресурсом стороннего аналога.
 
-Проверено позиций 47 из 111. С подтверждёнными параметрами 47. Позиций с открытыми вопросами 35.
+Проверено позиций 59 из 111. С подтверждёнными параметрами 57. Позиций с открытыми вопросами 42.
 
 ## Распределение категорий
 
@@ -120,6 +120,18 @@
 | intercoms-1 · Домофон Аналоговый Видеодомофон Dahua KTA02 Kit комплект | Тип устройства — Аналоговый видеодомофон; Разрешение экрана — 1024 × 600; Питание — 12 В DC, 1 А; Комплектация — DHI-VTO1000J, DHI-VTH1020J; Габариты монитора — 133,9 × 182,7 × 17,7 мм; Вес монитора — 0,25 кг | [1](https://www.dahuasecurity.com/products/Video-Intercoms/Kits/Analog-Kits/KTA02) | — |
 | intercoms-2 · Домофон IP Видеодомофон Dahua KTP01(S) Kit комплект | Тип устройства — IP-видеодомофон; Питание — PoE; Комплектация — Вызывная панель, монитор, сетевое оборудование, адаптер и крепления | [1](https://www.dahuasecurity.com/asset/upload/uploads/soft/20210129/Catalog_Video-Intercom_Access-Control_Alarm_building_V3.0_EN_202012%2856P%29-%281%29.pdf) | Каталог указывает семейство KTP01(F)/(S). Точный состав и разрешение уточнить по комплекту. |
 | intercoms-3 · Домофон Электромеханический Замок Dahua ASF601A | Тип устройства — Электромеханический замок; Вес — 1,25 кг | [1](https://www.dahuasecurity.com/products/network-products/explosion-proof-%26-anti-corrosion/Accessories/Electric-Bolt-Locks/ASF601A) | — |
+| cartridges-1 · Картридж Canon cartridge CF238X/CRG-737 Аsta | Не подтверждены | — | CF238X относится к HP, CRG-737 к Canon. Уточнить фактический код и производителя ASTA. |
+| cartridges-2 · Картридж Canon cartridge CRG-051D | Тип устройства — Фотобарабан; Код расходника — Canon 051; Совместимые устройства — Canon LBP162dw, MF264dw, MF267dw, MF269dw | [1](https://www.usa.canon.com/shop/p/051-black-drum-cartridge) | В каталоге обозначение 051D. Сверить маркировку барабана, ресурс не подтверждён. |
+| cartridges-3 · Картридж CF219A | Тип устройства — Фотобарабан; Код расходника — HP CF219A (19A); Ресурс оригинала — 12 000 стр. (заявлено HP) | [1](https://www.hp.com/us-en/shop/pdp/hp-19a-original-laserjet-imaging-drum?printer=HP+LaserJet+Ultra+M134a) | — |
+| cartridges-4 · Картридж Xerox 3130 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox Phaser 3130 | [1](https://www.office.xerox.com/latest/XOGPL-08) | Точный код и ёмкость не указаны. |
+| cartridges-5 · Картридж Xerox 3140 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox Phaser 3140 | [1](https://www.office.xerox.com/latest/314BR-014.PDF) | Уточнить стандартный 108R00908 или увеличенный 108R00909. |
+| cartridges-6 · Картридж Xerox 3345 | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox WorkCentre 3345 | [1](https://www.shop.xerox.com/catalog/legacy/view/sku/workcentre-3345/) | Уточнить код и ёмкость картриджа. |
+| cartridges-7 · Картридж 703A FX-10/12 | Не подтверждены | — | 703A и FX-10/FX-12 требуют проверки фактического кода. |
+| cartridges-8 · Картридж Canon ЕР 27 | Тип устройства — Тонер-картридж; Код расходника — Canon EP-27 | [1](https://www.dns-shop.ru/product/9a59dc6fbba252d7/kartridz-lazernyj-canon-ep-27-cernyj/) | Совместимые устройства и ресурс уточнить по региональному паспорту. |
+| cartridges-9 · Картридж hp 53A | Тип устройства — Тонер-картридж; Код расходника — HP Q7553A (53A); Ресурс оригинала — 3000 стр. (ISO/IEC 19752) | [1](https://www.hp.com/us-en/shop/pdp/hp-53a-black-original-laserjet-toner-cartridge) | — |
+| cartridges-10 · Картридж SAMSUNG MLT-D101S | Тип устройства — Тонер-картридж; Код расходника — Samsung MLT-D101S; Совместимые устройства — Samsung ML-2160, ML-2165, SCX-3400, SCX-3405; Ресурс оригинала — 1500 стр. (ISO/IEC 19752) | [1](https://www.hp.com/gb-en/shop/products/supplies/hp-mlt-d101s-black-original-toner-cartridge-su696a) | — |
+| cartridges-11 · Картридж SAMSUNG MLT-D111S | Тип устройства — Тонер-картридж; Код расходника — Samsung MLT-D111S; Совместимые устройства — Samsung Xpress M2020, M2022, M2070; Ресурс оригинала — 1000 стр. (заявлено HP) | [1](https://www.hp.com/emea_middle_east-en/products/samsung-toner/product-details/17403136) | — |
+| cartridges-12 · Картридж CB435A Asta | Тип устройства — Тонер-картридж; Код расходника — CB435A; Совместимые устройства — HP LaserJet P1002, P1003, P1004, P1005, P1006, P1009; Ресурс по заявлению ASTA — 1500 стр. (стандарт не указан) | [1](https://www.astaoffice.com/product/asta-factory-wholesale-compatible-cb435a-35a-toner-cartridge-for-hp-laser-printer.html) | — |
 
 ## Проверки интерфейса
 

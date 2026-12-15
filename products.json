@@ -8609,10 +8609,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Фотобарабан",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Canon 051",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP162dw, MF264dw, MF267dw, MF269dw",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.usa.canon.com/shop/p/051-black-drum-cartridge"
     ]
   },
   {
@@ -8637,10 +8656,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Фотобарабан",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP CF219A (19A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "12 000 стр. (заявлено HP)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-3/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/us-en/shop/pdp/hp-19a-original-laserjet-imaging-drum?printer=HP+LaserJet+Ultra+M134a"
     ]
   },
   {
@@ -8665,10 +8703,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3130",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-4/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.office.xerox.com/latest/XOGPL-08"
     ]
   },
   {
@@ -8693,10 +8745,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3140",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.office.xerox.com/latest/314BR-014.PDF"
     ]
   },
   {
@@ -8721,10 +8787,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox WorkCentre 3345",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.shop.xerox.com/catalog/legacy/view/sku/workcentre-3345/"
     ]
   },
   {
@@ -8772,10 +8852,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Canon EP-27",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/9a59dc6fbba252d7/kartridz-lazernyj-canon-ep-27-cernyj/"
     ]
   },
   {
@@ -8800,10 +8894,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP Q7553A (53A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "3000 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/us-en/shop/pdp/hp-53a-black-original-laserjet-toner-cartridge"
     ]
   },
   {
@@ -8828,10 +8941,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Samsung MLT-D101S",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Samsung ML-2160, ML-2165, SCX-3400, SCX-3405",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "1500 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/gb-en/shop/products/supplies/hp-mlt-d101s-black-original-toner-cartridge-su696a"
     ]
   },
   {
@@ -8856,10 +8993,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Samsung MLT-D111S",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Samsung Xpress M2020, M2022, M2070",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "1000 стр. (заявлено HP)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-11/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/emea_middle_east-en/products/samsung-toner/product-details/17403136"
     ]
   },
   {
@@ -8879,10 +9040,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CB435A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet P1002, P1003, P1004, P1005, P1006, P1009",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс по заявлению ASTA",
+        "value": "1500 стр. (стандарт не указан)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-12/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/product/asta-factory-wholesale-compatible-cb435a-35a-toner-cartridge-for-hp-laser-printer.html"
     ]
   },
   {

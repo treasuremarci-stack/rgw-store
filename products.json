@@ -22484,5 +22484,114 @@
     "code_1c": "НФ-00001148",
     "stock": 1,
     "availability": "В наличии"
+  },
+  {
+    "id": "1c-00000668",
+    "sku": "НФ-00000668",
+    "code_1c": "НФ-00000668",
+    "name": "Видеокарта GALAX GeForce GT 730 4GB DDR3 128-bit",
+    "brand": "GALAX",
+    "category": "Видеокарты",
+    "categoryName": "Видеокарты",
+    "categoryUrl": "rgw_page_gpus.html",
+    "image": "images/products/1c-00000668/main.webp",
+    "images": [
+      "images/products/1c-00000668/main.webp",
+      "images/products/1c-00000668/01.webp",
+      "images/products/1c-00000668/02.webp",
+      "images/products/1c-00000668/03.webp",
+      "images/products/1c-00000668/04.webp"
+    ],
+    "placeholder": null,
+    "identifiers": {
+      "code_1c": "НФ-00000668",
+      "modelNumber": "73GQF8HX00HD"
+    },
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "GALAX GeForce GT 730 4GB DDR3",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Графика",
+        "value": "NVIDIA GeForce GT 730",
+        "group": "Графика"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "4 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR3",
+        "group": "Графика"
+      },
+      {
+        "label": "Шина памяти",
+        "value": "128 бит",
+        "group": "Графика"
+      },
+      {
+        "label": "Частота GPU",
+        "value": "700 МГц",
+        "group": "Графика"
+      },
+      {
+        "label": "Частота памяти",
+        "value": "667 МГц (эффективная 1333 МГц)",
+        "group": "Графика"
+      },
+      {
+        "label": "CUDA-ядер",
+        "value": "384",
+        "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCI Express 2.0 x8",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Видеовыходы",
+        "value": "DVI-I Dual Link, HDMI, VGA",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Рекомендуемый блок питания",
+        "value": "от 300 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты с планкой",
+        "value": "158,7 × 85 × 28 мм",
+        "group": "Размеры"
+      },
+      {
+        "label": "Габариты без планки",
+        "value": "144,7 × 68 × 25 мм",
+        "group": "Размеры"
+      },
+      {
+        "label": "Охлаждение",
+        "value": "Радиатор и один вентилятор",
+        "group": "Охлаждение"
+      }
+    ],
+    "sourceUrls": [
+      "https://galax.com/en/product/galax-geforce-gt-730-4gb-ddr3/"
+    ],
+    "pcCompatibility": {
+      "kind": "gpu",
+      "gpuModel": "GT 730",
+      "slot": "x8",
+      "pcieGen": 2,
+      "boardPowerW": null,
+      "recommendedPsuW": 300,
+      "lengthMm": 158.7,
+      "heightMm": 85,
+      "slotWidth": null
+    }
   }
 ]

@@ -4271,39 +4271,39 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar NM790 2TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "2 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4 NVMe",
-        "group": "Интерфейсы"
-      },
-      {
         "label": "Скорость чтения",
-        "value": "до 7 400 МБ/с",
+        "value": "7400 МБ/с",
         "group": "Накопители"
       },
       {
         "label": "Скорость записи",
-        "value": "до 6 500 МБ/с",
+        "value": "6500 МБ/с",
         "group": "Накопители"
       },
       {
-        "label": "Ресурс записи",
-        "value": "1 500 TBW",
+        "label": "Ресурс TBW",
+        "value": "1500 ТБ",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
@@ -4311,6 +4311,13 @@
       "images/products/ssd-011/01.webp",
       "images/products/ssd-011/02.webp",
       "images/products/ssd-011/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Lexar 2TB LNM 790. ёмкость: 2 ТБ, форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4328,39 +4335,31 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "HP FX700 512GB",
-        "group": "Накопители"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "512 ГБ",
-        "group": "Накопители"
-      },
-      {
         "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4 NVMe 2.0",
-        "group": "Интерфейсы"
-      },
-      {
-        "label": "Скорость чтения",
-        "value": "до 6 300 МБ/с",
-        "group": "Накопители"
-      },
-      {
-        "label": "Скорость записи",
-        "value": "до 3 100 МБ/с",
+        "label": "Ёмкость",
+        "value": "512 ГБ",
         "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-012/main.webp",
       "images/products/ssd-012/01.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель HP FX 700 NVMe SSD 512.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4378,23 +4377,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "NVMe Samsung 256 Gb",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "256 ГБ",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/ssd-013/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Samsung 256 Gb. ёмкость: 256 ГБ.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4412,28 +4418,35 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Kingston M.2 2280 NVMe SSD 1 TB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
-        "value": "NVMe",
-        "group": "Интерфейсы"
-      },
-      {
         "label": "Форм-фактор",
         "value": "M.2 2280",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
+        "value": "NVMe",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/ssd-014/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель Kingston M.2 2280 NVMe SSD 1 TB. ёмкость: 1 ТБ, форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4451,28 +4464,55 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Samsung 980 512GB",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "512 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
         "group": "Интерфейсы"
       },
       {
-        "label": "PCIe",
-        "value": "3.0 x4 NVMe",
+        "label": "Скорость чтения",
+        "value": "3100 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Скорость записи",
+        "value": "2600 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Ресурс TBW",
+        "value": "300 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 3.0 x4",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "Samsung V-NAND 3bit MLC",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-015/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Samsung 980 512 Gb. ёмкость: 512 ГБ, форм-фактор: M.2 2280, тип памяти: Samsung V-NAND 3bit MLC.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4490,34 +4530,36 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar THOR PRO 512GB",
-        "group": "Накопители"
-      },
-      {
-        "label": "Ёмкость",
-        "value": "512 ГБ",
-        "group": "Накопители"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "NVMe",
-        "group": "Интерфейсы"
-      },
-      {
         "label": "Форм-фактор",
         "value": "M.2 2280",
         "group": "Накопители"
       },
       {
-        "label": "PCIe",
-        "value": "4.0 x4 NVMe",
+        "label": "Интерфейс",
+        "value": "PCIe",
         "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
+        "value": "NVMe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ёмкость",
+        "value": "512 ГБ",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-016/main.webp",
       "images/products/ssd-016/01.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель Lexar THOR PRO M.2 2280 NVMe SSD 512. форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4535,28 +4577,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "2,5 Lexar 1TB",
+        "label": "Ёмкость",
+        "value": "1 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Ёмкость",
-        "value": "1 ТБ",
+        "label": "Форм-фактор",
+        "value": "2.5″",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
         "value": "SATA",
         "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "2.5\"",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-017/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Lexar 1TB. ёмкость: 1 ТБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4574,28 +4618,35 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "Lexar M.2 2280 NVMe SSD 256",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
         "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Протокол",
+        "value": "NVMe",
+        "group": "Интерфейсы"
       },
       {
         "label": "Ёмкость",
         "value": "256 ГБ",
         "group": "Накопители"
-      },
-      {
-        "label": "Интерфейс",
-        "value": "NVMe",
-        "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "M.2 2280",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-018/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель Lexar M.2 2280 NVMe SSD 256. форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4613,28 +4664,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "2,5 Kingston 480 Gb",
+        "label": "Ёмкость",
+        "value": "480 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Ёмкость",
-        "value": "480 ГБ",
+        "label": "Форм-фактор",
+        "value": "2.5″",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
         "value": "SATA",
         "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "2.5\"",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-019/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Kingston 480 Gb. ёмкость: 480 ГБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4652,28 +4705,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "2,5 Lexar 2TB",
+        "label": "Ёмкость",
+        "value": "2 ТБ",
         "group": "Накопители"
       },
       {
-        "label": "Ёмкость",
-        "value": "2 ТБ",
+        "label": "Форм-фактор",
+        "value": "2.5″",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
         "value": "SATA",
         "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "2.5\"",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-020/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Lexar 2TB. ёмкость: 2 ТБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4691,18 +4746,38 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "NVMe Lexar 512 GB LNM 790",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
         "value": "512 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Интерфейс",
+        "label": "Форм-фактор",
+        "value": "M.2 2280",
+        "group": "Накопители"
+      },
+      {
+        "label": "Протокол",
         "value": "NVMe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Скорость чтения",
+        "value": "7200 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Скорость записи",
+        "value": "4400 МБ/с",
+        "group": "Накопители"
+      },
+      {
+        "label": "Ресурс TBW",
+        "value": "500 ТБ",
+        "group": "Накопители"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 4.0 x4",
         "group": "Интерфейсы"
       }
     ],
@@ -4711,6 +4786,13 @@
       "images/products/ssd-021/01.webp",
       "images/products/ssd-021/02.webp",
       "images/products/ssd-021/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель NVMe Lexar 512 GB LNM 790. ёмкость: 512 ГБ, форм-фактор: M.2 2280.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4728,28 +4810,30 @@
     },
     "catalogFacts": [
       {
-        "label": "Накопитель",
-        "value": "2,5 Lexar 256 GB",
+        "label": "Ёмкость",
+        "value": "256 ГБ",
         "group": "Накопители"
       },
       {
-        "label": "Ёмкость",
-        "value": "256 ГБ",
+        "label": "Форм-фактор",
+        "value": "2.5″",
         "group": "Накопители"
       },
       {
         "label": "Интерфейс",
         "value": "SATA",
         "group": "Интерфейсы"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "2.5\"",
-        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/ssd-022/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Lexar 256 GB. ёмкость: 256 ГБ, форм-фактор: 2.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6388,13 +6472,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Серия",
-        "value": "WD Purple",
-        "group": "Накопители"
-      },
-      {
         "label": "Ёмкость",
-        "value": "1 TB",
+        "value": "1 ТБ",
         "group": "Накопители"
       },
       {
@@ -6403,13 +6482,20 @@
         "group": "Интерфейсы"
       },
       {
-        "label": "Назначение",
-        "value": "Видеонаблюдение",
-        "group": "Дополнительно"
+        "label": "Форм-фактор",
+        "value": "3.5″",
+        "group": "Накопители"
       }
     ],
     "images": [
       "images/products/hdd-001/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель WD Purple 1 TB New. ёмкость: 1 ТБ, форм-фактор: 3.5″.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -22053,8 +22139,20 @@
     "categoryUrl": "rgw_page_ssd.html",
     "image": "images/products/ssd-23/main.webp",
     "placeholder": "💾",
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Ёмкость",
+        "value": "1 ТБ",
+        "group": "Накопители"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Накопитель 2,5 Lexar 1TB NM610. ёмкость: 1 ТБ.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001104"
     },

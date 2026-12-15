@@ -382,6 +382,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -443,6 +444,20 @@
   set(["ssd-008"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
   set(["ssd-009"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
   set(["ssd-010"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-011"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-012"], {"kind": "storage","storageInterface": "NVMe"});
+  set(["ssd-013"], {"kind": "storage","storageInterface": "NVMe"});
+  set(["ssd-014"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-015"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-016"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-017"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
+  set(["ssd-018"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-019"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
+  set(["ssd-020"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
+  set(["ssd-021"], {"kind": "storage","storageInterface": "NVMe","formFactor": "M.2 2280","m2Length": 2280});
+  set(["ssd-022"], {"kind": "storage","storageInterface": "SATA","formFactor": "2.5″","mountType": "2.5"});
+  set(["ssd-23"], {"kind": "storage"});
+  set(["hdd-001"], {"kind": "storage","storageInterface": "SATA","formFactor": "3.5″","mountType": "3.5"});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

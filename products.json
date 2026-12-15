@@ -15340,10 +15340,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R02306",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3320",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.sundatasupply.com/product-detail/xerox-106r02306-micr/phaser-3320"
     ]
   },
   {
@@ -15363,10 +15382,39 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R01273",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Цвет",
+        "value": "Жёлтый",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 6110, 6110MFP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "1000 стр. (ISO/IEC 19798)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.shop.xerox.com/106r01273"
     ]
   },
   {
@@ -15386,10 +15434,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Комплект тонер-картриджей",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Цвет",
+        "value": "Чёрный, голубой, пурпурный, жёлтый",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 6125",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-7/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.office.xerox.com/latest/613BR-014.PDF"
     ]
   },
   {
@@ -15409,10 +15476,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R01529",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox WorkCentre 3550",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/characteristics/5af4e8d8ba102ff4/kartridz-lazernyj-sakura-printing-106r01529-cernyj-s-cipom/"
     ]
   },
   {
@@ -15437,10 +15523,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R02732",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3610, WorkCentre 3615",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/characteristics/5af4e8f8ba102ff4/kartridz-lazernyj-sakura-printing-106r02732-cernyj/"
     ]
   },
   {
@@ -15465,10 +15570,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Фотобарабан",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "113R00773",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3610, WorkCentre 3615, 3655",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "до 68 000 стр. (заявлено Xerox)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.shop.xerox.com/113r00773"
     ]
   },
   {

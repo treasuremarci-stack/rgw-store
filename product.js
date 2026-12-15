@@ -230,6 +230,25 @@
   function renderLaptopPilotDescription(product, copy) {
     const descriptionText = $("#productDescriptionText");
     if (!descriptionText) return;
+    const specCategories = new Set(["Принтеры и МФУ", "Картриджи", "Расходные материалы", "Проекторы и экраны", "Аналоговые камеры", "IP-камеры", "Видеорегистраторы", "Домофоны"]);
+    if (specCategories.has(product.category) && product.sourceUrls?.length && product.verifiedSpecs?.length) {
+      const values = new Map(product.verifiedSpecs.map(item => [item.label, item.value]));
+      const sentences = [
+        ["Технология печати", "Технология печати"],
+        ["Скорость ч/б печати", "Скорость чёрно-белой печати"],
+        ["Нативное разрешение", "Нативное разрешение"],
+        ["Световой поток", "Световой поток"],
+        ["Разрешение камеры", "Разрешение камеры"],
+        ["Тип устройства", "Тип устройства"],
+        ["Код расходника", "Код расходника"],
+        ["Совместимые устройства", "Совместимые устройства"]
+      ].filter(([key]) => values.has(key)).slice(0, 3)
+        .map(([key, title]) => title + " — " + String(values.get(key)).replace(/[.]$/, "") + ".");
+      if (sentences.length) {
+        descriptionText.textContent = sentences.join(" ");
+        return;
+      }
+    }
     const presentation = laptopSpecPresentation(product);
     if (presentation !== "pilot-v3" || product.id !== "laptop-001") {
       descriptionText.textContent = "Здесь собраны основные характеристики конкретной конфигурации " + copy.genitive + ".";

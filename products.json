@@ -14414,10 +14414,95 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "30 стр/мин (Letter)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "600 × 400 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "150 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "600 × 600 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Автоподатчик",
+        "value": "35 листов",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Совместимые расходные материалы",
+        "value": "Canon 071, 071H",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "390 × 374 × 368 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "11,5 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://oip.manual.canon/USRMA-7868-zz-SSM-270-enUS/contents/devu-mcn-spec-basic.html",
+      "https://s7d1.scene7.com/is/content/canon/imageCLASS-MF273-MF275-Brochurepdf"
     ]
   },
   {
@@ -14442,10 +14527,94 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "18 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "600 × 400 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "8000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "150 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "600 × 600 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Совместимые расходные материалы",
+        "value": "Canon 725",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "372 × 276 × 254 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "8,2 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://canon.a.bigcontent.io/v1/static/i-sensys_mf3010-EN-EU-635859407535766274YA"
     ]
   },
   {
@@ -14475,10 +14644,79 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Струйная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "8 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "8 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "5760 × 1440 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "100 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Wi-Fi, Wi-Fi Direct",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Габариты",
+        "value": "403 × 369 × 149 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "6 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-3/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.epson.eu/en_EU/products/printers/inkjet/consumer/ecotank-l8050-a4-wi-fi-ink-tank-photo-printer/p/34296"
     ]
   },
   {
@@ -14508,10 +14746,24 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-4/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www8.hp.com/h20195/v2/GetPDF.aspx/4AA7-4749ENL.pdf"
     ]
   },
   {
@@ -14541,10 +14793,94 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Струйная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A3+",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "17 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "9 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "4800 × 1200 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да, A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "250 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "1200 × 2400 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Автоподатчик",
+        "value": "35 листов",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Габариты",
+        "value": "498 × 358 × 245 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "9,7 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.epson.eu/en_EU/products/printers/inkjet/consumer/ecotank-l14150/p/28885"
     ]
   },
   {
@@ -14574,10 +14910,84 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "20 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "600 × 600 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "8000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "150 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Совместимые расходные материалы",
+        "value": "HP 150A (W1500A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "346 × 189 × 159 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "3,8 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://h20195.www2.hp.com/v2/getpdf.aspx/c07965991.pdf"
     ]
   },
   {
@@ -14602,10 +15012,84 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "18 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "600 × 600 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "5000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "150 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Совместимые расходные материалы",
+        "value": "Canon 725",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "364 × 249 × 199 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "5 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-7/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.canon.co.uk/store/canon-i-sensys-lbp6030b/8468B023/"
     ]
   },
   {
@@ -14635,10 +15119,94 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Лазерная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "40 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "1200 × 1200 dpi (улучшенное)",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Да",
+        "group": "Печать"
+      },
+      {
+        "label": "Максимальная нагрузка",
+        "value": "80000 стр/мес",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "350 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Ethernet, Wi-Fi",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Тип сканера",
+        "value": "Планшетный с двусторонним автоподатчиком",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Оптическое разрешение сканера",
+        "value": "1200 × 1200 dpi",
+        "group": "Сканирование и копирование"
+      },
+      {
+        "label": "Совместимые расходные материалы",
+        "value": "HP 151A (W1510A), 151X (W1510X)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "420 × 390 × 323 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "12,6 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://h20195.www2.hp.com/v2/GetPDF.aspx/c08260922.pdf"
     ]
   },
   {
@@ -14668,10 +15236,69 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Светодиодная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Монохромная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A4",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "24 стр/мин (A4)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "600 × 600 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Габариты",
+        "value": "358 × 197 × 208 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "4,6 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://download.epson.eu/pub/download/3284/epson328436eu.pdf"
     ]
   },
   {
@@ -14701,10 +15328,79 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Технология печати",
+        "value": "Струйная",
+        "group": "Печать"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Формат бумаги",
+        "value": "A3+",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость ч/б печати",
+        "value": "8 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Скорость цветной печати",
+        "value": "8 стр/мин (ISO)",
+        "group": "Печать"
+      },
+      {
+        "label": "Разрешение печати",
+        "value": "5760 × 1440 dpi",
+        "group": "Печать"
+      },
+      {
+        "label": "Автоматическая двусторонняя печать",
+        "value": "Нет",
+        "group": "Печать"
+      },
+      {
+        "label": "Ёмкость лотка",
+        "value": "100 листов",
+        "group": "Печать"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "USB, Wi-Fi, Wi-Fi Direct",
+        "group": "Подключение"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Нет",
+        "group": "Подключение"
+      },
+      {
+        "label": "Габариты",
+        "value": "523 × 369 × 150 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "8 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/printers-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.epson.eu/en_EU/products/printers/inkjet/consumer/ecotank-l18050-a3%2B-wi-fi-ink-tank-photo-printer/p/34293"
     ]
   },
   {

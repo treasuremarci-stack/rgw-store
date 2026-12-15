@@ -6790,7 +6790,14 @@
       "family": "240"
     },
     "catalogFacts": [],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус 240.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "cases-002",
@@ -6807,23 +6814,20 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "DK352 PLUS",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "White",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Вентиляторы",
+        "label": "Заявленные вентиляторы",
         "value": "4",
-        "group": "Охлаждение"
+        "group": "Корпус"
       }
     ],
     "images": [
       "images/products/cases-002/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Aigo DK352 (PLUS) White black with 4 fans.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6841,14 +6845,9 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "Vista Pro",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Форм-фактор",
+        "label": "Заявленный формат",
         "value": "ATX",
-        "group": "Общие параметры"
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -6858,6 +6857,13 @@
       "images/products/cases-003/side.webp",
       "images/products/cases-003/interior.webp",
       "images/products/cases-003/back.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Gamemax Vista Pro ATX BK WH.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -6875,19 +6881,9 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "Infinity",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Форм-фактор",
+        "label": "Заявленный формат",
         "value": "ATX",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Цвет",
-        "value": "Black",
-        "group": "Общие параметры"
+        "group": "Корпус"
       }
     ],
     "images": [
@@ -6896,6 +6892,13 @@
       "images/products/cases-004/02.webp",
       "images/products/cases-004/03.webp",
       "images/products/cases-004/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Компьютерный корпус Gamemax Infinity Black WH ATX.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7736,6 +7739,13 @@
     ],
     "images": [
       "images/products/psu-008/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Vision 750 wat ОЕМ. мощность: 750 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7758,7 +7768,14 @@
         "group": "Питание"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Vision 850 wat ОЕМ. мощность: 850 Вт.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "psu-010",
@@ -7780,7 +7797,14 @@
         "group": "Питание"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания 500 wat Dragon. мощность: 500 Вт.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "psu-011",
@@ -7797,11 +7821,6 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GM850W",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Мощность",
         "value": "850 Вт",
         "group": "Питание"
@@ -7813,6 +7832,13 @@
       "images/products/psu-011/02.webp",
       "images/products/psu-011/03.webp",
       "images/products/psu-011/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Segotep Power Supply GM850W. мощность: 850 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7835,7 +7861,14 @@
         "group": "Питание"
       }
     ],
-    "images": []
+    "images": [],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Vision 600wat. мощность: 600 Вт.",
+        "group": "Дополнительно"
+      }
+    ]
   },
   {
     "id": "psu-013",
@@ -7859,6 +7892,13 @@
     ],
     "images": [
       "images/products/psu-013/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания Cooler Master 600W. мощность: 600 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7875,23 +7915,33 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "PL800D",
-        "group": "Общие параметры"
-      },
-      {
-        "label": "Мощность",
-        "value": "800 Вт",
-        "group": "Питание"
-      },
-      {
-        "label": "Стандарт",
+        "label": "Стандарт ATX",
         "value": "ATX 3.1",
         "group": "Питание"
       },
       {
         "label": "Сертификат",
         "value": "80 PLUS Bronze",
+        "group": "Питание"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "ATX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размеры",
+        "value": "150 × 140 × 86 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Защиты",
+        "value": "OPP, OVP, SCP, OTP, OCP, UVP, SIP, NLO",
+        "group": "Питание"
+      },
+      {
+        "label": "Мощность",
+        "value": "800 Вт",
         "group": "Питание"
       }
     ],
@@ -7902,6 +7952,13 @@
       "images/products/psu-014/03.webp",
       "images/products/psu-014/04.webp",
       "images/products/psu-014/05.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания POWER PL800 D. форм-фактор: ATX, мощность: 800 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7918,9 +7975,9 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "PN1000D",
-        "group": "Общие параметры"
+        "label": "Мощность",
+        "value": "1000 Вт",
+        "group": "Питание"
       }
     ],
     "images": [
@@ -7930,6 +7987,13 @@
       "images/products/psu-015/03.webp",
       "images/products/psu-015/04.webp",
       "images/products/psu-015/05.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания POWER PN1000 D. мощность: 1000 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7946,9 +8010,9 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "PF750",
-        "group": "Общие параметры"
+        "label": "Мощность",
+        "value": "750 Вт",
+        "group": "Питание"
       }
     ],
     "images": [
@@ -7957,6 +8021,13 @@
       "images/products/psu-016/02.webp",
       "images/products/psu-016/03.webp",
       "images/products/psu-016/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания POWER PF750. мощность: 750 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -7973,9 +8044,9 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "PF600X",
-        "group": "Общие параметры"
+        "label": "Мощность",
+        "value": "600 Вт",
+        "group": "Питание"
       }
     ],
     "images": [
@@ -7984,6 +8055,13 @@
       "images/products/psu-017/02.webp",
       "images/products/psu-017/03.webp",
       "images/products/psu-017/04.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Блок питания POWER PF600X. мощность: 600 Вт.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {

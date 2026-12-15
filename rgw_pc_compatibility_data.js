@@ -384,6 +384,7 @@
 
 
 
+
   // Stage 2 verified component data
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
@@ -473,6 +474,20 @@
   set(["psu-005"], {"kind": "psu","wattage": 1250});
   set(["psu-006"], {"kind": "psu","wattage": 550});
   set(["psu-007"], {"kind": "psu","wattage": 550});
+  set(["psu-008"], {"kind": "psu","wattage": 750});
+  set(["psu-009"], {"kind": "psu","wattage": 850});
+  set(["psu-010"], {"kind": "psu","wattage": 500});
+  set(["psu-011"], {"kind": "psu","wattage": 850});
+  set(["psu-012"], {"kind": "psu","wattage": 600});
+  set(["psu-013"], {"kind": "psu","wattage": 600});
+  set(["psu-014"], {"kind": "psu","wattage": 800,"formFactor": "ATX","lengthMm": 140});
+  set(["psu-015"], {"kind": "psu","wattage": 1000});
+  set(["psu-016"], {"kind": "psu","wattage": 750});
+  set(["psu-017"], {"kind": "psu","wattage": 600});
+  set(["cases-001"], {"kind": "case"});
+  set(["cases-002"], {"kind": "case"});
+  set(["cases-003"], {"kind": "case"});
+  set(["cases-004"], {"kind": "case"});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

@@ -7436,29 +7436,35 @@
         "label": "Производитель",
         "value": "baseus",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Вход",
-        "value": "USB-C",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Выход",
-        "value": "Ethernet",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Скорость",
-        "value": "1 Gbps",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "USB-C → Ethernet",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Сетевой переходник",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-C / RJ45",
+        "group": "Подключения"
+      },
+      {
+        "label": "Количество портов",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 1,
+        "group": "Подключения"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-adapters-1/main.webp"
@@ -7486,32 +7492,48 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Вход",
-        "value": "USB-C",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Выход",
-        "value": "Ethernet",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Скорость",
-        "value": "1 Gbps",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "USB-C → Ethernet",
-        "group": "Дополнительно"
-      },
-      {
         "label": "Производитель",
         "value": "Cudy",
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Сетевой переходник",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB Type-C 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-C / RJ45",
+        "group": "Подключения"
+      },
+      {
+        "label": "Количество портов",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "69 × 28,4 × 13,5",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 26.1,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001032"
     },
@@ -7543,29 +7565,45 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Вход",
-        "value": "USB-C",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Выход",
-        "value": "Ethernet",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Скорость",
-        "value": "2.5 Gbps",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "USB-C → Ethernet",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Сетевой переходник",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB Type-C 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-C / RJ45",
+        "group": "Подключения"
+      },
+      {
+        "label": "Количество портов",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 2.5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "56 × 27 × 16",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 27.9,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-adapters-3/main.webp"
@@ -7591,29 +7629,45 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Вход",
-        "value": "USB-A",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Выход",
-        "value": "Ethernet",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Скорость",
-        "value": "1 Gbps",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "USB-A → Ethernet",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Сетевой переходник",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB Type-A 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-A / RJ45",
+        "group": "Подключения"
+      },
+      {
+        "label": "Количество портов",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "69 × 28,4 × 13,5",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 26.5,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-adapters-4/main.webp"
@@ -7639,29 +7693,45 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
-      },
-      {
-        "label": "Вход",
-        "value": "USB-A",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Выход",
-        "value": "Ethernet",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Скорость",
-        "value": "2.5 Gbps",
-        "group": "Дополнительно"
-      },
-      {
-        "label": "Характеристика 1",
-        "value": "USB-A → Ethernet",
-        "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "Сетевой переходник",
+        "group": "Основные параметры"
+      },
+      {
+        "label": "Подключение",
+        "value": "USB Type-A 3.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Разъёмы",
+        "value": "USB-A / RJ45",
+        "group": "Подключения"
+      },
+      {
+        "label": "Количество портов",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 2.5,
+        "group": "Подключения"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "56 × 27 × 16",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 28.6,
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/acc-adapters-5/main.webp"
@@ -20226,34 +20296,55 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-C хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "USB-C",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "7",
-        "group": "Дополнительно"
+        "value": 7,
+        "group": "Подключения"
       },
       {
-        "label": "HDMI",
-        "value": "Да",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "2 × USB-A 3.2 Gen 1, USB-C 3.2 Gen 1, HDMI, SD, TF, USB-C PD",
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "7-в-1",
-        "group": "Дополнительно"
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 2",
-        "value": "HDMI",
-        "group": "Дополнительно"
+        "label": "Видеовыход",
+        "value": "HDMI 2.0, 4K 60 Гц",
+        "group": "Видео"
+      },
+      {
+        "label": "Мощность входа PD, Вт",
+        "value": 100,
+        "group": "Питание"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "130 × 32 × 11",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 62.6,
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-6/main.webp"
@@ -20279,34 +20370,55 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-C хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "usb",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "5",
-        "group": "Дополнительно"
+        "value": 5,
+        "group": "Подключения"
       },
       {
-        "label": "Ethernet",
-        "value": "Да",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "3 × USB-A 3.2 Gen 1, RJ45, USB-C питания",
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "5-в-1",
-        "group": "Дополнительно"
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 2",
-        "value": "Ethernet",
-        "group": "Дополнительно"
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 1,
+        "group": "Подключения"
+      },
+      {
+        "label": "Питание",
+        "value": "5 В / 2 А, без PD для хоста",
+        "group": "Питание"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "114,5 × 26 × 16",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 54.8,
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-7/main.webp"
@@ -20332,39 +20444,60 @@
         "label": "Производитель",
         "value": "cudy",
         "group": "Общие параметры"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Тип",
+        "value": "USB-C хаб",
+        "group": "Основные параметры"
       },
       {
-        "label": "Разъём",
-        "value": "USB-C",
-        "group": "Дополнительно"
+        "label": "Подключение",
+        "value": "USB Type-C",
+        "group": "Подключения"
       },
       {
         "label": "Количество портов",
-        "value": "6",
-        "group": "Дополнительно"
+        "value": 6,
+        "group": "Подключения"
       },
       {
-        "label": "HDMI",
-        "value": "Да",
-        "group": "Дополнительно"
+        "label": "Разъёмы",
+        "value": "3 × USB-A 3.2 Gen 1, RJ45, HDMI, USB-C PD",
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 1",
-        "value": "6-в-1",
-        "group": "Дополнительно"
+        "label": "Скорость интерфейса, Гбит/с",
+        "value": 5,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 2",
-        "value": "HDMI",
-        "group": "Дополнительно"
+        "label": "Скорость Ethernet, Гбит/с",
+        "value": 1,
+        "group": "Подключения"
       },
       {
-        "label": "Характеристика 3",
-        "value": "Ethernet",
-        "group": "Дополнительно"
+        "label": "Видеовыход",
+        "value": "HDMI 2.0, 4K 60 Гц",
+        "group": "Видео"
+      },
+      {
+        "label": "Мощность входа PD, Вт",
+        "value": 100,
+        "group": "Питание"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "113,1 × 44,2 × 15,7",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес, г",
+        "value": 78.2,
+        "group": "Габариты"
       }
     ],
-    "verifiedSpecs": [],
     "identifiers": {},
     "images": [
       "images/products/acc-usb_hubs-8/main.webp"

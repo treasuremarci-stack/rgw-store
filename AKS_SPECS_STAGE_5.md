@@ -2,7 +2,7 @@
 
 Источники приведены для каждой позиции. Указанные в примечаниях расхождения требуют проверки маркировки. Значения из документации оригинального изделия нельзя считать ресурсом стороннего аналога.
 
-Проверено позиций 101 из 111. С подтверждёнными параметрами 89. Позиций с открытыми вопросами 74.
+Проверено позиций 111 из 111. С подтверждёнными параметрами 98. Позиций с открытыми вопросами 83.
 
 ## Распределение категорий
 
@@ -174,6 +174,16 @@
 | consumables-8 · Ксерокс картридж 106R01529 3550 | Тип устройства — Тонер-картридж; Код расходника — 106R01529; Совместимые устройства — Xerox WorkCentre 3550 | [1](https://www.dns-shop.ru/product/characteristics/5af4e8d8ba102ff4/kartridz-lazernyj-sakura-printing-106r01529-cernyj-s-cipom/) | Источник DNS описывает совместимый аналог. Ресурс товара не подтверждён. |
 | consumables-9 · Ксерокс Black for 106R02732 Xerox 3610/3615 | Тип устройства — Тонер-картридж; Код расходника — 106R02732; Совместимые устройства — Xerox Phaser 3610, WorkCentre 3615 | [1](https://www.dns-shop.ru/product/characteristics/5af4e8f8ba102ff4/kartridz-lazernyj-sakura-printing-106r02732-cernyj/) | Источник DNS описывает совместимый аналог. Ресурс и региональную версию уточнить. |
 | consumables-10 · Ксерокс Drum for 113R00773 Xerox 3610 | Тип устройства — Фотобарабан; Код расходника — 113R00773; Совместимые устройства — Xerox Phaser 3610, WorkCentre 3615, 3655; Ресурс оригинала — до 68 000 стр. (заявлено Xerox) | [1](https://www.shop.xerox.com/113r00773) | — |
+| cartridges-49 · Картридж Toner canon C-EXV40 | Тип устройства — Тонер-картридж; Код расходника — Canon C-EXV40; Совместимые устройства — Canon imageRUNNER 1133, 1133A, 1133iF | [1](https://www.dns-shop.ru/product/characteristics/2e1d94709e58a52e/kartridz-lazernyj-komus-c-exv40-cernyj-s-cipom/) | Источник DNS описывает совместимый аналог. Код и ресурс оригинала требуют сверки. |
+| cartridges-50 · Картридж Toner Cartridge HP 150A | Тип устройства — Тонер-картридж; Код расходника — HP W1500A (150A); Совместимые устройства — HP LaserJet M110w, M111a, M111w, MFP M140w, M141w | [1](https://www.hp.com/sg-en/shop/hp-150a-black-original-laserjet-toner-cartridge-w1500a.html) | Код и региональную совместимость проверить по упаковке. |
+| cartridges-51 · Картридж B225 Asta с чипом | Не подтверждены | — | B225 с чипом не определяет точный код и тип расходника ASTA. |
+| cartridges-52 · Картридж W1106A/106A Asta | Тип устройства — Тонер-картридж; Код расходника — HP W1106A (106A); Совместимые устройства — HP Laser 107a, MFP 135a, MFP 137fnw | [1](https://www.astaoffice.com/product/asta-factory-wholesale-compatible-w1106a-06a-toner-cartridge-for-hp-laser-printer.html) | У ASTA есть региональные версии. Код и ресурс конкретного аналога проверить по упаковке. |
+| cartridges-53 · Картридж CRG-049 Asta | Тип устройства — Фотобарабан; Код расходника — Canon 049; Совместимые устройства — Canon LBP113w, MF112 | [1](https://www.usa.canon.com/shop/p/049-black-drum-cartridge) | В каталоге CRG-049. Подтвердить маркировку барабана ASTA. |
+| cartridges-54 · Картридж hp Q7551A | Тип устройства — Тонер-картридж; Код расходника — HP Q7551A (51A); Совместимые устройства — HP LaserJet P3005, M3027 MFP, M3035 MFP; Ресурс оригинала — 6500 стр. (ISO/IEC 19752) | [1](https://www.hp.com/pageyield/pyisorpts/MonoLaserJets/HP_LJ_M3035_MFP_with_Q7551A_ver1.pdf) | — |
+| consumables-1 · Ксерокс Cartridge 106R01415 Xerox Phaser 3435 Китай | Тип устройства — Тонер-картридж; Код расходника — 106R01415; Совместимые устройства — Xerox Phaser 3435 | [1](https://www.dns-shop.ru/product/characteristics/5af4e8bfba102ff4/kartridz-lazernyj-sakura-printing-106r01415-cernyj-s-cipom/) | В каталоге указан китайский аналог. Ресурс производителя не подтверждён. |
+| consumables-2 · Ксерокс Phaser 3010/WC3045 Hi-Cap cartridge 2.3K | Тип устройства — Тонер-картридж; Совместимые устройства — Xerox Phaser 3010, WorkCentre 3045; Ресурс оригинала — 2300 стр. (стандартные страницы Xerox) | [1](https://www.office.xerox.com/latest/304FS-024.pdf) | Точный код и региональная версия не указаны. |
+| consumables-3 · Ксерокс Toner 5019 / 5021 Toner | Тип устройства — Тонер; Совместимые устройства — Xerox WorkCentre 5019, 5021 | [1](https://download.support.xerox.com/pub/docs/WC5019_WC5021/userdocs/any-os/en_GB/WorkCentre_5019-5021.pdf) | Нужен код упаковки для определения ресурса. |
+| consumables-4 · Ксерокс WC 415/415DC / WCPro315/320/420/420DC Toner (2 x 6k) | Тип устройства — Тонер; Совместимые устройства — Xerox WorkCentre 415, 415DC, Pro 315, 320, 420, 420DC | — | В названии 2 × 6000 стр. Код, стандарт и совместимость каждого блока не подтверждены. |
 
 ## Проверки интерфейса
 

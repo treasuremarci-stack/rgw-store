@@ -10574,10 +10574,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Canon C-EXV40",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon imageRUNNER 1133, 1133A, 1133iF",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-49/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/characteristics/2e1d94709e58a52e/kartridz-lazernyj-komus-c-exv40-cernyj-s-cipom/"
     ]
   },
   {
@@ -10602,10 +10621,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP W1500A (150A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet M110w, M111a, M111w, MFP M140w, M141w",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-50/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/sg-en/shop/hp-150a-black-original-laserjet-toner-cartridge-w1500a.html"
     ]
   },
   {
@@ -10645,10 +10683,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP W1106A (106A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP Laser 107a, MFP 135a, MFP 137fnw",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-52/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/product/asta-factory-wholesale-compatible-w1106a-06a-toner-cartridge-for-hp-laser-printer.html"
     ]
   },
   {
@@ -10673,10 +10730,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Фотобарабан",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Canon 049",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP113w, MF112",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-53/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.usa.canon.com/shop/p/049-black-drum-cartridge"
     ]
   },
   {
@@ -10701,10 +10777,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP Q7551A (51A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet P3005, M3027 MFP, M3035 MFP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "6500 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-54/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/pageyield/pyisorpts/MonoLaserJets/HP_LJ_M3035_MFP_with_Q7551A_ver1.pdf"
     ]
   },
   {
@@ -15248,10 +15348,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R01415",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3435",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/characteristics/5af4e8bfba102ff4/kartridz-lazernyj-sakura-printing-106r01415-cernyj-s-cipom/"
     ]
   },
   {
@@ -15271,10 +15390,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3010, WorkCentre 3045",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "2300 стр. (стандартные страницы Xerox)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.office.xerox.com/latest/304FS-024.pdf"
     ]
   },
   {
@@ -15294,10 +15432,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox WorkCentre 5019, 5021",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-3/main.webp"
+    ],
+    "sourceUrls": [
+      "https://download.support.xerox.com/pub/docs/WC5019_WC5021/userdocs/any-os/en_GB/WorkCentre_5019-5021.pdf"
     ]
   },
   {
@@ -15317,11 +15469,23 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox WorkCentre 415, 415DC, Pro 315, 320, 420, 420DC",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/consumables-4/main.webp"
-    ]
+    ],
+    "sourceUrls": []
   },
   {
     "id": "consumables-5",

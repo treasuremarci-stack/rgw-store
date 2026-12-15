@@ -7699,12 +7699,61 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Наружная HDCVI-камера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение камеры",
+        "value": "2 Мп",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Фокусное расстояние",
+        "value": "2,8 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Угол обзора",
+        "value": "102° по горизонтали",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ночная подсветка",
+        "value": "ИК 30 м, тёплый свет 20 м",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC",
+        "group": "Подключение"
+      },
+      {
+        "label": "Степень защиты",
+        "value": "IP67",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "166,6 × 69,7 × 70 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "0,32 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/analog_cameras-1/main.webp",
       "images/products/analog_cameras-1/02.webp",
       "images/products/analog_cameras-1/03.webp"
+    ],
+    "sourceUrls": [
+      "https://material.dahuasecurity.com/uploads/soft/20230908/DH-HAC-HFW1200CMP-IL-A_S6_datasheet_20230722.pdf"
     ]
   },
   {
@@ -7739,10 +7788,64 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Аналоговая HDCVI-камера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение камеры",
+        "value": "2880 × 1620",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Фокусное расстояние",
+        "value": "2,8 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Угол обзора",
+        "value": "111° по горизонтали",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ночная подсветка",
+        "value": "ИК до 40 м",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC",
+        "group": "Подключение"
+      },
+      {
+        "label": "Степень защиты",
+        "value": "IP67",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Аудио",
+        "value": "Встроенный микрофон",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "BNC, CVI/TVI/AHD/CVBS",
+        "group": "Подключение"
+      },
+      {
+        "label": "Габариты",
+        "value": "122 × 122 × 110,9 мм",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/analog_cameras-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://material.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/datasheetzipfiles/HAC-ME1509H-A-PV_S2_datasheet_20231113.pdf"
     ]
   },
   {
@@ -11199,10 +11302,44 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Аналоговый видеодомофон",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение экрана",
+        "value": "1024 × 600",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC, 1 А",
+        "group": "Подключение"
+      },
+      {
+        "label": "Комплектация",
+        "value": "DHI-VTO1000J, DHI-VTH1020J",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты монитора",
+        "value": "133,9 × 182,7 × 17,7 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Вес монитора",
+        "value": "0,25 кг",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/intercoms-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dahuasecurity.com/products/Video-Intercoms/Kits/Analog-Kits/KTA02"
     ]
   },
   {
@@ -11232,11 +11369,30 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "IP-видеодомофон",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "PoE",
+        "group": "Подключение"
+      },
+      {
+        "label": "Комплектация",
+        "value": "Вызывная панель, монитор, сетевое оборудование, адаптер и крепления",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/intercoms-2/main.webp",
       "images/products/intercoms-2/02.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dahuasecurity.com/asset/upload/uploads/soft/20210129/Catalog_Video-Intercom_Access-Control_Alarm_building_V3.0_EN_202012%2856P%29-%281%29.pdf"
     ]
   },
   {
@@ -11333,10 +11489,74 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "IP-камера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение камеры",
+        "value": "1920 × 1080",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер матрицы",
+        "value": "1/2,8″",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Фокусное расстояние",
+        "value": "2,8 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Угол обзора",
+        "value": "105° по горизонтали",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ночная подсветка",
+        "value": "Тёплый свет до 30 м",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Кодеки",
+        "value": "H.265, H.264",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC, PoE 802.3af",
+        "group": "Подключение"
+      },
+      {
+        "label": "PoE",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Степень защиты",
+        "value": "IP67",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "Ø109 × 85,5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "0,25 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_cameras-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://material.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/datasheetzipfiles/IPC-HDW1239T1-A-LED_S6_datasheet_20240131.pdf"
     ]
   },
   {
@@ -11371,10 +11591,74 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "IP-камера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение камеры",
+        "value": "1920 × 1080",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер матрицы",
+        "value": "1/2,8″",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Фокусное расстояние",
+        "value": "2,8 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Угол обзора",
+        "value": "92° по горизонтали",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ночная подсветка",
+        "value": "ИК до 30 м",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Кодеки",
+        "value": "H.265, H.264",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "Ethernet, Wi-Fi, microSD",
+        "group": "Подключение"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC",
+        "group": "Подключение"
+      },
+      {
+        "label": "Аудио",
+        "value": "Встроенный микрофон",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Аналитика",
+        "value": "Обнаружение человека и движения",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_cameras-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://static-website.imou.com/eda3ae55-eb45-4169-8a34-f7524d12491d.pdf"
     ]
   },
   {
@@ -11409,10 +11693,64 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Аналоговая HDCVI-камера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение камеры",
+        "value": "2880 × 1620",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Фокусное расстояние",
+        "value": "3,6 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Угол обзора",
+        "value": "89° по горизонтали",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ночная подсветка",
+        "value": "ИК до 40 м",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC",
+        "group": "Подключение"
+      },
+      {
+        "label": "Степень защиты",
+        "value": "IP67",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Аудио",
+        "value": "Встроенный микрофон",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "Ø90,7 × 240,7 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "0,48 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_cameras-3/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dahuasecurity.com/es/products/HDCVI-Cameras/PIR--IoT-Series/TiOC/5MP/HAC-ME1509TH-A-PV%3DS2"
     ]
   },
   {
@@ -11447,12 +11785,61 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "IP-камера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Разрешение камеры",
+        "value": "1920 × 1080",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Размер матрицы",
+        "value": "1/2,8″",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Фокусное расстояние",
+        "value": "2,8 мм",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Угол обзора",
+        "value": "105° по горизонтали",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Кодеки",
+        "value": "H.265, H.264",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC, PoE 802.3af",
+        "group": "Подключение"
+      },
+      {
+        "label": "PoE",
+        "value": "Да",
+        "group": "Подключение"
+      },
+      {
+        "label": "Степень защиты",
+        "value": "IP67",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_cameras-4/main.webp",
       "images/products/ip_cameras-4/02.webp",
       "images/products/ip_cameras-4/03.webp"
+    ],
+    "sourceUrls": [
+      "https://material.dahuasecurity.com/uploads/soft/20231208/DH-IPC-HFW1239S1-LED-S5_datasheet_20210928_RU.pdf"
     ]
   },
   {
@@ -16448,8 +16835,15 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
-    "identifiers": {}
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проектор",
+        "group": "Общие параметры"
+      }
+    ],
+    "identifiers": {},
+    "sourceUrls": []
   },
   {
     "id": "routers-1",
@@ -19543,11 +19937,65 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "XVR",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Количество каналов",
+        "value": "4",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Поддерживаемое разрешение",
+        "value": "До 5 Мп (режим зависит от входа)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Отсеки HDD",
+        "value": "1",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальная ёмкость HDD",
+        "value": "16 ТБ",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Кодеки",
+        "value": "H.265, H.264",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "HDMI, VGA, Ethernet, USB, SATA",
+        "group": "Подключение"
+      },
+      {
+        "label": "Питание",
+        "value": "12 В DC, 1,5 А",
+        "group": "Подключение"
+      },
+      {
+        "label": "Габариты",
+        "value": "204,6 × 210,9 × 45,6 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Вес",
+        "value": "0,49 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/video_recorders-1/main.webp",
       "images/products/video_recorders-1/02.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dahuasecurity.com/products/HDCVI-Recorders/5MP-Value1080p-Series/XVR5104C-I3%3DV3"
     ]
   },
   {
@@ -22075,7 +22523,18 @@
     "image": "images/products/intercoms-3/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Электромеханический замок",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Вес",
+        "value": "1,25 кг",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000143"
     },
@@ -22084,7 +22543,10 @@
     ],
     "code_1c": "НФ-00000143",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.dahuasecurity.com/products/network-products/explosion-proof-%26-anti-corrosion/Accessories/Electric-Bolt-Locks/ASF601A"
+    ]
   },
   {
     "id": "patch_panels-3",
@@ -23853,7 +24315,43 @@
     "image": "images/products/acc-projectors_screens-20/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проектор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Технология проекции",
+        "value": "3LCD",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Нативное разрешение",
+        "value": "1280 × 800",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Световой поток",
+        "value": "3000 лм (белый, ISO 21118)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Цветовой световой поток",
+        "value": "3000 лм (IDMS 15.4)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Источник света",
+        "value": "Лампа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейсы",
+        "value": "HDMI, USB",
+        "group": "Подключение"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001149"
     },
@@ -23863,7 +24361,10 @@
     ],
     "code_1c": "НФ-00001149",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://epson.com/For-Home/Projectors/Streaming-Entertainment/EpiqVision%C2%AE-Flex-CO-W01-Portable-Projector/p/V11HA86020"
+    ]
   },
   {
     "id": "acc-projectors_screens-21",
@@ -23876,7 +24377,33 @@
     "image": "images/products/acc-projectors_screens-21/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Проектор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Технология проекции",
+        "value": "3LCD",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Нативное разрешение",
+        "value": "1024 × 768",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Источник света",
+        "value": "Лампа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "302 × 249 × 87 мм",
+        "group": "Габариты"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001151"
     },
@@ -23885,7 +24412,10 @@
     ],
     "code_1c": "НФ-00001151",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://files.support.epson.com/docid/cpd6/cpd60228.pdf"
+    ]
   },
   {
     "id": "cpu-18",

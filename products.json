@@ -9589,10 +9589,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Canon 070",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon MF465dw, MF462dw, LBP247dw, LBP246dw",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "3000 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-25/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.usa.canon.com/shop/p/070-black-toner-cartridge"
     ]
   },
   {
@@ -9617,10 +9641,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CRG-071",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP122dw, LBP121dn, MF271dn, MF274dn, MF272dw, MF275dw",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс по заявлению ASTA",
+        "value": "1200 стр. (стандарт не указан)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-26/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/product/crg-071-crg-071h-compatible-for-canon-lbp122dw-lbp121dn-mf271dn-mf274dni-sensys-mf272dw-mf275dw.html"
     ]
   },
   {
@@ -9645,11 +9693,23 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Фотобарабан",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox B225",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-27/main.webp"
-    ]
+    ],
+    "sourceUrls": []
   },
   {
     "id": "cartridges-28",
@@ -9673,10 +9733,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R04347",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox B205, B210, B215",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "3000 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-28/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.shop.xerox.com/106r04347"
     ]
   },
   {
@@ -9724,10 +9808,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CF259A",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet Pro M404n, M404dn, M404dw, MFP M428fdn, M428dw, M428fdw, M304a, Enterprise M406dn, M430f",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс по заявлению ASTA",
+        "value": "3000 стр. (стандарт не указан)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-30/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/product/cf259a-59a.html"
     ]
   },
   {
@@ -9780,10 +9888,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Цветной комплект тонера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код серии",
+        "value": "Canon 067",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Цветность",
+        "value": "Цветная",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-32/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.usa.canon.com/shop/view-all-accessories/color-imageclass-mf656cdw"
     ]
   },
   {
@@ -9831,10 +9958,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP W1510A (151A)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-34/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/emea_middle_east-en/products/ink-toner/product-details/2100584417"
     ]
   },
   {
@@ -9859,10 +10000,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R01379",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Xerox Phaser 3100MFP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "4000 стр. при 5% заполнении",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-35/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.office.xerox.com/latest/XOGPL-08"
     ]
   },
   {
@@ -9887,10 +10052,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "106R02773",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-36/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.dns-shop.ru/product/c21089fc246c3361/kartridz-lazernyj-xerox-106r02773-cernyj/"
     ]
   },
   {

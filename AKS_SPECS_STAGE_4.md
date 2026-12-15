@@ -206,3 +206,16 @@
 - `switches-25` — Grandstream GWN7801P, Enterprise Layer 2+ Managed Network Switch, 8-ports Gigabit. [Источник](https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_GWN7801%28P%29_GWN7802%28P%29_GWN7803%28P%29_Russian.pdf). 
 - `routers-44` — Куди Cudy WR1200. [Источник](https://www.cudy.com/products/wr1200-1-0). Сверить аппаратную ревизию.
 - `wifi-12` — Ubiquiti adapter 48v Poe. Точная модель или паспорт не указаны. Точный артикул и ток не указаны. Не подтверждён стандарт PoE.
+
+### Партия 14
+
+- `ip_telephony-1` — Grandstream GRP2602Р Славик. [Источник](https://www.grandstream.com/hubfs/Partner_Marketing_Kit/GRP%20Essential%20PMK/PartnerMarketingKit_Essential_IP_Phones.pdf). 
+- `ip_telephony-2` — Grandstream GRP2601, 2 SIP accounts. [Источник](https://www.grandstream.com/hubfs/Partner_Marketing_Kit/GRP%20Essential%20PMK/PartnerMarketingKit_Essential_IP_Phones.pdf). 
+- `ip_telephony-3` — Grandstream UCM6302, IP PBX appliance, 2 FXO ports, 2 FXS ports, Dual GigE RJ45 Ethernet. [Источник](https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_UCM6300_Series_English.pdf). 
+- `ip_telephony-4` — Grandstream DP755 DECT VoIP Base Station. [Источник](https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp755). Порты и питание требуют проверки по паспорту модели.
+- `ip_telephony-5` — Grandstream GRP2604P,. [Источник](https://www.grandstream.com/hubfs/Partner_Marketing_Kit/GRP%20Essential%20PMK/PartnerMarketingKit_Essential_IP_Phones.pdf). 
+- `ip_telephony-6` — Grandstream GXP1628. [Источник](https://documentation.grandstream.com/wp-content/uploads/2026/11/GXP16xx-Series-User-Guide.pdf). 
+- `ip_telephony-7` — Grandstream GXP2170. [Источник](https://www.grandstream.com/products/ip-voice-telephony/gxp-series-ip-phones/gxp-series-high-end-ip-phones/product/gxp2170). Число аккаунтов и портов требует проверки по паспорту модели.
+- `ip_telephony-8` — Expansion Module for GXP2140, GXP2170 and GXV3240. [Источник](https://documentation.grandstream.com/knowledge-base/extension-modules-faq/). 
+- `ip_telephony-9` — Grandstream DP750, Wireless DECT Base Station. [Источник](https://www.grandstream.com/hubfs/Product_Documentation/DP750_DP720_Administration_Guide.pdf). 
+- `ip_telephony-10` — Grandstream GXP1615, Small-Medium Business IP Phone. [Источник](https://documentation.grandstream.com/wp-content/uploads/2026/11/GXP16xx-Series-User-Guide.pdf). 

@@ -11905,10 +11905,44 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "SIP-аккаунты",
+        "value": 4,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Ethernet, Мбит/с",
+        "value": 100,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Дисплей, пикселей",
+        "value": "132 × 48",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "PoE",
+        "value": "802.3af",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Настольный IP-телефон Grandstream для работы с SIP-сервисами.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.grandstream.com/hubfs/Partner_Marketing_Kit/GRP%20Essential%20PMK/PartnerMarketingKit_Essential_IP_Phones.pdf"
     ]
   },
   {
@@ -11933,10 +11967,39 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "SIP-аккаунты",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Ethernet, Мбит/с",
+        "value": 100,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Дисплей, пикселей",
+        "value": "132 × 48",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Настольный IP-телефон Grandstream для работы с SIP-сервисами.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.grandstream.com/hubfs/Partner_Marketing_Kit/GRP%20Essential%20PMK/PartnerMarketingKit_Essential_IP_Phones.pdf"
     ]
   },
   {
@@ -11961,7 +12024,33 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты FXO",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты FXS",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 3,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "PoE",
+        "value": "PoE+",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "IP-АТС для подключения SIP-абонентов и аналоговых телефонных линий.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000622"
     },
@@ -11972,7 +12061,10 @@
     ],
     "code_1c": "НФ-00000622",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.grandstream.com/hubfs/Product_Documentation/Datasheet_UCM6300_Series_English.pdf"
+    ]
   },
   {
     "id": "ip_telephony-4",
@@ -11996,10 +12088,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Стандарт связи",
+        "value": "DECT",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Базовая станция Grandstream для совместимых беспроводных трубок.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-4/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp755"
     ]
   },
   {
@@ -12024,10 +12130,44 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "SIP-аккаунты",
+        "value": 6,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Ethernet, Мбит/с",
+        "value": 1000,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Дисплей, пикселей",
+        "value": "132 × 64",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "PoE",
+        "value": "802.3af",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Настольный IP-телефон Grandstream для работы с SIP-сервисами.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.grandstream.com/hubfs/Partner_Marketing_Kit/GRP%20Essential%20PMK/PartnerMarketingKit_Essential_IP_Phones.pdf"
     ]
   },
   {
@@ -12052,10 +12192,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "SIP-аккаунты",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Ethernet, Мбит/с",
+        "value": 1000,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Дисплей, пикселей",
+        "value": "132 × 64",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "PoE",
+        "value": "802.3af",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Клавиши BLF",
+        "value": 8,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Настольный IP-телефон Grandstream для работы с SIP-сервисами.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://documentation.grandstream.com/wp-content/uploads/2026/11/GXP16xx-Series-User-Guide.pdf"
     ]
   },
   {
@@ -12080,10 +12259,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "IP-телефон",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "SIP",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "IP-телефон Grandstream для корпоративной телефонии.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-7/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.grandstream.com/products/ip-voice-telephony/gxp-series-ip-phones/gxp-series-high-end-ip-phones/product/gxp2170"
     ]
   },
   {
@@ -12103,10 +12301,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Совместимость",
+        "value": "GXP2140, GXP2170, GXV3240",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Модуль расширения клавиш для совместимых IP-телефонов.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://documentation.grandstream.com/knowledge-base/extension-modules-faq/"
     ]
   },
   {
@@ -12131,10 +12343,44 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Стандарт связи",
+        "value": "DECT",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Частотный диапазон (Европа)",
+        "value": "1880–1900 МГц",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "SIP-аккаунты",
+        "value": 10,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet 100 Мбит/с",
+        "value": 1,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Питание",
+        "value": "PoE",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Базовая станция DECT для совместимых беспроводных трубок.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.grandstream.com/hubfs/Product_Documentation/DP750_DP720_Administration_Guide.pdf"
     ]
   },
   {
@@ -12159,10 +12405,39 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "SIP-аккаунты",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": 2,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Ethernet, Мбит/с",
+        "value": 100,
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Дисплей, пикселей",
+        "value": "132 × 48",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Настольный IP-телефон Grandstream для работы с SIP-сервисами.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/ip_telephony-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://documentation.grandstream.com/wp-content/uploads/2026/11/GXP16xx-Series-User-Guide.pdf"
     ]
   },
   {

@@ -18601,10 +18601,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 24,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP+",
+        "value": 2,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS / SwitchOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 24,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "443 x 144 x 44 mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/CRS326-24G-2SplusRM"
     ]
   },
   {
@@ -18629,10 +18668,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты SFP",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Комбинированные порты",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "Passive PoE",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 11,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "114 x 137 x 29mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/CRS106-1C-5S"
     ]
   },
   {
@@ -18657,11 +18735,50 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты Ethernet 1000 Мбит/с",
+        "value": 1,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP+",
+        "value": 4,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PoE вход",
+        "value": "802.3af/at",
+        "group": "Питание"
+      },
+      {
+        "label": "Операционная система",
+        "value": "RouterOS / SwitchOS",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Максимальное потребление, Вт",
+        "value": 18,
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "141 x 115 x 28 mm",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-3/main.webp",
       "images/products/switches-3/02.webp"
+    ],
+    "sourceUrls": [
+      "https://mikrotik.com/product/crs305_1g_4s_in"
     ]
   },
   {
@@ -18691,10 +18808,49 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 16,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 32,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 23.8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "440 × 140 × 44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-4/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1016/"
     ]
   },
   {
@@ -18724,10 +18880,49 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 100 Мбит/с",
+        "value": 48,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 9.6,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 7.14,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "440*180*44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1048/"
     ]
   },
   {
@@ -18757,10 +18952,59 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 8,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 16,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 11.904,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Порты PoE",
+        "value": "• Standard: 802.3 af/at compliant• PoE Ports: Ports 1–4• Power Supply: 64 W",
+        "group": "Питание"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 64,
+        "group": "Питание"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "External Power Adapter(Output: 53.5VDC / 1.31A)",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "171×98×27 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008p/"
     ]
   },
   {
@@ -18795,10 +19039,49 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 24,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 48,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 35.7,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "294 × 140 × 44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-7/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1024d/"
     ]
   },
   {
@@ -18838,10 +19121,59 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 10,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 7.44,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Порты PoE",
+        "value": "• Standard: 802.3 af/at compliant• PoE Ports: Ports 1–4• Power Supply: 65 W",
+        "group": "Питание"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 65,
+        "group": "Питание"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "External Power Adapter (Output: 53.5 VDC / 1.31 A)",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "100 × 98 × 25 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1005p/"
     ]
   },
   {
@@ -18881,10 +19213,59 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 100 Мбит/с",
+        "value": 5,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 1,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 0.744,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Порты PoE",
+        "value": "• Standard: 802.3 af compliant• PoE Ports: Ports 1–4• Power Supply: 41 W",
+        "group": "Питание"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 41,
+        "group": "Питание"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "External Power Adapter (Output: 53.5 V DC / 0.81 A)",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "100×98×25 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1005lp/"
     ]
   },
   {
@@ -18937,10 +19318,39 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 100 Мбит/с",
+        "value": 16,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "External Power Adapter(Output: 5.0VDC / 0.6A)",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "200*142*40 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-11/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1016d/"
     ]
   },
   {
@@ -18965,10 +19375,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 16,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 32,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 23.8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "294 × 140 × 44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-12/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1016d/"
     ]
   },
   {
@@ -18993,10 +19442,44 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 8,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 16,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "External Power Adapter• For Version 11.0 and above: Output: 5VDC / 0.6A• For Version 10.x and below: Output: 9VDC / 0.6A",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "180 * 90 * 25.5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-13/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008d/"
     ]
   },
   {

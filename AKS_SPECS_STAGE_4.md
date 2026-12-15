@@ -67,3 +67,20 @@
 - `mesh-17` — [Куди Cudy M3000S(3-Pack) AX3000 Wi-Fi 6 Mesh Solution](https://www.cudy.com/products/m3000s-1-0). 11 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 5
+
+- `switches-1` — [Mikrotik CRS326-24G-2S+RM](https://mikrotik.com/product/CRS326-24G-2SplusRM). 7 характеристик, включая назначение.
+- `switches-2` — [MikroTik CRS106-1C-5S](https://mikrotik.com/product/CRS106-1C-5S). 7 характеристик, включая назначение.
+- `switches-3` — [MikroTik CRS305-1G-4S+IN](https://mikrotik.com/product/crs305_1g_4s_in). 7 характеристик, включая назначение.
+- `switches-4` — [TL-SG1016 16-Port Gigabit Switch](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1016/). 7 характеристик, включая назначение.
+- `switches-5` — [TP -LINK 48-Port 10/100Mbps Rackmount Switch SF1048](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1048/). 7 характеристик, включая назначение.
+- `switches-6` — [TP LINK TL SG1008P POE SWITCH](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008p/). 9 характеристик, включая назначение.
+- `switches-7` — [Tp-Link 24 Port Gigabit Rackmount Switch SG1024D](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1024d/). 7 характеристик, включая назначение.
+- `switches-8` — [TP-LINK 5-Port Gigabit with 4-Port PoE+ SG1005P](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1005p/). 9 характеристик, включая назначение.
+- `switches-9` — [TP-LINK SF1005LP 5-Port 10/100 Switch with 4-Port PoE](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1005lp/). 9 характеристик, включая назначение.
+- `switches-11` — [TPLINK SWITCH SF 1016 Стоичный](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1016d/). 5 характеристик, включая назначение.
+- `switches-12` — [TPLINK SWITCH SG1016 Стоичный](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1016d/). 7 характеристик, включая назначение.
+- `switches-13` — [Коммутатор TP-LINK SG 1008 D](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008d/). 6 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

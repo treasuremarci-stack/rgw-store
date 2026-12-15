@@ -84,3 +84,20 @@
 - `switches-13` — [Коммутатор TP-LINK SG 1008 D](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008d/). 6 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 6
+
+- `switches-14` — [Коммутатор TP-LINK <TL-SF1008D](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1008d/). 5 характеристик, включая назначение.
+- `switches-15` — [Коммутатор TP-Link T2500G-10MPS - L2, 8 Port Giga и 2 слотами SFP. Разъёмы RJ45](https://www.tp-link.com/en/business-networking/managed-switch/t2500g-10mps/). 10 характеристик, включая назначение.
+- `switches-18` — [Комутатор TP-Link SG1428PE 28-Port Gigabit Easy Smart Switch with 24-Port PoE+](https://www.tp-link.com/en/business-networking/easy-smart-switch/tl-sg1428pe/). 11 характеристик, включая назначение.
+- `switches-19` — [TL-SG1008MP 8-Port Gigabit POE Desktop/Rackmount](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008mp/). 9 характеристик, включая назначение.
+- `switches-20` — [TP Link -SF1024D 24-портовый коммутатор 10/100 Мбит](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1024d/). 7 характеристик, включая назначение.
+- `switches-21` — [TP-LINK SG1048 48-Port Gigabit Rackmount Switch](https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1048/). 7 характеристик, включая назначение.
+- `switches-22` — [Коммутатор TP-Link Omada SG2428 P](https://www.omadanetworks.com/en/business-networking/omada-switch-access/tl-sg2428p/). 11 характеристик, включая назначение.
+- `switches-26` — [TP-LINK JetStream SL2428P](https://www.omadanetworks.com/en/business-networking/managed-switch/tl-sl2428p/). 8 характеристик, включая назначение.
+- `switches-27` — [Куди Cudy FS1016 16-Port 10/100 Mbps Metal Switch](https://www.cudy.com/products/fs1016-1-0). 6 характеристик, включая назначение.
+- `switches-28` — [Куди Cudy FS1018PS1](https://www.cudy.com/products/fs1018ps1-3-0). 8 характеристик, включая назначение.
+- `switches-29` — [Куди Cudy FS1024 24-Port 10/100 Mbps Metal Switch](https://www.cudy.com/products/fs1024-1-0). 6 характеристик, включая назначение.
+- `switches-30` — [Куди Cudy FS1026PS1](https://www.cudy.com/products/fs1026ps1-1-0). 8 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

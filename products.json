@@ -19504,10 +19504,39 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 100 Мбит/с",
+        "value": 8,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "External Power Adapter(Output: 5.0VDC / 0.6A)",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "134.5*79*22.5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-14/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1008d/"
     ]
   },
   {
@@ -19537,10 +19566,64 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 8,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP",
+        "value": 2,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 20,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 14.9,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 116,
+        "group": "Питание"
+      },
+      {
+        "label": "VLAN",
+        "value": "Поддерживается",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100~240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "294 × 180 × 44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-15/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/managed-switch/t2500g-10mps/"
     ]
   },
   {
@@ -19651,10 +19734,69 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 26,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP",
+        "value": 2,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 56,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 41.7,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Порты PoE",
+        "value": "24 Ports",
+        "group": "Питание"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 250,
+        "group": "Питание"
+      },
+      {
+        "label": "VLAN",
+        "value": "Поддерживается",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240V AC, 50/60 Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "440 × 220 × 44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-18/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/easy-smart-switch/tl-sg1428pe/"
     ]
   },
   {
@@ -19689,10 +19831,59 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 8,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 16,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 11.904,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Порты PoE",
+        "value": "8 Ports",
+        "group": "Питание"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 153,
+        "group": "Питание"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "294*180*44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-19/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1008mp/"
     ]
   },
   {
@@ -19722,10 +19913,49 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 100 Мбит/с",
+        "value": 24,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 4.8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 3.57,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "294*180*44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-20/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sf1024d/"
     ]
   },
   {
@@ -19760,10 +19990,49 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 48,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 96,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 71.4,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Неуправляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240VAC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "440*220*44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-21/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1048/"
     ]
   },
   {
@@ -19788,10 +20057,69 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 24,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты SFP",
+        "value": 4,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 56,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 41.7,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Порты PoE",
+        "value": "• Standard: 802.3at/af compliant• PoE+ Ports: 24 Ports• PoE Power Budget: 250 W*",
+        "group": "Питание"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 250,
+        "group": "Питание"
+      },
+      {
+        "label": "VLAN",
+        "value": "Поддерживается",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Питание",
+        "value": "100-240V AC, 50/60Hz",
+        "group": "Питание"
+      },
+      {
+        "label": "Габариты",
+        "value": "440 × 220 × 44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/switches-22/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.omadanetworks.com/en/business-networking/omada-switch-access/tl-sg2428p/"
     ]
   },
   {
@@ -23093,7 +23421,48 @@
     "image": "images/products/switches-26/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Порты RJ45 1000 Мбит/с",
+        "value": 2,
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 12.8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 9.5,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Бюджет PoE, Вт",
+        "value": 250,
+        "group": "Питание"
+      },
+      {
+        "label": "VLAN",
+        "value": "Поддерживается",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Управление",
+        "value": "Управляемый",
+        "group": "Коммутация"
+      },
+      {
+        "label": "Габариты",
+        "value": "440×180×44 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000472"
     },
@@ -23104,7 +23473,10 @@
     ],
     "code_1c": "НФ-00000472",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.omadanetworks.com/en/business-networking/managed-switch/tl-sl2428p/"
+    ]
   },
   {
     "id": "switches-27",
@@ -23117,7 +23489,38 @@
     "image": "images/products/switches-27/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "90-260V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "16 × 100 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 3.2,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 2.38,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 512,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001050"
     },
@@ -23127,7 +23530,10 @@
     ],
     "code_1c": "НФ-00001050",
     "stock": 18,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/fs1016-1-0"
+    ]
   },
   {
     "id": "switches-28",
@@ -23140,7 +23546,48 @@
     "image": "images/products/switches-28/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарт PoE",
+        "value": "The PoE ports comply with IEEE 802.3at/af standards.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "16 × 100 Мбит/с, 2 × 1000 Мбит/с, 1 × SFP",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 9.2,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 6.844,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Мощность блока питания, Вт",
+        "value": 200,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 2048,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001130"
     },
@@ -23150,7 +23597,10 @@
     ],
     "code_1c": "НФ-00001130",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/fs1018ps1-3-0"
+    ]
   },
   {
     "id": "switches-29",
@@ -23163,7 +23613,38 @@
     "image": "images/products/switches-29/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "90-260V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "24 × 100 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 4.8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 3.57,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 512,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001051"
     },
@@ -23173,7 +23654,10 @@
     ],
     "code_1c": "НФ-00001051",
     "stock": 20,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/fs1024-1-0"
+    ]
   },
   {
     "id": "switches-30",
@@ -23186,7 +23670,48 @@
     "image": "images/products/switches-30/main.webp",
     "placeholder": null,
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Питание",
+        "value": "100-240V~ 50/60Hz",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Стандарт PoE",
+        "value": "The PoE ports comply with IEEE 802.3at/af standards.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "24 × 100 Мбит/с, 2 × 1000 Мбит/с, 1 × SFP",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Коммутационная способность, Гбит/с",
+        "value": 10.8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Производительность, млн пакетов/с",
+        "value": 8,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Мощность блока питания, Вт",
+        "value": 300,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Количество VLAN",
+        "value": 2048,
+        "group": "Коммутация"
+      },
+      {
+        "label": "Назначение",
+        "value": "Сетевой коммутатор для подключения устройств по Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001131"
     },
@@ -23196,7 +23721,10 @@
     ],
     "code_1c": "НФ-00001131",
     "stock": 2,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/fs1026ps1-1-0"
+    ]
   },
   {
     "id": "switches-31",

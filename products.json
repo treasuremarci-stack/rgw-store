@@ -15422,10 +15422,69 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 600,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 1300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "3 съёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA, WPA2",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 1000 Мбит/с, 4 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "USB",
+        "value": "1 × USB 3.0, 1 × USB 2.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "221 × 86 × 168.5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Двухдиапазонный маршрутизатор с гигабитными портами и USB для подключения накопителей.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-c9/"
     ]
   },
   {
@@ -15455,10 +15514,74 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 2402,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "4 несъёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "EasyMesh (зависит от версии прошивки)",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 1000 Мбит/с, 4 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "260.2 × 135 × 41.6 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Двухдиапазонный маршрутизатор Wi-Fi 6 с гигабитным WAN и четырьмя LAN-портами.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-3/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-ax53/"
     ]
   },
   {
@@ -15483,10 +15606,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны LTE",
+        "value": "2 съёмные внешние",
+        "group": "Дополнительно"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA, WPA2",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × LAN 100 Мбит/с, 1 × LAN/WAN 100 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор 3G/4G, Беспроводной маршрутизатор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "154 × 114 × 36 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Маршрутизатор для доступа в интернет через мобильную сеть 4G или проводное подключение.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-4/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/5g-4g-router/tl-mr100/"
     ]
   },
   {
@@ -15511,10 +15673,69 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 433,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "3 несъёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "EasyMesh (зависит от версии прошивки)",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 100 Мбит/с, 4 × LAN 100 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа, Ретранслятор",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "230 × 144 × 35 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Двухдиапазонный маршрутизатор с портами Fast Ethernet, также работает как точка доступа.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-5/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-c20/"
     ]
   },
   {
@@ -15539,10 +15760,74 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 600,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 1300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "6 несъёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "EasyMesh (зависит от версии прошивки)",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 1000 Мбит/с, 4 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "229.9 × 144.2 × 37.2 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Двухдиапазонный гигабитный маршрутизатор с поддержкой MU-MIMO.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-6/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-c86/"
     ]
   },
   {
@@ -15600,10 +15885,69 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 1201,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "4 несъёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "EasyMesh (зависит от версии прошивки)",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 1000 Мбит/с, 4 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "260.2 × 135.0 × 38.6 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Маршрутизатор Wi-Fi 6 для подключения устройств по беспроводной и гигабитной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-8/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-ax23/"
     ]
   },
   {
@@ -15628,10 +15972,74 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "4 несъёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "EasyMesh (зависит от версии прошивки)",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 1000 Мбит/с, 4 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "215 × 117 × 32 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Двухдиапазонный маршрутизатор с гигабитными портами и поддержкой MU-MIMO.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-c6/"
     ]
   },
   {
@@ -15656,10 +16064,54 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 300,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны LTE",
+        "value": "2 съёмные внешние",
+        "group": "Дополнительно"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × LAN/WAN 1000 Мбит/с, 3 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "202 × 141 × 33.6 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Маршрутизатор с поддержкой мобильной сети 4G+ и гигабитного Ethernet.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/5g-4g-router/archer-mr500/"
     ]
   },
   {
@@ -15717,10 +16169,59 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 1201,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "8 внутренних 5G/LTE, 2 внутренние Wi-Fi",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × LAN/WAN 1000 Мбит/с, 2 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Габариты",
+        "value": "99 × 99 × 190 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Маршрутизатор с поддержкой мобильной сети 5G и двухдиапазонного Wi-Fi 6.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-12/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/5g-4g-router/archer-nx200/"
     ]
   },
   {
@@ -15750,10 +16251,84 @@
         "group": "Дополнительно"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц",
+        "value": 4804,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "6 несъёмные",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Mesh",
+        "value": "EasyMesh (зависит от версии прошивки)",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA, WPA2, WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Порты Ethernet",
+        "value": "1 × WAN 1000 Мбит/с, 4 × LAN 1000 Мбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "USB",
+        "value": "1 × USB 3.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Режимы работы",
+        "value": "Маршрутизатор, Точка доступа",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "272.5 × 147.2 × 49.2 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Назначение",
+        "value": "Маршрутизатор Wi-Fi 6 с гигабитными портами и USB 3.0.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/routers-13/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/wifi-router/archer-ax72/"
     ]
   },
   {

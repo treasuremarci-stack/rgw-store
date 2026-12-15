@@ -378,43 +378,41 @@
   set(['cooling-007', 'cooling-023'], { kind: 'cooling' });
 
 
+
+
   // Stage 2 verified component data
-  delete specs["gpu-001"];
   set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
-  delete specs["gpu-002"];
   set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
-  delete specs["gpu-003"];
   set(["gpu-003"], {"kind": "gpu","lengthMm": 234,"heightMm": 129.5,"thicknessMm": 40.6,"recommendedPsuW": 550,"pcieGen": 5.0,"gpuModel": "RTX5060","slotWidth": 2.0});
-  delete specs["gpu-004"];
   set(["gpu-004"], {"kind": "gpu","lengthMm": 234,"heightMm": 129.5,"thicknessMm": 40.6,"recommendedPsuW": 550,"pcieGen": 5.0,"gpuModel": "RTX5050","slotWidth": 2.0});
-  delete specs["gpu-005"];
   set(["gpu-005"], {"kind": "gpu","recommendedPsuW": 850,"pcieGen": 5.0,"gpuModel": "RTX5080"});
-  delete specs["gpu-006"];
   set(["gpu-006"], {"kind": "gpu","lengthMm": 258,"heightMm": 126,"thicknessMm": 41.5,"recommendedPsuW": 550,"pcieGen": 4.0,"gpuModel": "RTX 3060"});
-  delete specs["gpu-007"];
   set(["gpu-007"], {"kind": "gpu","gpuModel": "GT 710"});
-  delete specs["gpu-008"];
   set(["gpu-008"], {"kind": "gpu","lengthMm": 197,"heightMm": 120,"thicknessMm": 41,"recommendedPsuW": 550,"boardPowerW": 145,"pcieGen": 5,"gpuModel": "RTX 5060"});
-  delete specs["gpu-9"];
   set(["gpu-9"], {"kind": "gpu","pcieGen": 5.0,"gpuModel": "RTX5060"});
-  delete specs["gpu-10"];
   set(["gpu-10"], {"kind": "gpu","recommendedPsuW": 750,"pcieGen": 5.0,"gpuModel": "RTX5070 Ti"});
-  delete specs["gpu-11"];
   set(["gpu-11"], {"kind": "gpu","lengthMm": 225,"heightMm": 116,"thicknessMm": 41,"recommendedPsuW": 550,"pcieGen": 5,"gpuModel": "RTX 5060"});
-  delete specs["gpu-12"];
   set(["gpu-12"], {"kind": "gpu","pcieGen": 5.0,"gpuModel": "RTX 5060TI"});
-  delete specs["1c-00000668"];
   set(["1c-00000668"], {"kind": "gpu","lengthMm": 158.7,"heightMm": 85,"thicknessMm": 28,"recommendedPsuW": 300,"pcieGen": 2.0,"gpuModel": "GT 730"});
-  delete specs["mb-001"];
   set(["mb-001"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR5","memorySlots": 2,"maxMemoryGB": 96,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
-  delete specs["mb-002"];
   set(["mb-002"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 192,"m2Slots": 3,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
-  delete specs["mb-003"];
   set(["mb-003"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR5","memorySlots": 2,"maxMemoryGB": 128,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
-  delete specs["mb-004"];
   set(["mb-004"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR4","memorySlots": 2,"maxMemoryGB": 64,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
-  delete specs["mb-005"];
   set(["mb-005"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","memoryType": "DDR4"});
+  set(["mb-006"], {"kind": "motherboard","platform": "intel-ultra-200s","memoryFormFactor": "DIMM","socket": "LGA1851","formFactor": "Micro-ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 256,"m2Slots": 3,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": ["200S"]});
+  set(["mb-007"], {"kind": "motherboard","socket": "LGA1155"});
+  set(["mb-008"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700"});
+  set(["mb-009"], {"kind": "motherboard","socket": "LGA1150"});
+  set(["mb-010"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR4","memorySlots": 2,"maxMemoryGB": 64,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
+  set(["mb-011"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","memoryType": "DDR4"});
+  set(["mb-012"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","memoryType": "DDR5"});
+  set(["mb-013"], {"kind": "motherboard","platform": "intel-ultra-200s","memoryFormFactor": "DIMM","socket": "LGA1851","formFactor": "Micro-ATX","memoryType": "DDR5","memorySlots": 2,"maxMemoryGB": 128,"m2Slots": 1,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": ["200S"]});
+  set(["mb-014"], {"kind": "motherboard","platform": "intel-ultra-200s","memoryFormFactor": "DIMM","socket": "LGA1851","formFactor": "Micro-ATX","memoryType": "DDR5","sataPorts": 4,"supportedCpuGenerations": ["200S"]});
+  set(["mb-015"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 256,"m2Slots": 3,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
+  set(["mb-016"], {"kind": "motherboard","platform": "intel-ultra-200s","memoryFormFactor": "DIMM","socket": "LGA1851","formFactor": "ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 256,"m2Slots": 4,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": ["200S"]});
+  set(["mb-17"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR4","memorySlots": 4,"maxMemoryGB": 128,"m2Slots": 3,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
+  set(["mb-18"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR4","memorySlots": 4,"maxMemoryGB": 128,"m2Slots": 3,"sataPorts": 6,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
+  set(["mb-19"], {"kind": "motherboard","platform": "intel-ultra-200s","memoryFormFactor": "DIMM","socket": "LGA1851","formFactor": "ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 256,"m2Slots": 4,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": ["200S"]});
   set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
   // End stage 2 verified component data
 

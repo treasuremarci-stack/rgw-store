@@ -5063,8 +5063,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE Z890M AORUS ELITE WIFI7 ICE",
+        "label": "Сокет",
+        "value": "LGA1851",
         "group": "Общие параметры"
       },
       {
@@ -5073,8 +5073,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1851",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -5083,18 +5083,80 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
       },
       {
-        "label": "Беспроводная сеть",
+        "label": "Максимальный объём памяти",
+        "value": "256 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core Ultra (список CPU зависит от BIOS)",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Wi-Fi",
         "value": "Wi-Fi 7",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Максимальная скорость памяти (OC)",
+        "value": "9200 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "USB",
+        "value": "1 x USB Type-C® port with USB 3.2 Gen 2 support, available through the internal USB header; 1 x USB 3.2 Gen 2 Type-A port (red) on the back panel; 6 x USB 3.2 Gen 1 ports (4 ports on the back panel, 2 ports available through the internal USB header); 8 x USB 2.0/1.1 ports (4 ports on the back panel, 4 ports available through the internal USB headers)",
         "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-006/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte Z890M AORUS ELITE WIFI7 ICE. LGA1851, Micro-ATX, DDR5. сокет: LGA1851, форм-фактор: Micro-ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5109,18 +5171,25 @@
     "placeholder": "🧩",
     "catalogFacts": [
       {
-        "label": "Чипсет",
-        "value": "Intel H61",
+        "label": "Сокет",
+        "value": "LGA1155",
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1155",
+        "label": "Чипсет",
+        "value": "Intel H61",
         "group": "Общие параметры"
       }
     ],
     "images": [
       "images/products/mb-007/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "В каталоге указано: Материнка Китай H61 Esonik.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5135,18 +5204,25 @@
     "placeholder": "🧩",
     "catalogFacts": [
       {
-        "label": "Чипсет",
-        "value": "Intel H610",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Чипсет",
+        "value": "Intel H610",
         "group": "Общие параметры"
       }
     ],
     "images": [
       "images/products/mb-008/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "В каталоге указано: Материнка Китай H610 Esonik.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5161,18 +5237,25 @@
     "placeholder": "🧩",
     "catalogFacts": [
       {
-        "label": "Чипсет",
-        "value": "Intel H81",
+        "label": "Сокет",
+        "value": "LGA1150",
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1150",
+        "label": "Чипсет",
+        "value": "Intel H81",
         "group": "Общие параметры"
       }
     ],
     "images": [
       "images/products/mb-009/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "В каталоге указано: Материнка Китай H81 Esonik.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5190,8 +5273,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE B760M K DDR4",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -5200,8 +5283,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -5210,13 +5293,65 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "2",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "64 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "2",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 4.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Максимальная скорость памяти (OC)",
+        "value": "5333 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "USB",
+        "value": "6 x USB 3.2 Gen 1 ports (4 ports on the back panel, 2 ports available through the internal USB header); 6 x USB 2.0/1.1 ports (2 ports on the back panel, 4 ports available through the internal USB headers)",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-010/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte B760 М K DDR 4. LGA1700, Micro-ATX, DDR4. сокет: LGA1700, форм-фактор: Micro-ATX, тип памяти: DDR4.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5234,8 +5369,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "ASUS PRIME H610M-G D4",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -5244,23 +5379,20 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Тип памяти",
         "value": "DDR4",
         "group": "Память"
-      },
-      {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
       }
     ],
     "images": [
       "images/products/mb-011/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "В каталоге указано: Материнка Asus H610 M G D4.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5275,13 +5407,13 @@
     "placeholder": "🧩",
     "catalogFacts": [
       {
-        "label": "Чипсет",
-        "value": "Intel B760",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Чипсет",
+        "value": "Intel B760",
         "group": "Общие параметры"
       },
       {
@@ -5292,6 +5424,13 @@
     ],
     "images": [
       "images/products/mb-012/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "В каталоге указано: Материнка Gigabyte B760 D5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5309,8 +5448,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE H810M K",
+        "label": "Сокет",
+        "value": "LGA1851",
         "group": "Общие параметры"
       },
       {
@@ -5319,8 +5458,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1851",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -5329,13 +5468,55 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "2",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "128 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core Ultra (список CPU зависит от BIOS)",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "1",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 4.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-013/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte Н 810 M-K DDR5. LGA1851, Micro-ATX, DDR5. сокет: LGA1851, форм-фактор: Micro-ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5353,8 +5534,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "ASUS PRIME B860M-BRO",
+        "label": "Сокет",
+        "value": "LGA1851",
         "group": "Общие параметры"
       },
       {
@@ -5363,8 +5544,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1851",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -5373,9 +5554,19 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core Ultra (список CPU зависит от BIOS)",
+        "group": "Процессор"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
@@ -5383,6 +5574,13 @@
       "images/products/mb-014/01.webp",
       "images/products/mb-014/02.webp",
       "images/products/mb-014/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Аsus Prime B 860 M-Bro DDR5. LGA1851, Micro-ATX, DDR5. сокет: LGA1851, форм-фактор: Micro-ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5400,8 +5598,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE Z790 D",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -5410,18 +5608,65 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Форм-фактор",
+        "value": "ATX",
         "group": "Общие параметры"
       },
       {
         "label": "Тип памяти",
         "value": "DDR5",
         "group": "Память"
+      },
+      {
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "256 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-015/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte Z790 D DDR5. LGA1700, ATX, DDR5. сокет: LGA1700, форм-фактор: ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -5439,8 +5684,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE Z890 UD",
+        "label": "Сокет",
+        "value": "LGA1851",
         "group": "Общие параметры"
       },
       {
@@ -5449,18 +5694,80 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1851",
+        "label": "Форм-фактор",
+        "value": "ATX",
         "group": "Общие параметры"
       },
       {
         "label": "Тип памяти",
         "value": "DDR5",
         "group": "Память"
+      },
+      {
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "256 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core Ultra (список CPU зависит от BIOS)",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Максимальная скорость памяти (OC)",
+        "value": "9200 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "USB",
+        "value": "1 x USB Type-C® port with USB 3.2 Gen 1 support, available through the internal USB header; 1 x USB 3.2 Gen 2 Type-A port (red) on the back panel; 6 x USB 3.2 Gen 1 ports (4 ports on the back panel, 2 ports available through the internal USB header); 8 x USB 2.0/1.1 ports (4 ports on the back panel, 4 ports available through the internal USB headers)",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-016/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte Z890 UD. LGA1851, ATX, DDR5. сокет: LGA1851, форм-фактор: ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -22813,8 +23120,75 @@
     "categoryUrl": "rgw_page_motherboards.html",
     "image": "images/products/mb-17/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Сокет",
+        "value": "LGA1700",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Чипсет",
+        "value": "Intel Z790",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "ATX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "128 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, список зависит от BIOS",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата ASUS Z790-P D4 для процессоров LGA1700 и памяти DDR4. Форм-фактор ATX.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001139"
     },
@@ -22835,8 +23209,90 @@
     "categoryUrl": "rgw_page_motherboards.html",
     "image": "images/products/mb-18/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Сокет",
+        "value": "LGA1700",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Чипсет",
+        "value": "Intel Z790",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "ATX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR4",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "128 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "6 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Максимальная скорость памяти (OC)",
+        "value": "5333 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "USB",
+        "value": "1 x USB Type-C^{®} port on the back panel, with USB 3.2 Gen 2x2 support; 1 x USB Type-C^{®} port with USB 3.2 Gen 1 support, available through the internal USB header; 1 x USB 3.2 Gen 2 Type-A port (red) on the back panel; 6 x USB 3.2 Gen 1 ports (4 ports on the back panel, 2 ports available through the internal USB header); 6 x USB 2.0/1.1 ports (2 ports on the back panel, 4 ports available through the internal USB headers)",
+        "group": "Интерфейсы"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte Z790 D DDR4. LGA1700, ATX, DDR4. сокет: LGA1700, форм-фактор: ATX, тип памяти: DDR4.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000930"
     },
@@ -22857,8 +23313,80 @@
     "categoryUrl": "rgw_page_motherboards.html",
     "image": "images/products/mb-19/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Сокет",
+        "value": "LGA1851",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Чипсет",
+        "value": "Intel Z890",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "ATX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "256 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core Ultra (список CPU зависит от BIOS)",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "4",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1 кан.",
+        "group": "Интерфейсы"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte Z890 D PLUS. LGA1851, ATX, DDR5. сокет: LGA1851, форм-фактор: ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001163"
     },

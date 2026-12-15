@@ -1226,6 +1226,11 @@
         "label": "Рекомендуемый БП",
         "value": "300 Вт",
         "group": "Питание"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Ampere",
+        "group": "Графика"
       }
     ],
     "images": [
@@ -1502,13 +1507,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "B37S Black GF RTX5080 1-Click OC",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5080",
+        "value": "NVIDIA RTX5080",
         "group": "Графика"
       },
       {
@@ -1525,10 +1525,37 @@
         "label": "Шина памяти",
         "value": "256 бит",
         "group": "Графика"
+      },
+      {
+        "label": "Пропускная способность памяти",
+        "value": "960 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "850 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 5.0",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/gpu-005/gpu-005-factory-box.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта GALAX B37S Black GF RTX5080 1-Click OC PCI-E 16GB / GDDR7. Графический процессор NVIDIA RTX5080. графика: NVIDIA RTX5080, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -1546,13 +1573,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "PG190 Black GF RTX3060 1-Click OC",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce RTX 3060",
+        "value": "NVIDIA RTX 3060",
         "group": "Графика"
       },
       {
@@ -1564,10 +1586,62 @@
         "label": "Шина памяти",
         "value": "192 бит",
         "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCI-E 4.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Длина",
+        "value": "258 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Высота",
+        "value": "126 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Толщина",
+        "value": "41.5 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "550 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Видеовыходы",
+        "value": "DisplayPort 1.4a x 3, HDMI 2.1",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "GDDR6",
+        "group": "Графика"
+      },
+      {
+        "label": "Пропускная способность памяти",
+        "value": "360 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Ampere",
+        "group": "Графика"
       }
     ],
     "images": [
       "images/products/gpu-006/gpu-006-factory-box.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта Galax PG190 BLACK GF RTX 3060 1-Click OC PCI-E 12GB. Графический процессор NVIDIA RTX 3060. графика: NVIDIA RTX 3060.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -1585,23 +1659,25 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GT 710 2G DDR5",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce GT 710",
+        "value": "NVIDIA GT 710",
         "group": "Графика"
       },
       {
-        "label": "Видеопамять",
-        "value": "2 ГБ",
+        "label": "Тип памяти",
+        "value": "DDR5",
         "group": "Графика"
       }
     ],
     "images": [
       "images/products/gpu-007/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта ASUS GT 710 2G DDR5. Графический процессор NVIDIA GT 710. графика: NVIDIA GT 710, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -1619,14 +1695,49 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "RTX 5060 Ventus 2X 8G",
-        "group": "Общие параметры"
+        "label": "Графика",
+        "value": "NVIDIA RTX 5060",
+        "group": "Графика"
       },
       {
-        "label": "Графика",
-        "value": "NVIDIA GeForce RTX 5060",
+        "label": "Шина памяти",
+        "value": "128 бит",
         "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCI Express Gen 5",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Длина",
+        "value": "197 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Высота",
+        "value": "120 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Толщина",
+        "value": "41 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Энергопотребление платы",
+        "value": "145 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "550 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы питания",
+        "value": "1 × PCIe 8-pin",
+        "group": "Питание"
       },
       {
         "label": "Видеопамять",
@@ -1634,13 +1745,20 @@
         "group": "Графика"
       },
       {
-        "label": "Шина памяти",
-        "value": "128 бит",
+        "label": "Тип памяти",
+        "value": "GDDR7",
         "group": "Графика"
       }
     ],
     "images": [
       "images/products/gpu-008/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта MSI RTX 5060 8G Ventus 2X. Графический процессор NVIDIA RTX 5060. графика: NVIDIA RTX 5060, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4539,8 +4657,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "ASUS PRIME B760M-F",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -4549,8 +4667,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -4559,9 +4677,49 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "2",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "96 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "2",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "1 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 4.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Максимальная скорость памяти (OC)",
+        "value": "8000 МТ/с",
+        "group": "Память"
       }
     ],
     "images": [
@@ -4569,6 +4727,13 @@
       "images/products/mb-001/01.webp",
       "images/products/mb-001/02.webp",
       "images/products/mb-001/03.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Asus B760 M-F. LGA1700, Micro-ATX, DDR5. сокет: LGA1700, форм-фактор: Micro-ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4586,8 +4751,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "ASUS PRIME Z790-P",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -4596,8 +4761,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Форм-фактор",
+        "value": "ATX",
         "group": "Общие параметры"
       },
       {
@@ -4606,13 +4771,55 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "4",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "192 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 5.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Ethernet",
+        "value": "2.5 Гбит/с",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-002/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата ASUS Z790-P. LGA1700, ATX, DDR5. сокет: LGA1700, форм-фактор: ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4630,8 +4837,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE B760M E",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -4640,8 +4847,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -4650,14 +4857,66 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "2",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "128 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "2",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 4.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Максимальная скорость памяти (OC)",
+        "value": "7200 МТ/с",
+        "group": "Память"
+      },
+      {
+        "label": "USB",
+        "value": "6 x USB 3.2 Gen 1 ports (4 ports on the back panel, 2 ports available through the internal USB header); 6 x USB 2.0/1.1 ports (2 ports on the back panel, 4 ports available through the internal USB headers)",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-003/main.webp",
       "images/products/mb-003/01.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte B760 М E. LGA1700, Micro-ATX, DDR5. сокет: LGA1700, форм-фактор: Micro-ATX, тип памяти: DDR5.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4675,8 +4934,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GIGABYTE B760M H DDR4",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
@@ -4685,8 +4944,8 @@
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Форм-фактор",
+        "value": "Micro-ATX",
         "group": "Общие параметры"
       },
       {
@@ -4695,13 +4954,60 @@
         "group": "Память"
       },
       {
-        "label": "Форм-фактор",
-        "value": "Micro-ATX",
-        "group": "Общие параметры"
+        "label": "Слоты памяти",
+        "value": "2",
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти",
+        "value": "64 ГБ",
+        "group": "Память"
+      },
+      {
+        "label": "Поддерживаемые процессоры",
+        "value": "Intel Core 12/13/14-го поколений, Pentium Gold, Celeron",
+        "group": "Процессор"
+      },
+      {
+        "label": "XMP",
+        "value": "Поддерживается",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": "2",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "SATA",
+        "value": "4 × SATA 6 Гбит/с",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "PCI Express",
+        "value": "PCIe 4.0 x16",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Аудио",
+        "value": "Realtek HD Audio, 2/4/5.1/7.1 кан.",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "USB",
+        "value": "6 x USB 3.2 Gen 1 ports (4 ports on the back panel, 2 ports available through the internal USB header); 6 x USB 2.0/1.1 ports (2 ports on the back panel, 4 ports available through the internal USB headers)",
+        "group": "Интерфейсы"
       }
     ],
     "images": [
       "images/products/mb-004/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Материнская плата Gigabyte B760 М Н DDR4. LGA1700, Micro-ATX, DDR4. сокет: LGA1700, форм-фактор: Micro-ATX, тип памяти: DDR4.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -4716,13 +5022,13 @@
     "placeholder": "🧩",
     "catalogFacts": [
       {
-        "label": "Чипсет",
-        "value": "Intel H610",
+        "label": "Сокет",
+        "value": "LGA1700",
         "group": "Общие параметры"
       },
       {
-        "label": "Сокет",
-        "value": "LGA1700",
+        "label": "Чипсет",
+        "value": "Intel H610",
         "group": "Общие параметры"
       },
       {
@@ -4733,6 +5039,13 @@
     ],
     "images": [
       "images/products/mb-005/main.webp"
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "В каталоге указано: Материнка Gigabyte H610 DDR4.",
+        "group": "Дополнительно"
+      }
     ]
   },
   {
@@ -21970,8 +22283,45 @@
     "categoryUrl": "rgw_page_gpus.html",
     "image": null,
     "placeholder": "🖥️",
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Графика",
+        "value": "NVIDIA RTX5060",
+        "group": "Графика"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Шина памяти",
+        "value": "128 бит",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 5.0",
+        "group": "Интерфейсы"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта ASUS RTX5060 8GB GDDR7 128BIT. Графический процессор NVIDIA RTX5060. графика: NVIDIA RTX5060, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001145"
     },
@@ -21990,8 +22340,55 @@
     "categoryUrl": "rgw_page_gpus.html",
     "image": "images/products/gpu-10/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Графика",
+        "value": "NVIDIA RTX5070 Ti",
+        "group": "Графика"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "16 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Шина памяти",
+        "value": "256 бит",
+        "group": "Графика"
+      },
+      {
+        "label": "Пропускная способность памяти",
+        "value": "896 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCI-E 5.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "750 Вт",
+        "group": "Питание"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта B37S Black GF RTX5070 Ti EX Gamer PCI-E 16GB / GDDR7. Графический процессор NVIDIA RTX5070 Ti. графика: NVIDIA RTX5070 Ti, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000123"
     },
@@ -22014,8 +22411,85 @@
     "categoryUrl": "rgw_page_gpus.html",
     "image": "images/products/gpu-11/main.webp",
     "placeholder": null,
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Графика",
+        "value": "NVIDIA RTX 5060",
+        "group": "Графика"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Шина памяти",
+        "value": "128 бит",
+        "group": "Графика"
+      },
+      {
+        "label": "Пропускная способность памяти",
+        "value": "448 ГБ/с",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCI Express Gen 5",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Частота Boost",
+        "value": "2497 МГц",
+        "group": "Графика"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "550 Вт",
+        "group": "Питание"
+      },
+      {
+        "label": "Разъёмы питания",
+        "value": "1 × PCIe 8-pin",
+        "group": "Питание"
+      },
+      {
+        "label": "Видеовыходы",
+        "value": "3x DisplayPort 2.1b, 1x HDMI 2.1b",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Длина",
+        "value": "225 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Высота",
+        "value": "116 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Толщина",
+        "value": "41 мм",
+        "group": "Габариты"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта INNO3D GEFORCE RTX 5060 TWIN X2 V2 8GB GDDR7 128BIT. Графический процессор NVIDIA RTX 5060. графика: NVIDIA RTX 5060, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001160"
     },
@@ -22036,8 +22510,45 @@
     "categoryUrl": "rgw_page_gpus.html",
     "image": null,
     "placeholder": "🖥️",
-    "catalogFacts": [],
-    "verifiedSpecs": [],
+    "catalogFacts": [
+      {
+        "label": "Графика",
+        "value": "NVIDIA RTX 5060TI",
+        "group": "Графика"
+      },
+      {
+        "label": "Видеопамять",
+        "value": "8 ГБ",
+        "group": "Графика"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "GDDR7",
+        "group": "Графика"
+      },
+      {
+        "label": "Шина памяти",
+        "value": "128 бит",
+        "group": "Графика"
+      },
+      {
+        "label": "Архитектура",
+        "value": "Blackwell",
+        "group": "Графика"
+      },
+      {
+        "label": "Интерфейс",
+        "value": "PCIe 5.0",
+        "group": "Интерфейсы"
+      }
+    ],
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта MSI RTX 5060TI 8Gb SHADOW. Графический процессор NVIDIA RTX 5060TI. графика: NVIDIA RTX 5060TI, тип памяти: GDDR7.",
+        "group": "Дополнительно"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001146"
     },
@@ -23804,13 +24315,8 @@
     },
     "catalogFacts": [
       {
-        "label": "Модель",
-        "value": "GALAX GeForce GT 730 4GB DDR3",
-        "group": "Общие параметры"
-      },
-      {
         "label": "Графика",
-        "value": "NVIDIA GeForce GT 730",
+        "value": "NVIDIA GT 730",
         "group": "Графика"
       },
       {
@@ -23829,49 +24335,34 @@
         "group": "Графика"
       },
       {
-        "label": "Частота GPU",
-        "value": "700 МГц",
-        "group": "Графика"
-      },
-      {
-        "label": "Частота памяти",
-        "value": "667 МГц (эффективная 1333 МГц)",
-        "group": "Графика"
-      },
-      {
-        "label": "CUDA-ядер",
-        "value": "384",
-        "group": "Графика"
-      },
-      {
         "label": "Интерфейс",
-        "value": "PCI Express 2.0 x8",
+        "value": "PCI-E 2.0",
         "group": "Интерфейсы"
       },
       {
-        "label": "Видеовыходы",
-        "value": "DVI-I Dual Link, HDMI, VGA",
-        "group": "Интерфейсы"
+        "label": "Длина",
+        "value": "158.7 мм",
+        "group": "Габариты"
       },
       {
-        "label": "Рекомендуемый блок питания",
-        "value": "от 300 Вт",
+        "label": "Высота",
+        "value": "85 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Толщина",
+        "value": "28 мм",
+        "group": "Габариты"
+      },
+      {
+        "label": "Рекомендуемый БП",
+        "value": "300 Вт",
         "group": "Питание"
       },
       {
-        "label": "Габариты с планкой",
-        "value": "158,7 × 85 × 28 мм",
-        "group": "Размеры"
-      },
-      {
-        "label": "Габариты без планки",
-        "value": "144,7 × 68 × 25 мм",
-        "group": "Размеры"
-      },
-      {
-        "label": "Охлаждение",
-        "value": "Радиатор и один вентилятор",
-        "group": "Охлаждение"
+        "label": "Видеовыходы",
+        "value": "DVI-I, HDMI, VGA",
+        "group": "Интерфейсы"
       }
     ],
     "sourceUrls": [
@@ -23887,6 +24378,13 @@
       "lengthMm": 158.7,
       "heightMm": 85,
       "slotWidth": null
-    }
+    },
+    "verifiedSpecs": [
+      {
+        "label": "Описание",
+        "value": "Видеокарта GALAX GeForce GT 730 4GB DDR3 128-bit. Графический процессор NVIDIA GT 730. графика: NVIDIA GT 730, тип памяти: DDR3.",
+        "group": "Дополнительно"
+      }
+    ]
   }
 ]

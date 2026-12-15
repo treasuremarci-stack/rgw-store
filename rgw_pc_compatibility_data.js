@@ -92,8 +92,6 @@
     kind: 'cpu', socket: 'LGA1700', platform: 'intel-mainstream', generation: 14,
     maxPowerW: 148, memoryStandards: ['DDR4', 'DDR5'], maxMemoryMTs: 4800, source: ['intelArk']
   });
-  // cpu-20 is intentionally not guessed: the catalog name is not enough to
-  // identify a confirmed retail model and its power limit.
 
   const common1700 = {
     kind: 'motherboard', socket: 'LGA1700', platform: 'intel-mainstream', chipset: 'Intel 600/700',
@@ -378,6 +376,47 @@
   set(['cooling-018'], { kind: 'cooling', coolingType: 'air', socketSupport: ['LGA115x', 'AM3'], heightMm: 80, powerW: 4 });
   set(['cooling-016', 'cooling-017', 'cooling-021'], { kind: 'cooling', coolingType: 'notebook', socketSupport: [], powerW: 3 });
   set(['cooling-007', 'cooling-023'], { kind: 'cooling' });
+
+
+  // Stage 2 verified component data
+  delete specs["gpu-001"];
+  set(["gpu-001"], {"kind": "gpu","recommendedPsuW": 300,"pcieGen": 4.0,"gpuModel": "RTX3050"});
+  delete specs["gpu-002"];
+  set(["gpu-002"], {"kind": "gpu","recommendedPsuW": 600,"pcieGen": 5.0,"gpuModel": "RTX5060 Ti"});
+  delete specs["gpu-003"];
+  set(["gpu-003"], {"kind": "gpu","lengthMm": 234,"heightMm": 129.5,"thicknessMm": 40.6,"recommendedPsuW": 550,"pcieGen": 5.0,"gpuModel": "RTX5060","slotWidth": 2.0});
+  delete specs["gpu-004"];
+  set(["gpu-004"], {"kind": "gpu","lengthMm": 234,"heightMm": 129.5,"thicknessMm": 40.6,"recommendedPsuW": 550,"pcieGen": 5.0,"gpuModel": "RTX5050","slotWidth": 2.0});
+  delete specs["gpu-005"];
+  set(["gpu-005"], {"kind": "gpu","recommendedPsuW": 850,"pcieGen": 5.0,"gpuModel": "RTX5080"});
+  delete specs["gpu-006"];
+  set(["gpu-006"], {"kind": "gpu","lengthMm": 258,"heightMm": 126,"thicknessMm": 41.5,"recommendedPsuW": 550,"pcieGen": 4.0,"gpuModel": "RTX 3060"});
+  delete specs["gpu-007"];
+  set(["gpu-007"], {"kind": "gpu","gpuModel": "GT 710"});
+  delete specs["gpu-008"];
+  set(["gpu-008"], {"kind": "gpu","lengthMm": 197,"heightMm": 120,"thicknessMm": 41,"recommendedPsuW": 550,"boardPowerW": 145,"pcieGen": 5,"gpuModel": "RTX 5060"});
+  delete specs["gpu-9"];
+  set(["gpu-9"], {"kind": "gpu","pcieGen": 5.0,"gpuModel": "RTX5060"});
+  delete specs["gpu-10"];
+  set(["gpu-10"], {"kind": "gpu","recommendedPsuW": 750,"pcieGen": 5.0,"gpuModel": "RTX5070 Ti"});
+  delete specs["gpu-11"];
+  set(["gpu-11"], {"kind": "gpu","lengthMm": 225,"heightMm": 116,"thicknessMm": 41,"recommendedPsuW": 550,"pcieGen": 5,"gpuModel": "RTX 5060"});
+  delete specs["gpu-12"];
+  set(["gpu-12"], {"kind": "gpu","pcieGen": 5.0,"gpuModel": "RTX 5060TI"});
+  delete specs["1c-00000668"];
+  set(["1c-00000668"], {"kind": "gpu","lengthMm": 158.7,"heightMm": 85,"thicknessMm": 28,"recommendedPsuW": 300,"pcieGen": 2.0,"gpuModel": "GT 730"});
+  delete specs["mb-001"];
+  set(["mb-001"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR5","memorySlots": 2,"maxMemoryGB": 96,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
+  delete specs["mb-002"];
+  set(["mb-002"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "ATX","memoryType": "DDR5","memorySlots": 4,"maxMemoryGB": 192,"m2Slots": 3,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 5.0,"supportedCpuGenerations": [12,13,14]});
+  delete specs["mb-003"];
+  set(["mb-003"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR5","memorySlots": 2,"maxMemoryGB": 128,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
+  delete specs["mb-004"];
+  set(["mb-004"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","formFactor": "Micro-ATX","memoryType": "DDR4","memorySlots": 2,"maxMemoryGB": 64,"m2Slots": 2,"sataPorts": 4,"gpuSlot": "x16","gpuPcieGen": 4.0,"supportedCpuGenerations": [12,13,14]});
+  delete specs["mb-005"];
+  set(["mb-005"], {"kind": "motherboard","platform": "intel-mainstream","memoryFormFactor": "DIMM","socket": "LGA1700","memoryType": "DDR4"});
+  set(["cpu-003","cpu-006","cpu-011","cpu-013","cpu-016"], { maxPowerW: null });
+  // End stage 2 verified component data
 
   const FALLBACK_LABELS = {
     socket: ['Сокет'], memoryType: ['Тип памяти'], formFactor: ['Форм-фактор', 'Тип корпуса'],

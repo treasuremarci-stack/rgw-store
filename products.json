@@ -10114,10 +10114,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Цветной комплект тонера",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CRG-054",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP621Cw, LBP622Cdw, LBP623Cdw, MF641Cw, MF642Cdw, MF643, MF644, MF645",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-38/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.asta-sa.com/products/asta-203a-cf540a-cf541a-cf542a-cf543a-201a-cf400a-cf401a-cf402a-cf403a-crg-054-crg-045-universal-set-colorful-toner-cartridges"
     ]
   },
   {
@@ -10193,10 +10212,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP CC388A (88A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "1500 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-41/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/pageyield/pyisorpts/MonoLaserJets/HP_LJ_Pro_M202_with_CC388A_ver0.pdf"
     ]
   },
   {
@@ -10221,10 +10259,24 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP W1450A (145A)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-42/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/sg-en/shop/hp-145a-black-original-laserjet-toner-cartridge-w1450a.html"
     ]
   },
   {
@@ -10249,10 +10301,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "HP CE255A (55A)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "HP LaserJet P3015, MFP M525, M521",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "6000 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-43/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/us-en/shop/pdp/hp-55a-black-original-laserjet-toner-cartridge?printer=HP+LaserJet+P3015d"
     ]
   },
   {
@@ -10277,10 +10353,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "CRG-056L",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP320, LBP321, LBP322i, LBP325x, MF540, MF541dw, MF542x, MF543x",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-44/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/product/crg-056l-crg-056-crg-056h.html"
     ]
   },
   {
@@ -10305,10 +10400,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Canon 725",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Canon LBP6000, LBP6030, MF3010",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-45/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.canon.co.uk/store/toner-cartridge-725/"
     ]
   },
   {
@@ -10361,10 +10475,29 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "Samsung MLT-D104S",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс оригинала",
+        "value": "1500 стр. (ISO/IEC 19752)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-47/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.hp.com/pageyield/pyisorpts/ISO_Yield_Report_MLT-D104S.pdf"
     ]
   },
   {
@@ -10389,10 +10522,34 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Тип устройства",
+        "value": "Тонер-картридж",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Код расходника",
+        "value": "MLT-D109S",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимые устройства",
+        "value": "Samsung SCX-4300, SCX-4310, SCX-4315",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Ресурс по заявлению ASTA",
+        "value": "2000 стр. (стандарт не указан)",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/cartridges-48/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.astaoffice.com/fr/product/asta-factory-wholesale-compatible-mlt-d109s-toner-cartridge-for-samsung-laser-printer.html"
     ]
   },
   {

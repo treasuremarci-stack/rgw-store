@@ -147,3 +147,19 @@
 - `bridges-7` — [MikroTik MANTBox 12S](https://mikrotik.com/product/mantbox_2_12s). 10 характеристик, включая назначение.
 
 Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.
+
+### Партия 10
+
+- `wifi-1` — [TP-LINK Wi-Fi адаптер TL WN 881ND](https://www.tp-link.com/en/home-networking/pci-adapter/tl-wn881nd/). 7 характеристик, включая назначение.
+- `wifi-2` — [TP-LINK Archer T1U AC450 Wireless Nano USB Adapter](https://www.tp-link.com/en/home-networking/adapter/archer-t1u/). 8 характеристик, включая назначение.
+- `wifi-3` — [TP-LINK Bluetooth+Wi-Fi адаптер Archer TX55E](https://www.tp-link.com/en/home-networking/pci-adapter/archer-tx55e/). 11 характеристик, включая назначение.
+- `wifi-6` — [TP-LINK Сетевая карта <TL-WN781ND](https://www.tp-link.com/en/home-networking/pci-adapter/tl-wn781nd/). 7 характеристик, включая назначение.
+- `wifi-9` — [TP-LINK WN725N 150Mbps Wireless N USB Adapter](https://www.tp-link.com/en/home-networking/adapter/tl-wn725n/). 7 характеристик, включая назначение.
+- `wifi-10` — [TP-LINK WN823N 300Mbps Wireless N USB Adapter](https://www.tp-link.com/en/home-networking/adapter/tl-wn823n/). 7 характеристик, включая назначение.
+- `wifi-17` — [Куди Cudy WE1300 AC1300 Wireless Dual Band PCIe Adapter](https://www.cudy.com/products/we1300-1-0). 10 характеристик, включая назначение.
+- `wifi-18` — [Куди Cudy WE3000 AX3000 Wi-Fi 6 PCI Express Adapte](https://www.cudy.com/products/we3000-1-0). 12 характеристик, включая назначение.
+- `wifi-19` — [Куди Cudy WE650 AC650 Wireless Dual-Band PCIe Adapter](https://www.cudy.com/products/we650-1-0). 10 характеристик, включая назначение.
+- `wifi-20` — [Куди Cudy WE9300 BE9300 Wi-Fi 7 PCI Express Adapter](https://www.cudy.com/products/we9300-1-0). 13 характеристик, включая назначение.
+- `wifi-21` — [Куди Cudy WU1400 AC1300 Wi-Fi High Gain USB 3.0 Adapter](https://www.cudy.com/products/wu1400-1-0). 7 характеристик, включая назначение.
+
+Скорости Wi-Fi — максимальные заявленные скорости соединения. Ревизия и регион устройства в каталоге не указаны; проверяйте зависящие от них функции.

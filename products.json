@@ -21561,10 +21561,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI Express(x1)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Антенны",
+        "value": "Detachable Omni Directional (RP-SMA)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стандарты Wi-Fi",
+        "value": "IEEE 802.11n, IEEE 802.11g, IEEE 802.11b",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "Support 64/128 bit WEP, WPA-PSK/WPA2-PSK",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows 11/10/8.1/8/7，Linux",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "4.8 x 3.1 x 0.8in. (120.8 x 78.5 x 21.5mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/wifi-1/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/pci-adapter/tl-wn881nd/"
     ]
   },
   {
@@ -21589,10 +21628,54 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "USB 2.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Антенны",
+        "value": "Internal",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стандарты Wi-Fi",
+        "value": "IEEE 802.11ac, IEEE 802.11a, IEEE 802.11n",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "Support 64/128 bit WEP, WPA-PSK/WPA2-PSK, 802.1x",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows 10/8.1/8.7/XP, Mac OS X",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "0.73 x 0.59 x 0.28 in. (18.6 x 15 x 7.1mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 433,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/wifi-2/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/adapter/archer-t1u/"
     ]
   },
   {
@@ -21617,7 +21700,63 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "F_USB 2.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Антенны",
+        "value": "Two High-Gain Dual Band Antennas",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стандарты Wi-Fi",
+        "value": "IEEE 802.11ax/ac/n/a 5 GHzIEEE 802.11ax/n/g/b 2.4 GHzBluetooth 5.3/5.2/5.0/4.2/4.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WEP, WPA/WPA2/WPA3(Personal/Enterprise), WPA-PSK/WPA2-PSK",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows 11/10(64-bit) only",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "3.09 × 4.76 × 0.85 in (78.5 × 120.8 × 21.5 mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2402,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.3",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Интерфейс Wi-Fi",
+        "value": "PCIe",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000037"
     },
@@ -21627,7 +21766,10 @@
     ],
     "code_1c": "НФ-00000037",
     "stock": 1,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/pci-adapter/archer-tx55e/"
+    ]
   },
   {
     "id": "wifi-5",
@@ -21678,7 +21820,43 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI Express",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Антенны",
+        "value": "Detachable Omni Directional (RP-SMA)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стандарты Wi-Fi",
+        "value": "IEEE 802.11n, IEEE 802.11g, IEEE 802.11b",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "Support 64/128 bit WEP, WPA-PSK/WPA2-PSK",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows 11/10/8.1/8/7/XP/Vista(32/64bits)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "4.8 x 3.1 x 0.8in. (120.8 x 78.5 x 21.5mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00000070"
     },
@@ -21688,7 +21866,10 @@
     ],
     "code_1c": "НФ-00000070",
     "stock": 15,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/pci-adapter/tl-wn781nd/"
+    ]
   },
   {
     "id": "wifi-7",
@@ -21768,10 +21949,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "USB 2.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Антенны",
+        "value": "Internal antenna",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стандарты Wi-Fi",
+        "value": "IEEE 802.11b, IEEE 802.11g, IEEE 802.11n",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "Supports 64/128 WEP, WPA/WPA2, WPA-PSK/WPA2-PSK (TKIP/AES), supports IEEE 802.1X",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Windows 11/10/8.1/8/7/XP,Linux",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "0.73x0.59x0.28in.(18.6x15x7.1mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/wifi-9/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/adapter/tl-wn725n/"
     ]
   },
   {
@@ -21796,10 +22016,49 @@
         "group": "Общие параметры"
       }
     ],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Интерфейс подключения",
+        "value": "USB 2.0",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Антенны",
+        "value": "Internal",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Стандарты Wi-Fi",
+        "value": "IEEE 802.11b, IEEE 802.11g, IEEE 802.11n",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "64/128-bit WEPWPA-PSK / WPA2-PSKWPA / WPA2",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Совместимость",
+        "value": "Supports Windows 11/10/8.1/8/7/XP, and Linux",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Габариты",
+        "value": "1.44 x 0.72 x 0.31 in. (36.6 x 18.35 x 7.83mm)",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {},
     "images": [
       "images/products/wifi-10/main.webp"
+    ],
+    "sourceUrls": [
+      "https://www.tp-link.com/en/home-networking/adapter/tl-wn823n/"
     ]
   },
   {
@@ -25545,7 +25804,58 @@
     "image": "images/products/wifi-17/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 400,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2× Detachable",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Операционные системы",
+        "value": "Windows 10/11 64-Bit",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI-E x1",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2/WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001044"
     },
@@ -25554,7 +25864,10 @@
     ],
     "code_1c": "НФ-00001044",
     "stock": 10,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/we1300-1-0"
+    ]
   },
   {
     "id": "wifi-18",
@@ -25567,7 +25880,68 @@
     "image": "images/products/wifi-18/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 574,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2402,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 6",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2× Detachable",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.2",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Операционные системы",
+        "value": "Windows 10/11 64-Bit",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI-E x1 USB 9-Pin",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2/WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001045"
     },
@@ -25576,7 +25950,10 @@
     ],
     "code_1c": "НФ-00001045",
     "stock": 7,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/we3000-1-0"
+    ]
   },
   {
     "id": "wifi-19",
@@ -25589,7 +25966,58 @@
     "image": "images/products/wifi-19/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 200,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 433,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 5",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "1× Detachable",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Операционные системы",
+        "value": "Windows 10/11 64-Bit",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI-E x1",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2/WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001043"
     },
@@ -25598,7 +26026,10 @@
     ],
     "code_1c": "НФ-00001043",
     "stock": 4,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/we650-1-0"
+    ]
   },
   {
     "id": "wifi-20",
@@ -25611,7 +26042,73 @@
     "image": "images/products/wifi-20/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 688,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 2882,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 6 ГГц, Мбит/с",
+        "value": 5765,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 / 6 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Wi-Fi стандарт",
+        "value": "Wi-Fi 7",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "2× Detachable",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.4",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Операционные системы",
+        "value": "Windows 11 64-Bit PC with Intel CPU",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Интерфейс подключения",
+        "value": "PCI-E x1 USB 9-Pin",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Безопасность Wi-Fi",
+        "value": "WPA/WPA2/WPA3",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "OFDMA",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "MU-MIMO",
+        "value": "Да",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001046"
     },
@@ -25621,7 +26118,10 @@
     ],
     "code_1c": "НФ-00001046",
     "stock": 10,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/we9300-1-0"
+    ]
   },
   {
     "id": "wifi-21",
@@ -25634,7 +26134,43 @@
     "image": "images/products/wifi-21/main.webp",
     "placeholder": "📡",
     "catalogFacts": [],
-    "verifiedSpecs": [],
+    "verifiedSpecs": [
+      {
+        "label": "Скорость Wi-Fi 2,4 ГГц, Мбит/с",
+        "value": 400,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Скорость Wi-Fi 5 ГГц, Мбит/с",
+        "value": 867,
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Частотные диапазоны",
+        "value": "2,4 / 5 ГГц",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Антенны",
+        "value": "1× Detachable",
+        "group": "Беспроводная сеть"
+      },
+      {
+        "label": "Операционные системы",
+        "value": "Windows 7/8/8.1/10/11 macOS 10.5~10.13 Linux Kernel 2.6.24 ~ 5.x",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Интерфейс подключения",
+        "value": "USB-A 3.0",
+        "group": "Интерфейсы"
+      },
+      {
+        "label": "Назначение",
+        "value": "Адаптер для подключения компьютера к беспроводной сети.",
+        "group": "Общие параметры"
+      }
+    ],
     "identifiers": {
       "code_1c": "НФ-00001042"
     },
@@ -25643,7 +26179,10 @@
     ],
     "code_1c": "НФ-00001042",
     "stock": 6,
-    "availability": "В наличии"
+    "availability": "В наличии",
+    "sourceUrls": [
+      "https://www.cudy.com/products/wu1400-1-0"
+    ]
   },
   {
     "id": "headphones-8",

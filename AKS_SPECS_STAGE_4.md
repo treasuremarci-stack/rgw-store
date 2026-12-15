@@ -219,3 +219,16 @@
 - `ip_telephony-8` — Expansion Module for GXP2140, GXP2170 and GXV3240. [Источник](https://documentation.grandstream.com/knowledge-base/extension-modules-faq/). 
 - `ip_telephony-9` — Grandstream DP750, Wireless DECT Base Station. [Источник](https://www.grandstream.com/hubfs/Product_Documentation/DP750_DP720_Administration_Guide.pdf). 
 - `ip_telephony-10` — Grandstream GXP1615, Small-Medium Business IP Phone. [Источник](https://documentation.grandstream.com/wp-content/uploads/2026/11/GXP16xx-Series-User-Guide.pdf). 
+
+### Партия 15
+
+- `network_cables-1` — Кабель SFTP MERCURY CAT 6 SFTP 305M Cable. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.
+- `network_cables-2` — Кабель UTP MERCURY CAT 6 UTP 305M Cable — Китай. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.
+- `network_cables-3` — Кабель SFTP Cat6 305M Бабина Сафед Китай. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.
+- `network_cables-4` — Кабель SFTP Cat6 Сиех Бабина арзон. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.
+- `network_cables-5` — Кабель SFTP Cat6 0.56mm Copper, 80*0.12AL-MGbraiding PVC+PEdouble Jacket Outdoor. Точная модель или паспорт не указаны. Параметры взяты из названия. Материал, экранирование и длину бухты следует сверить с маркировкой.
+- `network_cables-6` — Кабель SFTP AMPXL 6668 Сat 6 24AVG. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.
+- `network_cables-7` — OM3-150M indoor fiber cable , PVC jacket 4 cores. Точная модель или паспорт не указаны. Обозначение 150M требует уточнения, длина не внесена.
+- `network_cables-8` — Кабель SFTP Cat6 0.56mm Copper, 80*0.12 AL-MG braiding Indoor. Точная модель или паспорт не указаны. Параметры взяты из названия. Материал, экранирование и длину бухты следует сверить с маркировкой.
+- `network_cables-9` — Кабель Baseus High Speed CAT5 Gigabit (Round Cable)10m Cluster Black. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.
+- `network_cables-10` — Кабель UTP MERCURY CAT 6 UTP 305M Cable — Дубай. Точная модель или паспорт не указаны. Параметры взяты из названия; материал проводников и паспорт не подтверждены.

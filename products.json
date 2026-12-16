@@ -22593,5 +22593,432 @@
       "heightMm": 85,
       "slotWidth": null
     }
+  },
+  {
+    "id": "mb-020",
+    "sku": null,
+    "name": "Материнка ASUS PRIME Z790-V AX Wi-Fi",
+    "brand": "ASUS",
+    "category": "Материнские платы",
+    "categoryName": "Материнские платы",
+    "categoryUrl": "rgw_page_motherboards.html",
+    "image": "images/products/mb-020/main.webp",
+    "placeholder": null,
+    "identifiers": {
+      "modelNumber": "PRIME Z790-V AX"
+    },
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "PRIME Z790-V AX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Чипсет",
+        "value": "Intel Z790",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Сокет",
+        "value": "LGA1700",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "ATX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты DIMM",
+        "value": 4,
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти, ГБ",
+        "value": 192,
+        "group": "Память"
+      },
+      {
+        "label": "Максимальная частота памяти, МТ/с",
+        "value": "7200 (OC)",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": 3,
+        "group": "Накопители"
+      },
+      {
+        "label": "Порты SATA",
+        "value": 4,
+        "group": "Накопители"
+      },
+      {
+        "label": "Сеть",
+        "value": "Wi-Fi 6, Bluetooth 5.3, Ethernet 1 Гбит/с",
+        "group": "Подключения"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "305 × 234",
+        "group": "Габариты"
+      }
+    ],
+    "verifiedSpecs": [],
+    "images": [
+      "images/products/mb-020/main.webp"
+    ],
+    "description": "ASUS PRIME Z790-V AX — плата ATX для процессоров Intel Core 12–14-го поколений с разъёмом LGA1700. Поддерживает память DDR5, имеет три слота M.2, четыре порта SATA и беспроводную сеть Wi-Fi 6. Поддерживаемая частота памяти зависит от процессора и конфигурации.",
+    "pcCompatibility": {
+      "kind": "motherboard",
+      "socket": "LGA1700",
+      "platform": "intel-mainstream",
+      "chipset": "Intel Z790",
+      "supportedCpuGenerations": [
+        12,
+        13,
+        14
+      ],
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "formFactor": "ATX",
+      "memorySlots": 4,
+      "maxMemoryGB": 192,
+      "xmp": true,
+      "sataPorts": 4,
+      "m2Slots": 3,
+      "m2Keys": [
+        "M"
+      ],
+      "m2Lengths": [
+        2242,
+        2260,
+        2280,
+        22110
+      ],
+      "gpuSlot": "x16",
+      "gpuPcieGen": 5,
+      "mainPowerConnector": "24-pin",
+      "source": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-z790-v-ax/techspec/"
+      ]
+    }
+  },
+  {
+    "id": "mb-021",
+    "sku": null,
+    "name": "Материнка ASUS PRIME Z890-P DDR5",
+    "brand": "ASUS",
+    "category": "Материнские платы",
+    "categoryName": "Материнские платы",
+    "categoryUrl": "rgw_page_motherboards.html",
+    "image": "images/products/mb-021/main.webp",
+    "placeholder": null,
+    "identifiers": {
+      "modelNumber": "PRIME Z890-P"
+    },
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "PRIME Z890-P",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Чипсет",
+        "value": "Intel Z890",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Сокет",
+        "value": "LGA1851",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Форм-фактор",
+        "value": "ATX",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Тип памяти",
+        "value": "DDR5",
+        "group": "Память"
+      },
+      {
+        "label": "Слоты DIMM",
+        "value": 4,
+        "group": "Память"
+      },
+      {
+        "label": "Максимальный объём памяти, ГБ",
+        "value": 256,
+        "group": "Память"
+      },
+      {
+        "label": "Слоты M.2",
+        "value": 4,
+        "group": "Накопители"
+      },
+      {
+        "label": "Порты SATA",
+        "value": 4,
+        "group": "Накопители"
+      },
+      {
+        "label": "Сеть",
+        "value": "Ethernet 2,5 Гбит/с",
+        "group": "Подключения"
+      },
+      {
+        "label": "PCIe для видеокарты",
+        "value": "PCIe 5.0 x16",
+        "group": "Слоты"
+      },
+      {
+        "label": "Размеры, мм",
+        "value": "305 × 244",
+        "group": "Габариты"
+      }
+    ],
+    "verifiedSpecs": [],
+    "images": [
+      "images/products/mb-021/main.webp"
+    ],
+    "description": "ASUS PRIME Z890-P — плата ATX для Intel Core Ultra серии 2 с сокетом LGA1851. Предусмотрены четыре слота DDR5, четыре M.2, четыре SATA и сетевой контроллер 2,5 Гбит/с.",
+    "pcCompatibility": {
+      "kind": "motherboard",
+      "socket": "LGA1851",
+      "platform": "intel-ultra-200s",
+      "chipset": "Intel Z890",
+      "supportedCpuGenerations": [
+        "200S"
+      ],
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "formFactor": "ATX",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "xmp": true,
+      "sataPorts": 4,
+      "m2Slots": 4,
+      "m2Keys": [
+        "M"
+      ],
+      "m2Lengths": [
+        2242,
+        2260,
+        2280,
+        22110
+      ],
+      "gpuSlot": "x16",
+      "gpuPcieGen": 5,
+      "cpuPowerConnectors": 2,
+      "mainPowerConnector": "24-pin",
+      "source": [
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-z890-p/techspec/"
+      ]
+    }
+  },
+  {
+    "id": "monitors-29",
+    "sku": null,
+    "name": "Монитор 27 AOC 27B30H",
+    "brand": "AOC",
+    "category": "Мониторы",
+    "categoryName": "Мониторы",
+    "categoryUrl": "rgw_page_monitors.html",
+    "image": "images/products/monitors-29/main.webp",
+    "placeholder": null,
+    "identifiers": {
+      "modelNumber": "27B30H"
+    },
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "27B30H",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "27 дюймов",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение",
+        "value": "1920 × 1080",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота обновления, Гц",
+        "value": 100,
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Входы",
+        "value": "HDMI 1.4, VGA",
+        "group": "Подключения"
+      },
+      {
+        "label": "Яркость, кд/м²",
+        "value": 250,
+        "group": "Экран"
+      },
+      {
+        "label": "Адаптивная синхронизация",
+        "value": "AdaptiveSync",
+        "group": "Экран"
+      }
+    ],
+    "verifiedSpecs": [],
+    "images": [
+      "images/products/monitors-29/main.webp"
+    ],
+    "description": "AOC 27B30H — 27-дюймовый монитор с IPS-матрицей и разрешением Full HD. Частота до 100 Гц доступна по HDMI. Для подключения предусмотрены HDMI и VGA."
+  },
+  {
+    "id": "monitors-30",
+    "sku": null,
+    "name": "Монитор 27 REDMI G27Q 2026",
+    "brand": "REDMI",
+    "category": "Мониторы",
+    "categoryName": "Мониторы",
+    "categoryUrl": "rgw_page_monitors.html",
+    "image": "images/products/monitors-30/main.webp",
+    "placeholder": null,
+    "identifiers": {
+      "modelNumber": "G27Q 2026"
+    },
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "G27Q 2026",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "27 дюймов",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение",
+        "value": "2560 × 1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота обновления, Гц",
+        "value": 200,
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "Fast IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Модель производителя",
+        "value": "P27QDB-RG",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Время отклика, мс",
+        "value": "1 (GTG)",
+        "group": "Экран"
+      },
+      {
+        "label": "Яркость, кд/м²",
+        "value": 400,
+        "group": "Экран"
+      },
+      {
+        "label": "Входы",
+        "value": "2 × DisplayPort 1.4, 2 × HDMI 2.0",
+        "group": "Подключения"
+      },
+      {
+        "label": "Крепление VESA",
+        "value": "75 × 75 мм",
+        "group": "Крепление"
+      },
+      {
+        "label": "Вес с подставкой, кг",
+        "value": 4.15,
+        "group": "Габариты"
+      },
+      {
+        "label": "Размеры с подставкой, мм",
+        "value": "612,95 × 470,85 × 173",
+        "group": "Габариты"
+      }
+    ],
+    "verifiedSpecs": [],
+    "images": [
+      "images/products/monitors-30/main.webp"
+    ],
+    "description": "REDMI G27Q 2026 — игровой монитор с 27-дюймовой Fast IPS-матрицей QHD и частотой до 200 Гц. Поддерживает адаптивную синхронизацию. Модель производителя P27QDB-RG."
+  },
+  {
+    "id": "monitors-31",
+    "sku": null,
+    "name": "Монитор 27 Philips 27M2N3500LQ",
+    "brand": "Philips",
+    "category": "Мониторы",
+    "categoryName": "Мониторы",
+    "categoryUrl": "rgw_page_monitors.html",
+    "image": "images/products/monitors-31/main.webp",
+    "placeholder": null,
+    "identifiers": {
+      "modelNumber": "27M2N3500LQ"
+    },
+    "catalogFacts": [
+      {
+        "label": "Модель",
+        "value": "27M2N3500LQ",
+        "group": "Общие параметры"
+      },
+      {
+        "label": "Диагональ",
+        "value": "27 дюймов",
+        "group": "Экран"
+      },
+      {
+        "label": "Разрешение",
+        "value": "2560 × 1440",
+        "group": "Экран"
+      },
+      {
+        "label": "Частота обновления, Гц",
+        "value": 200,
+        "group": "Экран"
+      },
+      {
+        "label": "Тип матрицы",
+        "value": "Fast IPS",
+        "group": "Экран"
+      },
+      {
+        "label": "Входы",
+        "value": "HDMI 2.0, DisplayPort 1.4",
+        "group": "Подключения"
+      },
+      {
+        "label": "Время отклика",
+        "value": "0,3 мс Smart MBR",
+        "group": "Экран"
+      }
+    ],
+    "verifiedSpecs": [],
+    "images": [
+      "images/products/monitors-31/main.webp"
+    ],
+    "description": "Philips Evnia 27M2N3500LQ — 27-дюймовый игровой монитор с Fast IPS и разрешением QHD. Частота до 200 Гц достигается по DisplayPort. Доступны HDMI 2.0 и DisplayPort 1.4."
   }
 ]

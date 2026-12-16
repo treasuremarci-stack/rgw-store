@@ -852,11 +852,15 @@
       categoryLink.textContent = copy.label;
       categoryLink.href = product.categoryUrl || copy.url;
     }
-    renderLaptopPilotDescription(product, copy);
+    if (product.description && $("#productDescriptionText")) {
+      $("#productDescriptionText").textContent = product.description;
+    } else {
+      renderLaptopPilotDescription(product, copy);
+    }
 
     const identifiers = product.identifiers || {};
     const modelParts = [identifiers.modelNumber, identifiers.machineType, identifiers.partNumber, identifiers.family].filter(Boolean);
-    setText("#productSku", "Код товара: " + product.sku +
+    setText("#productSku", (product.sku ? "Код товара: " + product.sku : "Код 1С уточняется") +
       (modelParts.length ? " · Модель/платформа: " + modelParts.join(" · ") : ""));
     const liveDetails = liveCatalogDetails(product);
     const purchaseNote = $(".purchase-note");

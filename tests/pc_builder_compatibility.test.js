@@ -17,7 +17,7 @@ const hasCode = (result, code) => result.reasons.some(reason => reason.code === 
 
 test('full catalog audit covers all nine builder categories', () => {
   const audit = compatibility.auditProducts(products);
-  assert.equal(audit.length, 159);
+  assert.equal(audit.length, products.filter(product => compatibility.CATEGORIES.includes(product.category)).length);
   assert.ok(audit.some(row => row.id === 'cpu-20' && row.missing.includes('socket')));
   assert.ok(audit.some(row => row.id === 'gpu-10' && row.missing.length === 0));
 });
@@ -183,4 +183,16 @@ test('changing CPU or GPU re-evaluates the existing selection', () => {
   const lowGpu = compatibility.evaluateCandidate(byId('gpu-007'), 'Видеокарты', new Map([['Процессоры', cpu], ['Материнские платы', board], ['Блоки питания', psu]]));
   assert.equal(highGpu.state, 'bad');
   assert.notEqual(lowGpu.state, 'bad');
+});
+
+
+test('new ASUS boards expose their platform and memory to the builder', () => {
+  const z790 = compatibility.spec(byId('mb-020'));
+  const z890 = compatibility.spec(byId('mb-021'));
+  assert.equal(z790.socket, 'LGA1700');
+  assert.equal(z890.socket, 'LGA1851');
+  assert.equal(z790.memoryType, 'DDR5');
+  assert.equal(z890.memoryType, 'DDR5');
+  assert.equal(z790.formFactor, 'ATX');
+  assert.equal(z890.formFactor, 'ATX');
 });
